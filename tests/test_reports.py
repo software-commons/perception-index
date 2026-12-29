@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 from unittest import TestCase
 
-from commons_engine import Engine, encode, parse
+from commons_engine import DataError, Engine, encode, parse
 from observations import ROOT, INDEX, project
 from perception import query
 
@@ -112,7 +112,10 @@ class StudyReports(TestCase):
         self.assertEqual(len(candidates), len({r["doi"] or r["pmid"] for r in candidates}))
         self.assertEqual(coverage["unique"], len(candidates))
         self.assertEqual(coverage["screen"], dict(Counter(r["status"] for r in candidates)))
-        self.assertEqual({k for r in candidates if r["status"] == "included" for k in [r["claim"], *r["related_claims"]]},
+        alternatives = parse((ROOT / "research/access-review.json").read_bytes())["alternatives"]
+        selected_claims = {k for r in candidates if r["status"] == "included"
+                           for k in [r["claim"], *r["related_claims"]]}
+        self.assertEqual(selected_claims | {alt["claim"] for alt in alternatives.values()},
                          {r["id"] for r in self.doc["records"]})
         for item in candidates:
             self.assertTrue(item["reason"])
@@ -126,3 +129,19 @@ class StudyReports(TestCase):
             subset = [r for r in candidates if any(q.startswith(area) for q in r["query_ids"])]
             self.assertEqual(totals["screen"], dict(Counter(r["status"] for r in subset)))
             self.assertEqual(totals["total"], len(subset))
+
+    def test_study_measurement_boundary(self):
+        row = self.reader.run("inspect", id="finger-pulse")["value"]
+        self.assertIn("five percentage points", row["facts"]["criterion"]["value"])
+        self.assertIn("1.5 s", row["facts"]["criterion"]["value"])
+        inputs = {k: row["facts"][k]["value"]
+                  for k in self.reader.describe()["operations"]["transfer"]["inputs"] if k != "id"}
+        proposal = dict(inputs, id="finger-pulse")
+        for dependency in ("incompatible", "unqualified", "qualified"):
+            with self.assertRaises(DataError):
+                query(self.reader, "transfer", dict(proposal, measurement=dependency))
+        result = query(self.reader, "transfer", proposal)
+        self.assertEqual(result["status"], "unqualified")
+        self.assertIn("lighting=missing", result["value"])
+        self.assertIn("feedback=missing", result["value"])
+        self.assertEqual(self.reader.run("inspect", id="psyarxiv-h8dsg-v1")["value"]["id"], "flanker-spacing")

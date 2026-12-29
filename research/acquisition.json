@@ -791,5 +791,49 @@
     "status": "no-pdf",
     "sha256": "0db95bbc7cea2ee01d11477031794089074c7b1df6d3bdb599489b8e7014a54f",
     "retrieved_at": "2026-12-29T03:22:45Z"
+  },
+  "pre73": {
+    "url": "https://osf.io/download/vg2e6/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com",
+    "sha256": "bced7e7e84fba03fc186ee80e4fed7b6e3c02a19cb23a89d8d848c8ab604659a",
+    "size": 587089,
+    "format": "application/octet-stream",
+    "retrieved_at": "2026-12-29T03:46:55Z"
+  },
+  "inst34853084-0": {
+    "url": "https://pure.mpg.de/rest/items/item_3355913_15/component/file_3456697/content",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "pure.mpg.de",
+    "sha256": "edc431588978fb2d37854f5a8af9d3b9e0c43f1815276bf35887cdd52972c001",
+    "size": 3187081,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:14Z"
+  },
+  "inst33314710-0": {
+    "url": "https://ir.psych.ac.cn/bitstream/311026/38201/1/Neural%20Correlates%20of%20Audiovisual%20Temporal%20Binding%20Window%20in%20Individuals%20With%20Schizotypal%20and%20Autistic%20Traits_%20Evidence%20From%20Resting-State%20Functional%20Connectivity.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "ir.psych.ac.cn",
+    "sha256": "23e848dd283c3ebd165278e346a99d76b4139325bf35d790d7d46dec3aa1f499",
+    "size": 571359,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:32Z"
+  },
+  "inst29465322-0": {
+    "url": "https://lauramikula.github.io/documents/Mikula2018JNeurophysiol.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "lauramikula.github.io",
+    "sha256": "552f1a20e848146e2628bc0a3d7cae878bc52fc5a1877e228344c8aa72abbc39",
+    "size": 423418,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:45Z"
   }
 }

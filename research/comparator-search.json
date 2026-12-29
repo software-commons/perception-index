@@ -1,0 +1,62 @@
+[
+  {
+    "query": "peripheral color discrimination central color deficient contrast eccentricity psychophysics threshold adults PMC",
+    "results": [
+      "https://pubmed.ncbi.nlm.nih.gov/29603965/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639675/",
+      "https://pubmed.ncbi.nlm.nih.gov/3625341/",
+      "https://pubmed.ncbi.nlm.nih.gov/10680625/",
+      "https://pubmed.ncbi.nlm.nih.gov/36318190/"
+    ]
+  },
+  {
+    "query": "adult hearing aid aided unaided sound localization pure tones horizontal speakers noise hearing loss open access PMC",
+    "results": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4172152/",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK616586/?report=reader",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4271773/",
+      "https://pubs.asha.org/doi/10.1044/2022_AJA-22-00006",
+      "https://pubmed.ncbi.nlm.nih.gov/9493939/"
+    ]
+  },
+  {
+    "query": "psychophysical tactile switch click perception keyboard tactile detent discrimination key switch passive threshold adult experiment",
+    "results": [
+      "https://onlinelibrary.wiley.com/doi/10.1155/2018/4237346",
+      "https://mwiertlewski.github.io/pdf/pub/2016-JM-ED-CB-MW.pdf#page=4",
+      "https://www.microsoft.com/en-us/research/publication/a-masking-study-of-key-click-feedback-signals-on-a-virtual-keyboard/",
+      "https://engineering.purdue.edu/~hongtan/pubs/PDFfiles/C58_JRKim_etal_EH2012.pdf#page=8",
+      "https://www.mdpi.com/2076-3417/9/15/3080"
+    ]
+  },
+  {
+    "query": "vestibular impairment patients roll motion discrimination visual feedback eyes open closed vestibular thresholds study PMC",
+    "results": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4654958/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10583719/",
+      "https://pubmed.ncbi.nlm.nih.gov/24691502/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040378/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10502940/"
+    ]
+  },
+  {
+    "query": "audiovisual temporal order simultaneity unilateral hearing loss adults visual only auditory only onsets psychophysics PMC",
+    "results": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7157228/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137199/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961060/",
+      "https://pubmed.ncbi.nlm.nih.gov/30054512/",
+      "https://pubmed.ncbi.nlm.nih.gov/32138261/"
+    ]
+  },
+  {
+    "query": "fingertip wrist vibrotactile detection thresholds wrist finger duration comparison adults amplitude psychophysical open access",
+    "results": [
+      "https://pubmed.ncbi.nlm.nih.gov/37167041/",
+      "https://pubmed.ncbi.nlm.nih.gov/16266173/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2896411/",
+      "https://www.extrica.com/article/21231",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8003066/"
+    ]
+  }
+]

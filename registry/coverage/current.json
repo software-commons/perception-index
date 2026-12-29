@@ -8,8 +8,8 @@
   "screen": {
     "exclude": 219,
     "insufficient": 49,
-    "included": 48,
-    "access-open": 67,
+    "included": 51,
+    "access-open": 64,
     "context": 2
   },
   "areas": {
@@ -23,7 +23,7 @@
         "context": 1
       },
       "queries": 12,
-      "state": "open"
+      "state": "access-limited"
     },
     "P2": {
       "total": 58,
@@ -34,18 +34,18 @@
         "insufficient": 1
       },
       "queries": 8,
-      "state": "open"
+      "state": "access-limited"
     },
     "P3": {
       "total": 69,
       "screen": {
-        "included": 11,
+        "included": 12,
         "exclude": 34,
         "insufficient": 15,
-        "access-open": 9
+        "access-open": 8
       },
       "queries": 8,
-      "state": "open"
+      "state": "access-limited"
     },
     "P4": {
       "total": 49,
@@ -56,30 +56,37 @@
         "included": 6
       },
       "queries": 6,
-      "state": "open"
+      "state": "access-limited"
     },
     "P5": {
       "total": 65,
       "screen": {
-        "access-open": 17,
+        "access-open": 16,
         "insufficient": 7,
         "exclude": 33,
-        "included": 8
+        "included": 9
       },
       "queries": 8,
-      "state": "open"
+      "state": "access-limited"
     },
     "P6": {
       "total": 58,
       "screen": {
         "exclude": 40,
-        "access-open": 9,
-        "included": 4,
+        "access-open": 8,
+        "included": 5,
         "insufficient": 4,
         "context": 1
       },
       "queries": 8,
-      "state": "open"
+      "state": "access-limited"
     }
+  },
+  "follow_up": {
+    "baseline": "3c63b52f99ad53a987c6df1e1be239b91ba6495d",
+    "original": 69,
+    "remaining": 66,
+    "reports": 54,
+    "preprints": 1
   }
 }

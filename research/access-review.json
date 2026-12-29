@@ -1,0 +1,1076 @@
+{
+  "baseline": "3c63b52f99ad53a987c6df1e1be239b91ba6495d",
+  "original": 69,
+  "alternatives": {
+    "42043424": {
+      "event": "pre73",
+      "claim": "flanker-spacing",
+      "edition": "PsyArXiv v1"
+    }
+  },
+  "decisions": {
+    "43126094": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "12fb29fab5300082cabe2ac88fadaccb28c4d01d",
+      "title_query": "\"The efficiency of cones and rods to detect light declines in a similar proportion with healthy aging\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "journal.resmi.id",
+        "visualize.jove.com",
+        "n.ebiotrade.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42879233": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "73a85398a4d81bf10c6af4cd0d77f14727130e60",
+      "title_query": "\"Color desaturation in the periphery is explained by general mechanisms of contrast sensitivity and constancy\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "discovery.ucl.ac.uk",
+        "www.research.ed.ac.uk",
+        "www.alphaxiv.org"
+      ],
+      "event_keys": [
+        "inst42879233-0",
+        "alt18-1",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43045940": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "89c5f26b3c76497fe4298a501538c2b0529f3444",
+      "title_query": "\"The Effect of Transient Luminance Increments on Motion Perception in Older Adults\" filetype:pdf",
+      "result_hosts": [
+        "link.springer.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.springermedizin.de",
+        "www.scilit.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41931914": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "9d0db79b2991f1bd2ef82efb2307fd2fba627e94",
+      "title_query": "\"Development of visual acuity and spatial interactions for luminance- and contrast-modulated symbols, pictures and letters\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "pure.hud.ac.uk",
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [
+        "inst41931914-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42963675": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "dafb135defd057b635d33c88f3d6fd79aad9729a",
+      "title_query": "\"Enhancing color discrimination in older adults through age-adaptive spectral optimization of lighting\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.wip.osapublishing.org",
+        "opg.optica.org",
+        "opg.optica.org"
+      ],
+      "event_keys": [
+        "fig36",
+        "supp36"
+      ],
+      "decision": "access-open",
+      "note": "Figshare metadata identify a qualitative video, insufficient to recover the test protocol."
+    },
+    "42541986": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "a7bf740764882aaa99da775ff1c6fcff1ba06b2e",
+      "title_query": "\"Photopic color discrimination and contrast sensitivity with blue light-filtering Senofilcon A daily disposable contact lenses\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.sciencedirect.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42235309": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "3ee18c8b8d511fd10fd94ad63b26d16f5f2e8b45",
+      "title_query": "\"Transparent augmented-reality head-mounted displays vs medical-grade monitor in laryngologic endoscopy: A comparative FM-100 color discrimination and Fitts' law pointing study\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "openalex.org",
+        "dblp1.uni-trier.de"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42998570": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "c68a43db75e5b5c3472989e0cdf3dc5e96b7aef7",
+      "title_query": "\"Age-related declines in spatial hearing and temporal processing despite normal to mild hearing loss\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.alexandriasocial.net",
+        "m.booksci.cn"
+      ],
+      "event_keys": [
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42828781": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "28e79c91a8acce9e7a2abd298e9213a6276cc420",
+      "title_query": "\"Visual crowding in infantile idiopathic nystagmus is not reduced by differences in target-flanker elements\" filetype:pdf",
+      "result_hosts": [
+        "discovery.ucl.ac.uk",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "ssrn65"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42308563": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "99bfc94749cfc0d7a9b5a7f8d659de9d4f374e7b",
+      "title_query": "\"Foveal crowding and segmentation effects in adults with ADHD\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.matcauvong.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42019045": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "eb89cff1950fdc4548c8d437688adfb798bc7dca",
+      "title_query": "\"Spatial Grouping Modulates the Link between Individual Alpha Frequency and Temporal Integration Windows in Crowding\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "iris.unitn.it",
+        "doi.org",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "inst42019045-0",
+        "alt71-0",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42043424": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "a0b38b561b58f4e34364df11714a9f2326ad701c",
+      "title_query": "\"Distinct spatial patterns of flanker interference differentiate visual crowding from flanker compatibility effects in the Eriksen task\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "abdn.elsevierpure.com",
+        "portal.findresearcher.sdu.dk",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "inst42043424-0",
+        "inst42043424-1",
+        "osf73",
+        "osfinfo73",
+        "osffile73",
+        "pre73"
+      ],
+      "decision": "access-open",
+      "note": "PsyArXiv v1 is a distinct preprint. Journal text and equivalence remain unverified."
+    },
+    "40705987": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "709a94707b242b5ea3d69af0e9374bad0e2e895a",
+      "title_query": "\"Suppressive Interactions between Nearby Stimuli in Visual Cortex Reflect Crowding\" filetype:pdf",
+      "result_hosts": [
+        "portal.findresearcher.sdu.dk",
+        "pubmed.ncbi.nlm.nih.gov",
+        "pmc.ncbi.nlm.nih.gov",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "inst40705987-0",
+        "alt76-0",
+        "mirror76",
+        "bioc-76.receipt",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43064597": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "b82d84b084fa2443d3a908ed49a6198fd20d23a4",
+      "title_query": "\"Can active bone conduction implant processors of two different systems be interchanged? A technical and clinical feasibility study\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.booksci.cn",
+        "www.lifescience.net",
+        "www.pubmed.com.cn"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43138646": {
+      "europe_pmc": "ep0",
+      "semantic_scholar": "49b65b0170f59b396c61de8b7e1c6a05daf7f36e",
+      "title_query": "\"Preoperative Musical Aptitude and Early Cochlear Implant Aural Rehabilitation Outcomes: Preliminary Findings From a Prospective Cohort\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "iha.ucsf.edu",
+        "www.lifescience.net",
+        "iha.ucsf.edu"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42864146": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "b859b539c8cf83da2e1e1b544c9da02df85545d7",
+      "title_query": "\"Enhanced Pitch Perception in Early Blind Individuals and Musicians Is due to Reduced Internal Noise\" filetype:pdf",
+      "result_hosts": [
+        "www.jneurosci.org",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.news-medical.net",
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [
+        "bioc-113.receipt",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42664865": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "3c30dbec81cbd8aa005c929d11e36d2b8c4c03fc",
+      "title_query": "\"The role of binaural input in music perception: Evidence from adults with single-sided deafness\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42703750": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "c96ff8678b8c7391f72e01e4fa40d8206d9ce541",
+      "title_query": "\"Vocal emotion recognition in Parkinson's disease: Beyond a general deficit\" filetype:pdf",
+      "result_hosts": [
+        "www.pubmed.com.cn",
+        "visualize.jove.com",
+        "www.booksci.cn",
+        "www.medifind.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42593072": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "a55c795170925dbefd0c37b258c8160c3d08c692",
+      "title_query": "\"Cochlear implant electrode place and pulse rate discrimination improve with training without cross cue transfer\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "pubs.aip.org",
+        "openalex.org",
+        "www.guidelinecentral.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41579455": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "cc119fd8fac94fbeb2c0d05db9c29a602e5aefae",
+      "title_query": "\"Auditory processing deficits in schizophrenia: Evidence from a novel task\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "www.booksci.cn"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42951287": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "3b4af4621625b35b4ae20a8a7d684489f7c773d0",
+      "title_query": "\"Auditory Temporal Processing in Patients With Vestibular Migraine\" filetype:pdf",
+      "result_hosts": [
+        "onlinelibrary.wiley.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.citedrive.com",
+        "onlinelibrary.wiley.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43084343": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "bee299a99d58c03277ca5159d3c12b116be8de24",
+      "title_query": "\"Nonconscious Multisensory Integration in the Ventriloquist Effect\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.researchgate.net",
+        "www.alexandriasocial.net",
+        "www.literview.com"
+      ],
+      "event_keys": [
+        "alt139-0",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43002808": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "9fd3bd5f140d343a1c8332d1dcdc35fde88274c5",
+      "title_query": "\"Comparison of auditory reaction time and sound localization performance across two earphone conditions and a no-earphone condition\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "data.mendeley.com",
+        "www.booksci.cn"
+      ],
+      "event_keys": [
+        "inst43002808-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42598984": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "7b1fa162c1badf0e9db16bdc53460d6f138f6274",
+      "title_query": "\"A Nordic cohort study on cochlear implants and binaural hearing in single-sided deafness\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.tandfonline.com",
+        "orbit.dtu.dk",
+        "research.regionh.dk"
+      ],
+      "event_keys": [
+        "inst42598984-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42867351": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "67d026f4240539365b5b62cb810ca96d137e9ac0",
+      "title_query": "\"Residual Low-to-Mid Frequency Hearing in the Poorer-Hearing Ear Is Associated with Better Sound Localization in Single-Sided Deafness\" filetype:pdf",
+      "result_hosts": [
+        "advancedotology.org",
+        "advancedotology.org",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.advancedotology.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42715005": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "aead02745a2df3547837e36bc660b6a46a6b0ec5",
+      "title_query": "\"Comparing sound localization and speech-in-noise in unilateral, bilateral, single-sided deaf, and bimodal cochlear implant users\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.ablesci.com",
+        "www.linkedin.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41512818": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "db7cc950daa8694efc224c04437abfe0b133f063",
+      "title_query": "\"Perceiving auditory stimuli impacts conscious perception of electrotactile stimuli in older adults\" filetype:pdf",
+      "result_hosts": [
+        "journals.physiology.org",
+        "pubmed.ncbi.nlm.nih.gov",
+        "journals.physiology.org",
+        "journals.physiology.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41015122": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "8147c0f09b1b6e0acd42dc244e722e56db97e759",
+      "title_query": "\"Impact of an auditory cognitive load on consciously perceiving electrotactile stimuli in young adults\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "www.sciencedirect.com",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41418395": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "428a52b498fb1f0fd42c74d5f46ff1321e134fac",
+      "title_query": "\"Functional organization of distance-dependent audio-tactile integration is different in rear and front spaces\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "euvimed.com",
+        "www.booksci.cn"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "34853084": {
+      "europe_pmc": "ep15",
+      "semantic_scholar": "d555ca50898b4511b3c9b3f4892e7866f85901b1",
+      "title_query": "\"Respiration, Heartbeat, and Conscious Tactile Perception\" filetype:pdf",
+      "result_hosts": [
+        "pure.mpg.de",
+        "pure.mpg.de",
+        "www.jneurosci.org",
+        "pmc.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [
+        "inst34853084-0",
+        "alt159-1",
+        "mirror159",
+        "bioc-159.receipt",
+        "bioc-159.retry",
+        "preprints"
+      ],
+      "decision": "included",
+      "note": "Full article independently inspected. See the exact claim and limitations."
+    },
+    "32171114": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "e982c1dc0cc153e5ff61d89c5f10ee543c0d87ca",
+      "title_query": "\"The sense of body-ownership gates cross-modal improvement of tactile extinction in brain-damaged patients\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "iris.unito.it",
+        "openalex.org",
+        "app.cochat.ai"
+      ],
+      "event_keys": [
+        "inst32171114-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43020288": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "140518785e8730a25456d04bd609755708c45b1c",
+      "title_query": "\"Automated multi-frequency vibrometry for objective clinical assessment of dorsal column dysfunction in individuals with degenerative cervical myelopathy\" filetype:pdf",
+      "result_hosts": [
+        "www.thespinejournalonline.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.sciencedirect.com",
+        "www.thespinejournalonline.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42704801": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "d07ee8ef70d075e1632bffb1de5ad1b0de59e3a9",
+      "title_query": "\"Using Vibrotactile Patterns for Conveying Orchestral Conducting Gestures to Blind and Visually Impaired Musicians\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "iris.polito.it",
+        "iris.polito.it",
+        "iris.polito.it"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42635646": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "302c1665f083e724bf5274e38a5b9439c45b93a8",
+      "title_query": "\"Effect of spatial attention on anatomical and external reference frames in tactile localization\" filetype:pdf",
+      "result_hosts": [
+        "www.researchsquare.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.researchgate.net",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "alt199-0",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "30625005": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "aa197f6080b9333fd9baf3eaaca56d12cd43fc39",
+      "title_query": "\"Biases in tactile localization by pointing: compression for weak stimuli and centering for distributions of stimuli\" filetype:pdf",
+      "result_hosts": [
+        "journals.physiology.org",
+        "journals.physiology.org",
+        "openalex.org",
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43200333": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "ed76cecb21dcf6c15f3a1048748706de2a05e3e0",
+      "title_query": "\"Effects of muscle conditioning and spatial awareness on elbow joint position sense\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "eurekamag.com",
+        "www.booksci.cn",
+        "articlium.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "38805369": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "f118141f090922029cb30f5bb4f8e028d982f555",
+      "title_query": "\"Impaired Perception of Body-Weight Distribution Marks Functional Mobility Problems in Patients Undergoing Total Hip Arthroplasty\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "journals.sagepub.com",
+        "journals.sagepub.com",
+        "iris.hunimed.eu"
+      ],
+      "event_keys": [
+        "inst38805369-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "39356275": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "bd2afa0a8d10d9920d2eb26d2d55cc5c67e02839",
+      "title_query": "\"Deterioration of Vestibular Motion Perception: A Risk Factor for Postural Instability and Falls in Elderly With Type 2 Diabetes\" filetype:pdf",
+      "result_hosts": [
+        "onlinelibrary.wiley.com",
+        "onlinelibrary.wiley.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "art.torvergata.it"
+      ],
+      "event_keys": [
+        "inst39356275-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "38844198": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "214ab91bc27d8f1755d8e1bdf14e9002fa6a89d0",
+      "title_query": "\"Electrophysiological markers of vestibular-mediated self-motion perception - A pilot study\" filetype:pdf",
+      "result_hosts": [
+        "edoc.unibas.ch",
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "profiles.imperial.ac.uk"
+      ],
+      "event_keys": [
+        "inst38844198-0",
+        "inst38844198-1",
+        "inst38844198-2",
+        "imperial235"
+      ],
+      "decision": "access-open",
+      "note": "Imperial College lists a deposit but its public download was unavailable."
+    },
+    "37308757": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "4b93bae46b76f2485e2491cd1325cfb2278ab407",
+      "title_query": "\"Does Vestibular Motion Perception Correlate with Axonal Pathways Stimulated by Subthalamic Deep Brain Stimulation in Parkinson's Disease?\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "iris.sena.edu.co",
+        "vufind2.lib.aegean.gr"
+      ],
+      "event_keys": [
+        "alt241-0",
+        "alt241-1",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "26358128": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "11573ae341aef5a0a0d67b0e91926bec949ca681",
+      "title_query": "\"Optokinetic circular vection: a test of visual-vestibular conflict models of vection nascensy\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openurl.ebsco.com",
+        "openalex.org",
+        "www.uni-ulm.de"
+      ],
+      "event_keys": [
+        "inst26358128-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "8561904": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "e9025d01357e96e8c9509d286fc1a80c8a0bb6f9",
+      "title_query": "\"Processing of visual motion direction in the fronto-parallel plane in the stationary or moving observer\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "pmc.ncbi.nlm.nih.gov",
+        "pmc.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "26153659": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "921425cabaa31a2ddb931e541c8cbaeb0c9a6c47",
+      "title_query": "\"On the costs and benefits of repeating a nonspatial feature in an exogenous spatial cuing paradigm\" filetype:pdf",
+      "result_hosts": [
+        "link.springer.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "ir.pku.edu.cn",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "24770709": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "dd345db09128609955c0562814c399471e3d5011",
+      "title_query": "\"Determinants of Global Color-Based Selection in Human Visual Cortex\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "academic.oup.com",
+        "www.academia.edu",
+        "www.academia.edu"
+      ],
+      "event_keys": [
+        "oup271"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "22416589": {
+      "europe_pmc": "ep30",
+      "semantic_scholar": "4abb8c1e31257dabc634b3567318887d85800800",
+      "title_query": "\"Agency and control for the integration of a virtual tool into the peripersonal space\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "journals.sagepub.com",
+        "www.researchgate.net",
+        "dgozli.com"
+      ],
+      "event_keys": [
+        "inst22416589-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "43155267": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "4042d35cec707503ca6d552c2b4b4d1321b52f81",
+      "title_query": "\"Sport-specific expertise is not associated with audiovisual integration: Evidence from racket players and swimmers\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "boa.unimib.it",
+        "articlium.ru",
+        "m.booksci.cn"
+      ],
+      "event_keys": [
+        "inst43155267-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42804263": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "74316bda0f9c1331416f51518d1a911b9ad96de0",
+      "title_query": "\"Dual mechanisms of temporal recalibration and Bayesian calibration in tactile simultaneity perception\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.literview.com",
+        "m.booksci.cn"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42537482": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "5dcc1850154e16562294fb124792fbec599748be",
+      "title_query": "\"The hierarchical modulation effects of perceptual grouping and peripheral cue validity on temporal order perception\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "doi.org",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42149725": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "4406fecbbf58e32189c5325eed83f19d2ae5ae87",
+      "title_query": "\"Absolute Pitch Shapes the Temporal Binding Window for Audiovisual Speech Perception in Noisy Environments\" filetype:pdf",
+      "result_hosts": [
+        "library.mysb.in",
+        "pubs.asha.org",
+        "iris.sena.edu.co",
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41701990": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "1f27b2062ca5f2f2e0b532289356058acad0b322",
+      "title_query": "\"Multisensory simultaneity-judgment training and speech comprehension in patients with schizophrenia\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.tandfonline.com",
+        "www.mhh.de",
+        "iris.sena.edu.co"
+      ],
+      "event_keys": [
+        "inst41701990-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41167248": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "c589fd341114966d06e92a0acb6e8f7520d1dd65",
+      "title_query": "\"Older Adults with Clinically Normal Sensory and Cognitive Abilities Perceive Audiovisual Simultaneity and Temporal Order Differently than Younger Adults\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.scilit.com",
+        "iris.sena.edu.co"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "38850854": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "da5954f68b4ba32b7f805144bb2c21815fa81535",
+      "title_query": "\"Impacts of audiovisual simultaneity perception on single-task and dual-task gaits in middle-aged and older adults\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "www.sciencedirect.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "35195723": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "e97352f3324179c7916e5e05facbd518c56aa43b",
+      "title_query": "\"Individual Differences in Multisensory Processing Are Related to Broad Differences in the Balance of Local versus Distributed Information\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "peerquantis.org",
+        "dblp.dagstuhl.de"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "33314710": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "1e6a35501f8516a4ffa53c6176d76c32affebb51",
+      "title_query": "\"Neural Correlates of Audiovisual Temporal Binding Window in Individuals With Schizotypal and Autistic Traits: Evidence From Resting-State Functional Connectivity\" filetype:pdf",
+      "result_hosts": [
+        "ir.psych.ac.cn",
+        "pubmed.ncbi.nlm.nih.gov",
+        "onlinelibrary.wiley.com",
+        "openalex.org"
+      ],
+      "event_keys": [
+        "inst33314710-0"
+      ],
+      "decision": "included",
+      "note": "Full article independently inspected. See the exact claim and limitations."
+    },
+    "32388209": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "77b1671a27c632ea9f4bdd800b2edaa7c5bdc3ac",
+      "title_query": "\"The modulation of background color on perceiving audiovisual simultaneity\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "ibs.med.nagoya-cu.ac.jp"
+      ],
+      "event_keys": [
+        "inst32388209-0"
+      ],
+      "decision": "access-open",
+      "note": "The Nagoya PDF is a multi-year institute report, not the requested study methods."
+    },
+    "28056152": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "a7c0f1ee0047d2a10deacc2922ea267e3c359de8",
+      "title_query": "\"A General Audiovisual Temporal Processing Deficit in Adult Readers With Dyslexia\" filetype:pdf",
+      "result_hosts": [
+        "pure.mpg.de",
+        "pubs.asha.org",
+        "pubs.asha.org",
+        "www.mpi.nl"
+      ],
+      "event_keys": [
+        "inst28056152-0",
+        "inst28056152-1"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "27131076": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "f1386c996593c737ffdc2c8cddc416945ac0a8a3",
+      "title_query": "\"Action-outcome learning and prediction shape the window of simultaneity of audiovisual outcomes\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "discovery.ucl.ac.uk",
+        "www.researchgate.net"
+      ],
+      "event_keys": [
+        "inst27131076-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42844429": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "7b3f6c3743fa2cd80035803ca4e8c5788e58cda2",
+      "title_query": "\"Goal-directed action modulates audiovisual multisensory perception\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "kyushu-u.elsevierpure.com",
+        "m.booksci.cn",
+        "scienmag.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "42843156": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "eec4b6fc3cd7b290a9c7c9ff4d21d36227fdbccb",
+      "title_query": "\"Neural correlates of phi and reverse-phi motion aftereffects: Temporal dynamics of ON-OFF pathway interactions\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "cris.unibo.it",
+        "pubmed.ncbi.nlm.nih.gov",
+        "cris.unibo.it"
+      ],
+      "event_keys": [
+        "alt330-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "40063463": {
+      "europe_pmc": "ep45",
+      "semantic_scholar": "f112b646f08b281edd45338bc59ef8126ef761ac",
+      "title_query": "\"Effects of Proprioceptive Attenuation with Noisy Tendon Electrical Stimulation on Adaptation to Beyond-Real Interaction\" filetype:pdf",
+      "result_hosts": [
+        "www.computer.org",
+        "pubmed.ncbi.nlm.nih.gov",
+        "cir.nii.ac.jp",
+        "www.researchgate.net"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "34333199": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "61dc2b1f39989ae0aff2566261f3ecb72414600d",
+      "title_query": "\"Contrast adaptation improves spatial integration\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "webhome.weizmann.ac.il"
+      ],
+      "event_keys": [
+        "inst34333199-0",
+        "alt346-1",
+        "preprints"
+      ],
+      "decision": "access-open",
+      "note": "The apparent PDF link returned a temporary unavailability page."
+    },
+    "39041970": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "74b54c277fa21d1d2ecdd7405796d43e870d5089",
+      "title_query": "\"Two-Point Discrimination for Upper Extremity and Face in Healthy Young Adults: A Cross-Sectional Study\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "iris.sena.edu.co",
+        "www.guidelinecentral.com"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "29465322": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "836a2b509264b7f513aa09cc6f8b48e5a6f08573",
+      "title_query": "\"Learned rather than online relative weighting of visual-proprioceptive sensory cues\" filetype:pdf",
+      "result_hosts": [
+        "journals.physiology.org",
+        "pmc.ncbi.nlm.nih.gov",
+        "lauramikula.github.io",
+        "compneurosci.com"
+      ],
+      "event_keys": [
+        "inst29465322-0",
+        "mirror351",
+        "bioc-351.receipt",
+        "bioc-351.retry"
+      ],
+      "decision": "included",
+      "note": "Full article independently inspected. See the exact claim and limitations."
+    },
+    "19126411": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "60acdf4061729b5baf611ff9cabdb2e998e59f11",
+      "title_query": "\"Precision of speed discrimination and smooth pursuit eye movements\" filetype:pdf",
+      "result_hosts": [
+        "www.sciencedirect.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "katalog.slub-dresden.de",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "3700859": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "afbc1cb543ae5bea000b26ca2864f86c52fa8ef6",
+      "title_query": "\"Auditory profile analysis of irregular sound spectra\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "pubs.aip.org",
+        "pubs.aip.org",
+        "openalex.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "39668755": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "a9ad17b3a249069d427f57abe4223005497f64f5",
+      "title_query": "\"Automated pure-tone audiometry using true wireless stereo earbuds with active noise control\" filetype:pdf",
+      "result_hosts": [
+        "www.acousticsguo.com",
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.tandfonline.com",
+        "www.acousticsguo.com"
+      ],
+      "event_keys": [
+        "inst39668755-0"
+      ],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "41479189": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "46004742fc0ab396754709d2a7322e75987c1a95",
+      "title_query": "\"Impact of Environmental Noise on Hearing Threshold in Soundproof and Non Soundproof Booths amongst Mine Workers in Rajasthan India - A Cross sectional Comparative Study\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "peerquantis.org"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "37803218": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "80b329ce35f22a5433653de1d1f80106a54e75d6",
+      "title_query": "\"Objective and subjective efficacy of hearing aids in patients with mild-to-moderate unilateral hearing loss: a prospective study\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "openalex.org",
+        "hrcak.srce.hr",
+        "jglobal.jst.go.jp"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    },
+    "21864470": {
+      "europe_pmc": "ep60",
+      "semantic_scholar": "59e3822e75f443fd38ea6bd0dcf283f1aa8c1c75",
+      "title_query": "\"Evaluation of auditory functions for Royal Canadian Mounted Police officers\" filetype:pdf",
+      "result_hosts": [
+        "pubmed.ncbi.nlm.nih.gov",
+        "www.cjslpa.ca",
+        "openalex.org",
+        "www.researchgate.net"
+      ],
+      "event_keys": [],
+      "decision": "access-open",
+      "note": "No verified full protocol from additional routes. Retain original access limit."
+    }
+  }
+}

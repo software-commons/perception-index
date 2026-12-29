@@ -1,0 +1,10 @@
+{
+  "id": "experiment-finger-pulse",
+  "kind": "experiment",
+  "claim": {
+    "id": "finger-pulse",
+    "kind": "claim",
+    "revision": 2
+  },
+  "owner": "software-commons/perception-index"
+}

@@ -51,3 +51,36 @@ class Coverage(TestCase):
             assessment = read("sces/records/verification/" + name + ".json")
             self.assertIn("eutils.ncbi.nlm.nih.gov", events[accession]["url"])
             self.assertEqual(assessment["acquisitions"][0]["sha256"], events[accession]["sha256"])
+
+    def test_access_follow_up(self):
+        review = read("research/access-review.json")
+        events = read("research/route-events.json")
+        rows = {r["pmid"]: r for r in map(json.loads,
+                (ROOT / "registry/candidates/pi-01.jsonl").read_bytes().splitlines())}
+        rows.update(read("research/amendment-results.json")["decisions"])
+        coverage = read("registry/coverage/current.json")
+        decisions = review["decisions"]
+        self.assertEqual(len(decisions), 69)
+        self.assertEqual(list(decisions), [s.removeprefix("PMID:") for s in events["s2"]["request_body"]["ids"]])
+        self.assertEqual({k for k, v in rows.items() if v["status"] == "access-open"},
+                         {k for k, v in decisions.items() if v["decision"] == "access-open"})
+        self.assertEqual(coverage["follow_up"]["remaining"],
+                         sum(r["status"] == "access-open" for r in rows.values()))
+        for key, entry in decisions.items():
+            self.assertEqual(entry["decision"], rows[key]["status"])
+            self.assertIn(key, events[entry["europe_pmc"]]["url"])
+            self.assertTrue(entry["title_query"])
+            for event in entry["event_keys"]:
+                self.assertIn(event, events)
+        for source in read("research/comparator-review.json")["sources"]:
+            self.assertEqual(events[source["source"].split("/")[-1]]["sha256"], source["sha256"])
+        for area in coverage["areas"].values():
+            self.assertEqual(area["state"], "access-limited")
+        doc = project()
+        self.assertEqual(coverage["follow_up"]["reports"], len(doc["records"]))
+        for key, alt in review["alternatives"].items():
+            self.assertEqual(rows[key]["status"], "access-open")
+            record, = [r for r in doc["records"] if r["id"] == alt["claim"]]
+            self.assertNotIn("pmid-" + key, record["aliases"])
+            self.assertIn(alt["edition"], record["facts"]["edition"]["value"])
+            self.assertEqual(events[alt["event"]]["sha256"], record["facts"]["captured"]["value"])

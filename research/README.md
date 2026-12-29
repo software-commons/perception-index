@@ -2,6 +2,18 @@
 
 [Scope](scope.md) and [brief](brief.md) preserve the state before discovery. The [current register](../registry/coverage/current.json) counts candidates by search origin. The area on a claim identifies its substantive question. A study can answer a different question from the one that retrieved it. Do not sum overlapping searches.
 
+## Access follow-up
+
+The [follow-up brief](access-brief.md) applies to the 69 open primary citations at [the original checkpoint](https://github.com/software-commons/perception-index/tree/3c63b52f99ad53a987c6df1e1be239b91ba6495d). [Decisions](access-review.json) retain every original PMID, its additional catalog checks and the first returned hosts from exact-title web searches. These hosts are discovery leads only. Use the ep batch keys for Europe PMC, s2 for Semantic Scholar and event_keys for additional [retrieval events](route-events.json). Original DOI and repository attempts remain in the screen and access.json. Public responses can be catalogs, unrelated publications, rate limits or outage pages even when HTTP status is 200. No full text or credentials accompany this draft.
+
+The Max Planck, Institute of Psychology and author-hosted papers were recovered for PMIDs 34853084, 33314710 and 29465322. Passive fingertip localization is a body-position question retrieved by the variation screen. Finger-pulse block selection depends on the observed hit and false alarm rates. Use its revised criterion. The synchrony result is a fitted width, with exclusions based on responses. Do not use it as a device timing specification.
+
+For PMID 42043424 the separate PsyArXiv preprint supports only the reported accuracy interaction. Conflicting reaction-time statistics remain excluded. The original journal candidate stays access-open. The preprint has its own source id and one claim in the alternatives map. Do not double count the editions. The linked color demonstration video did not supply the missing test protocol. The 11 preprint identifiers returned by the Europe PMC lookup did not supply complete methods through that catalog.
+
+[Comparator searches](comparator-search.json) and [independent inspection](comparator-review.json) document why no equivalent can replace an unresolved experiment. These are targeted transfer challenges outside the ranked sample. Do not import their numerical results as supported reports. Partial matches include foveal and peripheral color testing without a deficiency stratum, different earmolds, active simulated detents, unequal wrist and finger stimulus levels, visual feedback after a roll judgment and headphones for audiovisual onset. Each leaves a materially different comparison.
+
+All six areas remain scientifically open where access is limited. The follow-up exhausts the development search for this checkpoint. No additional full text is required to run it. If access changes, reopen only affected decisions and retain prior evidence and reviews.
+
 ## How to audit selection
 
 * [Search](search.json) records the 50 literal PubMed strategies and ordered selections. The number following P1–P6 is the term position in scope.md. Variant a is the base search and b adds the contrary-case filter. The ranking window is up to 100 ESearch identifiers per query. Rechecking the full returned sets (3,867 slots, 3,041 distinct identifiers) using ESummary publication order and descending PMID for ties left the top tens unchanged. Publication date includes electronic publication by the cutoff even where issue assignment is later.
