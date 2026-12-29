@@ -1,0 +1,10 @@
+{
+  "id": "experiment-tagged-color",
+  "kind": "experiment",
+  "claim": {
+    "id": "tagged-color",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

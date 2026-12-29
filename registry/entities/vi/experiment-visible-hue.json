@@ -1,0 +1,10 @@
+{
+  "id": "experiment-visible-hue",
+  "kind": "experiment",
+  "claim": {
+    "id": "visible-hue",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

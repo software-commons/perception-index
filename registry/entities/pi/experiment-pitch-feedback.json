@@ -1,0 +1,10 @@
+{
+  "id": "experiment-pitch-feedback",
+  "kind": "experiment",
+  "claim": {
+    "id": "pitch-feedback",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

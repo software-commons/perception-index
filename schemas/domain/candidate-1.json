@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "citation",
+    "claim",
+    "doi",
+    "doi_event",
+    "electronic",
+    "full_text",
+    "index",
+    "initial",
+    "issued",
+    "open_access_locations",
+    "pmid",
+    "query_ids",
+    "reason",
+    "related_claims",
+    "status",
+    "summary"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "pmid": {
+      "type": "string",
+      "pattern": "^[0-9]+$"
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "query_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^P[1-6]-[1-6][ab]$"
+      }
+    },
+    "related_claims": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "claim": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "included",
+        "exclude",
+        "context",
+        "insufficient",
+        "access-open",
+        "unfinished"
+      ]
+    },
+    "initial": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "full_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issued": {
+      "type": "string"
+    },
+    "electronic": {
+      "type": "string"
+    },
+    "open_access_locations": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "doi_event": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  }
+}

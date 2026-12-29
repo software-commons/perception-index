@@ -1,0 +1,10 @@
+{
+  "id": "experiment-implant-pitch-440",
+  "kind": "experiment",
+  "claim": {
+    "id": "implant-pitch-440",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

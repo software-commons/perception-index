@@ -1,0 +1,446 @@
+{
+  "alternate-113": [
+    {
+      "url": "https://www.jneurosci.org/content/jneuro/early/2026/10/05/JNEUROSCI.0510-26.2026.full.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-113",
+      "status": 403,
+      "retrieved_at": "2026-12-29T02:59:54Z"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12699463/",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-113",
+      "status": "no-pdf",
+      "sha256": "34043f5baa270244e18497a20bf737dab8212c384ff561e0ffb5a57b049603cc",
+      "retrieved_at": "2026-12-29T02:59:55Z"
+    }
+  ],
+  "alternate-115": [
+    {
+      "url": "https://www.e-ceo.org/upload/pdf/ceo-2026-00039.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-115",
+      "status": "pdf",
+      "sha256": "3568488e1f79df42d288f074b92bd4fb66be1ec2911a3814a6f4ddcf298cea60",
+      "retrieved_at": "2026-12-29T03:00:49Z"
+    }
+  ],
+  "alternate-116": [
+    {
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/02699206.2026.2723296?needAccess=true",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-116",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:33Z"
+    }
+  ],
+  "alternate-140": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S000169182601927X/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-140",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:12Z"
+    }
+  ],
+  "alternate-142": [
+    {
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/00016489.2026.2704936",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-142",
+      "status": 403,
+      "retrieved_at": "2026-12-29T02:59:56Z"
+    }
+  ],
+  "alternate-143": [
+    {
+      "url": "https://www.advancedotology.org/index.php/pub/article/download/2025/2204",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-143",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:09Z"
+    },
+    {
+      "url": "https://advancedotology.org/index.php/pub/article/download/2025/2204",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-143",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:10Z"
+    }
+  ],
+  "alternate-148": [
+    {
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/247551/1/ThermoTac_final.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-148",
+      "status": "pdf",
+      "sha256": "bc1054545a8bada2b5480241f0d3715cc88cd82cc00317795628e079a87011db",
+      "retrieved_at": "2026-12-29T03:00:31Z"
+    }
+  ],
+  "alternate-154": [
+    {
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/jn.00276.2025",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-154",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:29Z"
+    }
+  ],
+  "alternate-157": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010945225003119/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-157",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:24Z"
+    }
+  ],
+  "alternate-159": [
+    {
+      "url": "https://www.jneurosci.org/content/jneuro/42/4/643.full.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-159",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:15Z"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805629/",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-159",
+      "status": "no-pdf",
+      "sha256": "0874193aa6157b785bb830c1ed56011f5f0c7f403d380efdd5e167a282786f0e",
+      "retrieved_at": "2026-12-29T03:00:17Z"
+    }
+  ],
+  "alternate-161": [
+    {
+      "url": "https://eprints.bournemouth.ac.uk/34378/8/HanleyEtAl_Accepted.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-161",
+      "status": "pdf",
+      "sha256": "d8a7781ab395c04ae8d2e6e246fbef6d50865b8b277fb89e043c59d038c78a04",
+      "retrieved_at": "2026-12-29T03:00:26Z"
+    }
+  ],
+  "alternate-18": [
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10233991/1/Rozman_LumSat_Manuscript_accepted.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-18",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:11Z"
+    }
+  ],
+  "alternate-188": [
+    {
+      "url": "https://hdl.handle.net/10722/383671",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:21:53Z"
+    }
+  ],
+  "alternate-192": [
+    {
+      "url": "https://iris.polito.it/bitstream/11583/3014815/1/IEEE%20ToH%20-%20Using%20Vibrotactile%20Patterns%20for%20Conveying.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-192",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:32Z"
+    }
+  ],
+  "alternate-21": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1007/s44402-026-00236-8.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-21",
+      "status": 503,
+      "retrieved_at": "2026-12-29T03:00:13Z"
+    }
+  ],
+  "alternate-212": [
+    {
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/jn.00189.2018",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-212",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:53Z"
+    }
+  ],
+  "alternate-234": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dmrr.3845",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-234",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:51Z"
+    },
+    {
+      "url": "https://hdl.handle.net/2108/395486",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:21:55Z"
+    }
+  ],
+  "alternate-235": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0006899324003020/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-235",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:55Z"
+    }
+  ],
+  "alternate-269": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.3758/s13414-015-0941-2.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-269",
+      "status": 503,
+      "retrieved_at": "2026-12-29T03:00:54Z"
+    }
+  ],
+  "alternate-277": [
+    {
+      "url": "https://hdl.handle.net/2078.5/282131",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": "no-pdf",
+      "sha256": "b5f06cbef58dd76ddd9701261e5f9f27e1014f93d6e0ebdd158e93c580e086c4",
+      "retrieved_at": "2026-12-29T03:22:01Z"
+    },
+    {
+      "url": "https://research.dial.uclouvain.be/bitstreams/9549fa91-5ae8-4bbd-9f6b-2b6725426b09/download",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-882d3928-9974-41ea-98a9-414929b8bd3c",
+      "status": "no-pdf",
+      "sha256": "0db95bbc7cea2ee01d11477031794089074c7b1df6d3bdb599489b8e7014a54f",
+      "retrieved_at": "2026-12-29T03:22:45Z"
+    }
+  ],
+  "alternate-292": [
+    {
+      "url": "https://www.repository.cam.ac.uk/bitstreams/8cf23e78-8b5d-4d0d-9b7a-430cd809ea37/download",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-292",
+      "status": "pdf",
+      "sha256": "a033150d9efe60c4cd576c8a69eb3b4b6205a9b0d542dc79c7d3d2b5bb4738d1",
+      "retrieved_at": "2026-12-29T03:01:11Z"
+    }
+  ],
+  "alternate-3": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0042698926001744/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-3",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:02Z"
+    },
+    {
+      "url": "https://ourarchive.otago.ac.nz/view/delivery/64OTAGO_INST/12466591730001891/13466520160001891",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-3",
+      "status": "pdf",
+      "sha256": "68f81ecf8b835e3fa5b262a5f9f20558e3c6834988ba34e211de9ea1d7c72ae2",
+      "retrieved_at": "2026-12-29T03:00:08Z"
+    }
+  ],
+  "alternate-304": [
+    {
+      "url": "https://direct.mit.edu/jocn/article-pdf/34/5/846/2004588/jocn_a_01835.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-304",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:52Z"
+    }
+  ],
+  "alternate-306": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aur.2456",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-306",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:01:15Z"
+    }
+  ],
+  "alternate-307": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0042698920300699/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-307",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:01:18Z"
+    }
+  ],
+  "alternate-310": [
+    {
+      "url": "https://hdl.handle.net/11858/00-001M-0000-002C-4F33-7",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:22:03Z"
+    },
+    {
+      "url": "https://hdl.handle.net/11858/00-001M-0000-002A-D8D0-C",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:22:06Z"
+    }
+  ],
+  "alternate-311": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010027716300646/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-311",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:01:14Z"
+    }
+  ],
+  "alternate-312": [
+    {
+      "url": "https://www.jneurosci.org/content/jneuro/29/39/12265.full.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-312",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:01:12Z"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2771316/",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-312",
+      "status": "no-pdf",
+      "sha256": "252a44c5c16b0740f7cd470af9414bf15844e5210d323e8634a507dc0b0593d5",
+      "retrieved_at": "2026-12-29T03:01:13Z"
+    }
+  ],
+  "alternate-343": [
+    {
+      "url": "https://zenodo.org/records/7233471",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": "no-pdf",
+      "sha256": "c59916720d83b0c3c079d761c5b20bd7b90e9dba80348f89c2666d9ade6c7e70",
+      "retrieved_at": "2026-12-29T03:22:10Z"
+    },
+    {
+      "url": "https://zenodo.org/records/7233471/files/The%20Development%20of%20Adaptation%20Aftereffects%20in%20the%20Vibrotactile%20Domain.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-882d3928-9974-41ea-98a9-414929b8bd3c",
+      "status": "pdf",
+      "sha256": "d74c207cfc054522c61d8c804cfad3ec05821d81424e01fd2e006c59b7b0bb06",
+      "retrieved_at": "2026-12-29T03:22:52Z"
+    }
+  ],
+  "alternate-346": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0042698921001486/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-346",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:01:19Z"
+    }
+  ],
+  "alternate-351": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6008093/",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-351",
+      "status": "no-pdf",
+      "sha256": "7f9a51783969b0afd77583ebb88c74fdbfb411a6c4f24600350b42d8d9c4561c",
+      "retrieved_at": "2026-12-29T03:01:17Z"
+    }
+  ],
+  "alternate-36": [
+    {
+      "url": "https://doi.org/10.6084/m9.figshare.c.8589260",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": "no-pdf",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retrieved_at": "2026-12-29T03:22:11Z"
+    },
+    {
+      "url": "https://doi.org/10.6084/m9.figshare.c.8589260.v1",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-82d688ce-3fc5-4a55-b4fa-ef3582a407b1",
+      "status": "no-pdf",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retrieved_at": "2026-12-29T03:22:13Z"
+    }
+  ],
+  "alternate-65": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0042698926001677/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-65",
+      "status": 403,
+      "retrieved_at": "2026-12-29T02:59:57Z"
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10232149/1/Tailor-Hamblin2026_VisRes_CrowdingIINSRelease.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-65",
+      "status": 403,
+      "retrieved_at": "2026-12-29T02:59:58Z"
+    }
+  ],
+  "alternate-76": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12711304/pdf/jocn-38-1-1.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-76",
+      "status": "no-pdf",
+      "sha256": "6cb153d5b625b045fff0268f3b91f79fcd22bc284b80fc1114d6b4ec7b86e4f8",
+      "retrieved_at": "2026-12-29T03:00:27Z"
+    }
+  ],
+  "alternate-78": [
+    {
+      "url": "https://hal.science/hal-05287715v1/document",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-78",
+      "status": "pdf",
+      "sha256": "349951d49608af8e1deb105fd663c8d51f37aed3d92b39ef9d85318982356c17",
+      "retrieved_at": "2026-12-29T03:00:01Z"
+    }
+  ],
+  "alternate-9": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0042698926001963/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-9",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:14Z"
+    }
+  ],
+  "alternate-90": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010027726000739/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-90",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:18Z"
+    },
+    {
+      "url": "https://hal.science/hal-05738011v1/file/RMgroupingCognition.pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-90",
+      "status": "pdf",
+      "sha256": "caa77e14feb05b2f96ba1d293baea1042bb5941628835573edddc3493979a545",
+      "retrieved_at": "2026-12-29T03:00:23Z"
+    }
+  ],
+  "alternate-97": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0939388926001261/pdf",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-97",
+      "status": 403,
+      "retrieved_at": "2026-12-29T03:00:50Z"
+    }
+  ]
+}

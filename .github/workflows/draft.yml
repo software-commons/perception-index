@@ -1,4 +1,4 @@
-name: Synthetic draft
+name: Perception draft
 on:
   pull_request:
   merge_group:
@@ -39,4 +39,8 @@ jobs:
           python -B -m unittest discover -s tests
           python -B perception.py build --file ../rebuilt.json
           cmp knowledge.json ../rebuilt.json
+          python -B observations.py build --file ../reports.json
+          cmp research/reports.json ../reports.json
+          python -B study_demo.py
+          python -I -B ../standard/tools/qualification/knowledge.py research/reports.json research/cases.json --fixture
           python -I -B ../standard/tools/qualification/knowledge.py knowledge.json fixtures/cases.json --fixture

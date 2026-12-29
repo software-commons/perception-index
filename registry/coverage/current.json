@@ -1,0 +1,85 @@
+{
+  "cutoff": "2026-12-28",
+  "study": "PI-01",
+  "method": "research/scope.md",
+  "queries": 50,
+  "slots": 489,
+  "unique": 385,
+  "screen": {
+    "exclude": 219,
+    "insufficient": 49,
+    "included": 48,
+    "access-open": 67,
+    "context": 2
+  },
+  "areas": {
+    "P1": {
+      "total": 92,
+      "screen": {
+        "exclude": 51,
+        "insufficient": 14,
+        "included": 13,
+        "access-open": 13,
+        "context": 1
+      },
+      "queries": 12,
+      "state": "open"
+    },
+    "P2": {
+      "total": 58,
+      "screen": {
+        "access-open": 14,
+        "exclude": 37,
+        "included": 6,
+        "insufficient": 1
+      },
+      "queries": 8,
+      "state": "open"
+    },
+    "P3": {
+      "total": 69,
+      "screen": {
+        "included": 11,
+        "exclude": 34,
+        "insufficient": 15,
+        "access-open": 9
+      },
+      "queries": 8,
+      "state": "open"
+    },
+    "P4": {
+      "total": 49,
+      "screen": {
+        "insufficient": 8,
+        "exclude": 28,
+        "access-open": 7,
+        "included": 6
+      },
+      "queries": 6,
+      "state": "open"
+    },
+    "P5": {
+      "total": 65,
+      "screen": {
+        "access-open": 17,
+        "insufficient": 7,
+        "exclude": 33,
+        "included": 8
+      },
+      "queries": 8,
+      "state": "open"
+    },
+    "P6": {
+      "total": 58,
+      "screen": {
+        "exclude": 40,
+        "access-open": 9,
+        "included": 4,
+        "insufficient": 4,
+        "context": 1
+      },
+      "queries": 8,
+      "state": "open"
+    }
+  }
+}

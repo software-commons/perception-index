@@ -1,0 +1,10 @@
+{
+  "id": "experiment-mirror-order",
+  "kind": "experiment",
+  "claim": {
+    "id": "mirror-order",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

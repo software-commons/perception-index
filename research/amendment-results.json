@@ -1,0 +1,224 @@
+{
+  "queries": {
+    "gap-aideda": {
+      "term": "((\"hearing aid\"[tiab] OR \"hearing aids\"[tiab]) AND unaided[tiab] AND (tone[tiab] OR tones[tiab]) AND (onset[tiab] OR pitch[tiab] OR \"sound localization\"[tiab])) AND (psychophysics OR perception) AND (human OR participants) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "6dff59c1137b73e8c3c5568d1615611a20ddeee140ff4aab96bd56d6e8db4034",
+      "total": 11,
+      "returned": [
+        "37803218",
+        "34923555",
+        "31689608",
+        "30998543",
+        "29194080",
+        "21864470",
+        "20634774",
+        "17092570",
+        "16908876",
+        "8219300",
+        "6512097"
+      ],
+      "retained": [
+        "37803218",
+        "34923555",
+        "31689608",
+        "30998543",
+        "29194080",
+        "21864470",
+        "20634774",
+        "17092570",
+        "16908876",
+        "8219300"
+      ],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=37803218%2C34923555%2C31689608%2C30998543%2C29194080%2C21864470%2C20634774%2C17092570%2C16908876%2C8219300%2C6512097&retmode=xml",
+        "sha256": "506912d88be3e0b94db786817266b984a1e4ce66846bd4085cb549909b3b7a36",
+        "retrieved_at": "2026-12-29T03:15:52Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "efetch"
+    },
+    "gap-aidedb": {
+      "term": "((\"hearing aid\"[tiab] OR \"hearing aids\"[tiab]) AND unaided[tiab] AND (tone[tiab] OR tones[tiab]) AND (onset[tiab] OR pitch[tiab] OR \"sound localization\"[tiab])) AND (psychophysics OR perception) AND (human OR participants) AND (null OR variability OR impairment OR masking) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "44e4f80b344097113b452ca44227ededc2738bd34505d17386d02a7eea9a0150",
+      "total": 6,
+      "returned": [
+        "34923555",
+        "30998543",
+        "29194080",
+        "20634774",
+        "17092570",
+        "16908876"
+      ],
+      "retained": [
+        "34923555",
+        "30998543",
+        "29194080",
+        "20634774",
+        "17092570",
+        "16908876"
+      ],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=34923555%2C30998543%2C29194080%2C20634774%2C17092570%2C16908876&retmode=xml",
+        "sha256": "62a7ecf3fa5769e7d637ddee0d225c2396409b5105d573cdb34bd466de34f4b5",
+        "retrieved_at": "2026-12-29T03:15:53Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "efetch"
+    },
+    "gap-detenta": {
+      "term": "((\"key switch\"[tiab] OR keyboard[tiab] OR detent[tiab]) AND (haptic[tiab] OR tactile[tiab]) AND (detent[tiab] OR \"key travel\"[tiab] OR \"key switch\"[tiab])) AND (psychophysics OR perception) AND (human OR participants) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "20b395a11a8879eabcd8360576fd730658eacc4eaf092cdc8378adc66eac40bb",
+      "total": 0,
+      "returned": [],
+      "retained": [],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&tool=PerceptionIndex&term=%28%28%22key+switch%22%5Btiab%5D+OR+keyboard%5Btiab%5D+OR+detent%5Btiab%5D%29+AND+%28haptic%5Btiab%5D+OR+tactile%5Btiab%5D%29+AND+%28detent%5Btiab%5D+OR+%22key+travel%22%5Btiab%5D+OR+%22key+switch%22%5Btiab%5D%29%29+AND+%28psychophysics+OR+perception%29+AND+%28human+OR+participants%29+AND+english%5Blang%5D+AND+%28%221000%2F01%2F01%22%5Bdp%5D+%3A+%222026%2F12%2F28%22%5Bdp%5D%29&retmax=100&sort=pub_date&retmode=json",
+        "sha256": "20b395a11a8879eabcd8360576fd730658eacc4eaf092cdc8378adc66eac40bb",
+        "retrieved_at": "2026-12-29T03:15:48Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "esearch"
+    },
+    "gap-detentb": {
+      "term": "((\"key switch\"[tiab] OR keyboard[tiab] OR detent[tiab]) AND (haptic[tiab] OR tactile[tiab]) AND (detent[tiab] OR \"key travel\"[tiab] OR \"key switch\"[tiab])) AND (psychophysics OR perception) AND (human OR participants) AND (null OR variability OR impairment OR masking) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "78b354b6fb30366e25047640c724cd0dadc7d856db2b2fb78149f162476bd49a",
+      "total": 0,
+      "returned": [],
+      "retained": [],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&tool=PerceptionIndex&term=%28%28%22key+switch%22%5Btiab%5D+OR+keyboard%5Btiab%5D+OR+detent%5Btiab%5D%29+AND+%28haptic%5Btiab%5D+OR+tactile%5Btiab%5D%29+AND+%28detent%5Btiab%5D+OR+%22key+travel%22%5Btiab%5D+OR+%22key+switch%22%5Btiab%5D%29%29+AND+%28psychophysics+OR+perception%29+AND+%28human+OR+participants%29+AND+%28null+OR+variability+OR+impairment+OR+masking%29+AND+english%5Blang%5D+AND+%28%221000%2F01%2F01%22%5Bdp%5D+%3A+%222026%2F12%2F28%22%5Bdp%5D%29&retmax=100&sort=pub_date&retmode=json",
+        "sha256": "78b354b6fb30366e25047640c724cd0dadc7d856db2b2fb78149f162476bd49a",
+        "retrieved_at": "2026-12-29T03:15:48Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "esearch"
+    },
+    "gap-wrista": {
+      "term": "(finger[tiab] AND wrist[tiab] AND (vibrotactile[tiab] OR \"vibration detection\"[tiab]) AND threshold[tiab]) AND (psychophysics OR perception) AND (human OR participants) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "400edb66a51e8cc8e411b5f3d61b3ca74ba4847ce11be8c069f59a8b9fb804cf",
+      "total": 1,
+      "returned": [
+        "24112371"
+      ],
+      "retained": [
+        "24112371"
+      ],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=24112371&retmode=xml",
+        "sha256": "9e24ddc31d602db8a8928da9a0007e003e147526a844f393c64ec998fab38ef1",
+        "retrieved_at": "2026-12-29T03:15:50Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "efetch"
+    },
+    "gap-wristb": {
+      "term": "(finger[tiab] AND wrist[tiab] AND (vibrotactile[tiab] OR \"vibration detection\"[tiab]) AND threshold[tiab]) AND (psychophysics OR perception) AND (human OR participants) AND (null OR variability OR impairment OR masking) AND english[lang] AND (\"1000/01/01\"[dp] : \"2026/12/28\"[dp])",
+      "sha256": "a2983251c4a231d54cdca471f280ce3868343fd628ad45ac23e1ab89fea69519",
+      "total": 0,
+      "returned": [],
+      "retained": [],
+      "event": {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&tool=PerceptionIndex&term=%28finger%5Btiab%5D+AND+wrist%5Btiab%5D+AND+%28vibrotactile%5Btiab%5D+OR+%22vibration+detection%22%5Btiab%5D%29+AND+threshold%5Btiab%5D%29+AND+%28psychophysics+OR+perception%29+AND+%28human+OR+participants%29+AND+%28null+OR+variability+OR+impairment+OR+masking%29+AND+english%5Blang%5D+AND+%28%221000%2F01%2F01%22%5Bdp%5D+%3A+%222026%2F12%2F28%22%5Bdp%5D%29&retmax=100&sort=pub_date&retmode=json",
+        "sha256": "a2983251c4a231d54cdca471f280ce3868343fd628ad45ac23e1ab89fea69519",
+        "retrieved_at": "2026-12-29T03:15:51Z",
+        "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+        "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+      },
+      "event_type": "esearch"
+    }
+  },
+  "decisions": {
+    "37803218": {
+      "doi": "10.1007/s00405-023-08255-8",
+      "status": "access-open",
+      "reason": "Unilateral aid study lists localization and gain but the abstract gives no matched localization stimulus, criterion or result. Seek full protocol."
+    },
+    "34923555": {
+      "doi": "10.1097/AUD.0000000000001189",
+      "status": "exclude",
+      "reason": "Pediatric singing accuracy is a production endpoint."
+    },
+    "31689608": {
+      "doi": "10.1016/j.ijporl.2019.109729",
+      "status": "exclude",
+      "reason": "Paired quiet pure-tone data concern ages 4–17. Localization is self-rated."
+    },
+    "30998543": {
+      "doi": "10.1097/AUD.0000000000000730",
+      "status": "exclude",
+      "reason": "Worse aided localization in pediatric gaze trials cautions against assuming benefit. No adult sample."
+    },
+    "29194080": {
+      "doi": "10.1097/AUD.0000000000000525",
+      "status": "insufficient",
+      "reason": "Adult pitch-glide discrimination improved with contralateral aid added to CI. CI-only comparison retains electrical input. Unaided thresholds are correlates. Preserve as related device evidence."
+    },
+    "21864470": {
+      "doi": "10.3766/jaaa.22.6.2",
+      "status": "access-open",
+      "reason": "Officers had a direct aided versus unaided spatial comparison. Preserve nonsignificant left/right change and front/back errors in some participants. The abstract leaves stimulus identity, geometry details and criterion unresolved. Quiet and noise speech effects cannot fill these gaps."
+    },
+    "20634774": {
+      "doi": "10.1097/MAO.0b013e3181eb3242",
+      "status": "exclude",
+      "reason": "Cantonese lexical contrast task in children."
+    },
+    "17092570": {
+      "doi": "10.1016/j.ijporl.2006.09.014",
+      "status": "exclude",
+      "reason": "Pediatric bone-anchored device study includes no detected unilateral localization benefit."
+    },
+    "16908876": {
+      "doi": "10.1044/1092-4388(2006/057)",
+      "status": "exclude",
+      "reason": "Infant babbling outcomes."
+    },
+    "8219300": {
+      "doi": null,
+      "status": "exclude",
+      "reason": "Single adult phoneme recovery across ears and time. Similar thresholds do not test aid switching."
+    },
+    "24112371": {
+      "doi": "10.1186/1743-0003-10-105",
+      "status": "insufficient",
+      "reason": "Wrist and hand provide noise while fingertips receive monofilament and two-point tests. Improved light touch and nonsignificant two-point change do not compare vibration detection at matched finger and wrist contacts."
+    }
+  },
+  "availability": [
+    {
+      "url": "https://api.openalex.org/works?filter=doi%3A10.1007%2Fs00405-023-08255-8%7C10.1097%2FAUD.0000000000000525%7C10.3766%2Fjaaa.22.6.2&per_page=20&select=doi%2Copen_access%2Clocations",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f3996656-db9d-4fe4-87aa-11360430bf7f",
+      "host": "api.openalex.org",
+      "status": 200,
+      "sha256": "270a0b3a5283df4c392a34e911f823cfeaf459784f108f2c96e4ea3494d3525c",
+      "retrieved_at": "2026-12-29T03:19:45Z"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00405-023-08255-8",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f3996656-db9d-4fe4-87aa-11360430bf7f",
+      "status": "HTTP Error 503: Backend is unhealthy",
+      "retrieved_at": "2026-12-29T03:19:46Z"
+    },
+    {
+      "url": "https://doi.org/10.1097/AUD.0000000000000525",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f3996656-db9d-4fe4-87aa-11360430bf7f",
+      "status": "HTTP Error 403: Forbidden",
+      "retrieved_at": "2026-12-29T03:19:47Z"
+    },
+    {
+      "url": "https://doi.org/10.3766/jaaa.22.6.2",
+      "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+      "capture": "exec-f3996656-db9d-4fe4-87aa-11360430bf7f",
+      "status": "HTTP Error 403: Forbidden",
+      "retrieved_at": "2026-12-29T03:19:48Z"
+    }
+  ]
+}

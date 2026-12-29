@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889552.1/mmc1.xlsx",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5fae7e81-712f-4b12-8495-5d1f5bd30c28-mmc1.xlsx",
+    "sha256": "805bcffbb161e9cd088f11d62d2efcfb182260b172f79f428ae73e79c7595108",
+    "retrieved_at": "2026-12-29T03:10:32Z"
+  },
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889552.1/mmc2.docx",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5fae7e81-712f-4b12-8495-5d1f5bd30c28-mmc2.docx",
+    "sha256": "6a83c65cc5eb3a2654b7291c23b198e03856279b76dbbb4df2573208303436e6",
+    "retrieved_at": "2026-12-29T03:10:32Z"
+  },
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13291598.1/pnas.2536577123.sapp.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5fae7e81-712f-4b12-8495-5d1f5bd30c28-pnas.2536577123.sapp.pdf",
+    "sha256": "cbfb8dcac2fa22439986d2d8aafb18e9c607a4c8205fc28a2e1416598a27d3ee",
+    "retrieved_at": "2026-12-29T03:10:32Z"
+  }
+]

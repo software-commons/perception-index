@@ -1,0 +1,10 @@
+{
+  "id": "experiment-chair-rotation",
+  "kind": "experiment",
+  "claim": {
+    "id": "chair-rotation",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "experiment-finger-localization",
+  "kind": "experiment",
+  "claim": {
+    "id": "finger-localization",
+    "kind": "claim",
+    "revision": 2
+  },
+  "owner": "software-commons/perception-index"
+}

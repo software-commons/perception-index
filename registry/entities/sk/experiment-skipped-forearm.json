@@ -1,0 +1,10 @@
+{
+  "id": "experiment-skipped-forearm",
+  "kind": "experiment",
+  "claim": {
+    "id": "skipped-forearm",
+    "kind": "claim",
+    "revision": 2
+  },
+  "owner": "software-commons/perception-index"
+}

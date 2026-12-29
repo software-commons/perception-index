@@ -1,0 +1,10 @@
+{
+  "id": "experiment-tone-order-noise",
+  "kind": "experiment",
+  "claim": {
+    "id": "tone-order-noise",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

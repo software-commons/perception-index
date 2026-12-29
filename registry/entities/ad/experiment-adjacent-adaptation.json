@@ -1,0 +1,10 @@
+{
+  "id": "experiment-adjacent-adaptation",
+  "kind": "experiment",
+  "claim": {
+    "id": "adjacent-adaptation",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

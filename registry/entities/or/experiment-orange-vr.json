@@ -1,0 +1,10 @@
+{
+  "id": "experiment-orange-vr",
+  "kind": "experiment",
+  "claim": {
+    "id": "orange-vr",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

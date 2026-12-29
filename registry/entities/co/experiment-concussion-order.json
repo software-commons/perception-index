@@ -1,0 +1,10 @@
+{
+  "id": "experiment-concussion-order",
+  "kind": "experiment",
+  "claim": {
+    "id": "concussion-order",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

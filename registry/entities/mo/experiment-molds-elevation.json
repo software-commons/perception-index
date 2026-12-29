@@ -1,0 +1,10 @@
+{
+  "id": "experiment-molds-elevation",
+  "kind": "experiment",
+  "claim": {
+    "id": "molds-elevation",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

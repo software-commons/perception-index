@@ -1,0 +1,10 @@
+{
+  "id": "experiment-filter-caps",
+  "kind": "experiment",
+  "claim": {
+    "id": "filter-caps",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

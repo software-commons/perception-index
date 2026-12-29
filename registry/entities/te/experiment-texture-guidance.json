@@ -1,0 +1,10 @@
+{
+  "id": "experiment-texture-guidance",
+  "kind": "experiment",
+  "claim": {
+    "id": "texture-guidance",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

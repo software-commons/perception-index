@@ -1,0 +1,10 @@
+{
+  "id": "experiment-roll-direction-sham",
+  "kind": "experiment",
+  "claim": {
+    "id": "roll-direction-sham",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

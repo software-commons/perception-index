@@ -1,0 +1,37 @@
+[
+  {
+    "review": "43239402",
+    "reference": 7,
+    "pmid": "5437004",
+    "decision": "No abstract in the PubMed record. No threshold extracted.",
+    "status": "inaccessible"
+  },
+  {
+    "review": "43239402",
+    "reference": 9,
+    "pmid": "36180497",
+    "decision": "Spatial context modeling. Does not compare photopic and mesopic illumination.",
+    "status": "exclude"
+  },
+  {
+    "review": "42281115",
+    "reference": 7,
+    "pmid": "26576626",
+    "decision": "Eye-tracked localization under induced conductive loss. Different response protocol from maze turns. Do not pool.",
+    "status": "context"
+  },
+  {
+    "review": "42281115",
+    "reference": 8,
+    "pmid": "11515953",
+    "decision": "Auditory accompaniment of target identification. Not a direct simultaneity judgment.",
+    "status": "context"
+  },
+  {
+    "review": "43239402",
+    "reference": 45,
+    "pmid": "41442797",
+    "decision": "Targeted challenge outside method recursion. Reported similar spacing across luminances at 10 degrees using orientation matching and filter goggles. Different eccentricity, task and optics prevent replacing the 12-degree letter result.",
+    "status": "counterevidence"
+  }
+]

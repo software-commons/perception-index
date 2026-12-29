@@ -1,4 +1,4 @@
-"""Build and query the synthetic Perception Index using Commons Engine."""
+"""Build and query a Perception Index draft using Commons Engine."""
 import argparse
 from pathlib import Path
 
@@ -27,15 +27,24 @@ def choose(test, yes, no):
     return {"if": [test, yes, no]}
 
 
-def operations(profile):
+def operations(profile, *, reported=False):
     def op(kind, explanation, **options):
         return dict(kind=kind, explanation=explanation, evidence=["policy"], **options)
 
+    description = "Inspect original study conditions" if reported else "Inspect original synthetic conditions"
     search = profile["search"]
     conditions = profile["conditions"]
+    filters = [match(k) for k in search]
+    explanation = "Exact metadata matches only. Inspect each id before use."
+    if reported:
+        filters = [{"any": [match(k), {"eq": [{"input": k}, literal("*")]}]} for k in search]
+        explanation = "Exact study metadata or explicit * for any value. Inspect conditions and limitations."
     checks, gaps, differences = [], [], []
     for key in conditions:
         missing = {"eq": [{"input": key}, literal("")]}
+        if reported:
+            missing = {"any": [missing, {"contains": [
+                literal(["unknown", "Unknown.", "Unknown. Hands hidden."]), {"field": key}]}]}
         gaps.append(missing)
         differences.append({"not": [{"any": [missing, match(key)]}]})
         checks.append(choose(missing, literal(key + "=missing "),
@@ -47,9 +56,9 @@ def operations(profile):
     requested = {"input": "conclusion"}
     allowed = {"contains": [literal(profile["conclusions"]), requested]}
     return {
-        "inspect": op("get", "Inspect original synthetic conditions and evidence, including unresolved facts."),
-        "find": op("filter", "Exact metadata matches only. Inspect each id before use.",
-                   inputs=dict.fromkeys(search, "string"), expression={"all": [match(k) for k in search]}),
+        "inspect": op("get", description + " and evidence, including unresolved facts."),
+        "find": op("filter", explanation,
+                   inputs=dict.fromkeys(search, "string"), expression={"all": filters}),
         "transfer": op("rule", "Missing conditions leave transfer uncertain. Any mismatch blocks transfer. "
                        "All matches mean context equality only.", inputs=dict.fromkeys(conditions, "string"),
                        output="string", expression=choose(available, {"concat": [verdict, *checks]}, literal("unavailable"))),
@@ -127,15 +136,15 @@ def query(engine, operation, inputs):
     return result
 
 
-def main():
+def cli(builder, default_path):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation")
     parser.add_argument("inputs", nargs="?", default="{}")
-    parser.add_argument("--file", type=Path, default=ROOT / "knowledge.json")
+    parser.add_argument("--file", type=Path, default=default_path)
     args = parser.parse_args()
     if VERSION != "1.1.1":
         parser.error("requires pinned Commons Engine 1.1.1")
-    raw = encode(project())
+    raw = encode(builder())
     if args.operation == "build":
         args.file.write_bytes(raw)
         print(digest(raw))
@@ -149,4 +158,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    cli(project, ROOT / "knowledge.json")

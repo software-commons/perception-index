@@ -1,0 +1,10 @@
+{
+  "id": "experiment-cone-flicker",
+  "kind": "experiment",
+  "claim": {
+    "id": "cone-flicker",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

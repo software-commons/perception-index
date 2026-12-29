@@ -1,0 +1,10 @@
+{
+  "id": "experiment-adult-trigram",
+  "kind": "experiment",
+  "claim": {
+    "id": "adult-trigram",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

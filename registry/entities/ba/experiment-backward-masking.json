@@ -1,0 +1,10 @@
+{
+  "id": "experiment-backward-masking",
+  "kind": "experiment",
+  "claim": {
+    "id": "backward-masking",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

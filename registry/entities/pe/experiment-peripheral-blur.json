@@ -1,0 +1,10 @@
+{
+  "id": "experiment-peripheral-blur",
+  "kind": "experiment",
+  "claim": {
+    "id": "peripheral-blur",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

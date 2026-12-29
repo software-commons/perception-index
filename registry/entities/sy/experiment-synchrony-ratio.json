@@ -1,0 +1,10 @@
+{
+  "id": "experiment-synchrony-ratio",
+  "kind": "experiment",
+  "claim": {
+    "id": "synchrony-ratio",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

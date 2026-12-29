@@ -1,0 +1,10 @@
+{
+  "id": "experiment-wearable-vibration",
+  "kind": "experiment",
+  "claim": {
+    "id": "wearable-vibration",
+    "kind": "claim",
+    "revision": 2
+  },
+  "owner": "software-commons/perception-index"
+}

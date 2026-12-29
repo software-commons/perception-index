@@ -1,0 +1,10 @@
+{
+  "id": "experiment-flash-click-window",
+  "kind": "experiment",
+  "claim": {
+    "id": "flash-click-window",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

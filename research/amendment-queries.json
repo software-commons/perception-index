@@ -1,0 +1,5 @@
+{
+  "detent": "(\"key switch\"[tiab] OR keyboard[tiab] OR detent[tiab]) AND (haptic[tiab] OR tactile[tiab]) AND (detent[tiab] OR \"key travel\"[tiab] OR \"key switch\"[tiab])",
+  "wrist": "finger[tiab] AND wrist[tiab] AND (vibrotactile[tiab] OR \"vibration detection\"[tiab]) AND threshold[tiab]",
+  "aided": "(\"hearing aid\"[tiab] OR \"hearing aids\"[tiab]) AND unaided[tiab] AND (tone[tiab] OR tones[tiab]) AND (onset[tiab] OR pitch[tiab] OR \"sound localization\"[tiab])"
+}
