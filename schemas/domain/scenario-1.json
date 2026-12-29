@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "task": {
+        "enum": [
+          "discrimination",
+          "detection",
+          "integration",
+          "localization"
+        ]
+      },
+      "modality": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "population": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "setting": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "signal": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "alternative": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "baseline": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "exposure": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "device": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "background": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "adaptation": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "lighting": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "geometry": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "site": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "channels": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "timing": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "feedback": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "response": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "criterion": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "threshold": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "definition": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "outcome": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "state": {
+        "enum": [
+          "provisional",
+          "conflicting",
+          "unknown",
+          "insufficient",
+          "withdrawn",
+          "inapplicable"
+        ]
+      },
+      "revision": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "limitations": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "opposes": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "task",
+      "modality",
+      "population",
+      "setting",
+      "signal",
+      "alternative",
+      "baseline",
+      "exposure",
+      "device",
+      "background",
+      "adaptation",
+      "lighting",
+      "geometry",
+      "site",
+      "channels",
+      "timing",
+      "feedback",
+      "response",
+      "criterion",
+      "threshold",
+      "definition",
+      "outcome",
+      "state",
+      "revision",
+      "limitations",
+      "opposes"
+    ],
+    "additionalProperties": false
+  }
+}

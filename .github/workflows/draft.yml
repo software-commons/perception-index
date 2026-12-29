@@ -1,0 +1,42 @@
+name: Synthetic draft
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  draft:
+    name: Perception validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          path: index
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/.github
+          ref: 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
+          path: standard
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/commons-engine
+          ref: a86b40ced8a6c064b47033a14bcfcbd16f16a35f
+          path: reader
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: "3.12"
+      - working-directory: index
+        run: |
+          python -I -m pip install -r ../standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
+          python -I -m pip install --no-index --no-build-isolation --no-deps ../reader
+          sha256sum -c SHA256SUMS
+          python -B -m unittest discover -s tests
+          python -B perception.py build --file ../rebuilt.json
+          cmp knowledge.json ../rebuilt.json
+          python -I -B ../standard/tools/qualification/knowledge.py knowledge.json fixtures/cases.json --fixture
