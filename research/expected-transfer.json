@@ -1,0 +1,564 @@
+{
+  "execution": "transfer_oracle / independent expectation derivation from baseline facts, profile and missing vocabulary. Single-line reports preview also exposed embedded legacy declaration. No builder, test answers or execution outputs inspected.",
+  "utc": "2026-12-29T19:42:59.183643+00:00",
+  "baseline": "7c59a9c0125c320200a13889c5ef5b677b8b954d",
+  "fields": [
+    "modality",
+    "task",
+    "population",
+    "setting",
+    "signal",
+    "alternative",
+    "baseline",
+    "exposure",
+    "device",
+    "background",
+    "adaptation",
+    "lighting",
+    "geometry",
+    "site",
+    "channels",
+    "timing",
+    "feedback",
+    "response",
+    "criterion"
+  ],
+  "field_markers": {
+    "adaptation": [
+      "No timed light adaptation specified.",
+      "No timed adaptation specified.",
+      "No timed adaptation specified for the passive task."
+    ],
+    "background": [
+      "Ambient noise unknown.",
+      "No added pitch masker specified, absolute presentation level unknown."
+    ],
+    "feedback": [
+      "Unknown.",
+      "adult-specific feedback unknown",
+      "No trial accuracy feedback described.",
+      "No feedback described."
+    ],
+    "lighting": [
+      "Unknown. Hands hidden.",
+      "Room lighting unspecified."
+    ],
+    "site": [
+      "Ear allocation unknown."
+    ]
+  },
+  "study": {
+    "counts": {
+      "slots": 1026,
+      "review_slots": 941,
+      "comparable_slots": 925,
+      "uncertain": 46,
+      "same context": 8
+    },
+    "records": {
+      "adjacent-adaptation": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "adult-trigram": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "exposure",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "advanced-heading": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "ankle-inversion": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "backward-masking": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "site"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "base-oil-touch": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "chair-rotation": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": []
+      },
+      "circadian-luminance": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "clinical-hue": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "exposure",
+          "background",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "cold-flutter": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "feedback"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "competing-modalities": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "concussion-order": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "cone-flicker": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "exposure",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "filter-caps": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "exposure",
+          "background",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "finger-localization": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background",
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "finger-pulse": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "flanker-spacing": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "flash-click-window": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "flashbeep-window": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "flutter-ten-five": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "foot-height": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "hand-filaments": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "implant-pitch-440": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background",
+          "feedback"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "interaural-lateralization": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "letter-spacing": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "maze-alarm": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "metamer-scaling": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "mirror-order": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": []
+      },
+      "molds-elevation": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background"
+        ],
+        "inapplicable": []
+      },
+      "noise-gap": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "site"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "orange-vr": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "passive-fingertip": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": []
+      },
+      "peripheral-blur": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "phase-one": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "pitch-feedback": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "background",
+          "adaptation",
+          "lighting",
+          "site"
+        ],
+        "inapplicable": []
+      },
+      "pitch-increment": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "site",
+          "feedback"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "pitch-sophistication": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "site",
+          "feedback"
+        ],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "pneumatic-localization": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "receding-acuity": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": []
+      },
+      "roll-direction-sham": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "skipped-forearm": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "speech-lead-window": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "stroke-position": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": []
+      },
+      "synchrony-ratio": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "tagged-color": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "texture-guidance": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "tone-error-noise": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "tone-order-noise": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "trained-hemifield": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation"
+        ],
+        "inapplicable": []
+      },
+      "translation-training": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting"
+        ],
+        "inapplicable": []
+      },
+      "vibration-adaptation": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "visible-hue": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "vr-hue-order": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "exposure",
+          "adaptation",
+          "feedback"
+        ],
+        "inapplicable": []
+      },
+      "wearable-vibration": {
+        "self_verdict": "uncertain",
+        "missing": [
+          "adaptation",
+          "lighting",
+          "feedback"
+        ],
+        "inapplicable": []
+      }
+    }
+  },
+  "synthetic": {
+    "counts": {
+      "slots": 114,
+      "review_slots": 114,
+      "comparable_slots": 76,
+      "same context": 4,
+      "unavailable_slots": 38,
+      "unavailable": 2
+    },
+    "records": {
+      "alerts": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "site"
+        ]
+      },
+      "detent": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "lighting"
+        ]
+      },
+      "masked": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "lighting",
+          "site"
+        ]
+      },
+      "paired": {
+        "self_verdict": "same context",
+        "missing": [],
+        "inapplicable": [
+          "site"
+        ]
+      },
+      "noise-a": {
+        "self_verdict": "unavailable",
+        "missing": [],
+        "inapplicable": [
+          "lighting",
+          "site"
+        ]
+      },
+      "noise-b": {
+        "self_verdict": "unavailable",
+        "missing": [],
+        "inapplicable": [
+          "lighting",
+          "site"
+        ]
+      }
+    }
+  },
+  "expectations": [
+    "Run separately through declarative reader and CLI. Use all own field values. Each unlisted field must match. Inapplicable n/a is known and compares literally. Same context implies no outcome equivalence.",
+    "Review slots exclude only null, empty and unknown. For each slot independently replace with empty, unknown or one space. Expect uncertain and changed field missing alongside existing gaps for every available row, or explicit validation error for unsupported encodings. Never infer mismatch. CLI omission must preserve this property.",
+    "Whole-field reserved markers on either side include field_markers for the corresponding field. Embedded unknown in longer factual text alone is insufficient. Test tab, multiple spaces, Unicode whitespace, padded and case-varied unknown. Require missing or explicit rejection. Reject invalid source types or propagate typed unknowns.",
+    "For every comparable slot, change to a distinct concrete value. Expect blocked with changed field mismatch even given a second missing field. Preserve all missing reasons. A concrete caller value cannot resolve a missing source.",
+    "Raw arguments omitted, extra, null, numeric, boolean, array or object require input error. Search wildcard * must never match transfer as wildcard. Reject unsupported syntax explicitly.",
+    "Conflict and withdrawal preclude context verdicts, including after caller mutations. Preserve unavailable status and cause, including both noise records. Simulate withdrawal separately from baseline data.",
+    "letter-spacing and alerts lighting alone missing implies uncertain. Changing device independently as well implies blocked, device mismatch and lighting missing."
+  ]
+}

@@ -1,9 +1,9 @@
 """Export unqualified study reports from the SCES registry."""
 
 from commons_engine import Engine, digest, encode, parse
-from perception import ROOT, operations, cli
+from perception import ROOT, operations, cli, validate_context
 
-EDITION = "0.3.0-draft"
+EDITION = "0.4.0-draft"
 INDEX = "research/reports.json"
 CONTRACT = "schemas/domain/report-1.json"
 
@@ -34,14 +34,18 @@ def project(root=ROOT):
     records = root / "sces/records"
     contract = parse(raw(CONTRACT))
     reports = parse(raw("registry/reports.json"))
+    changes = parse(raw("registry/reclassifications.json"))
+    if any(reports.get(key) != 2 for key in changes):
+        raise ValueError("unselected reclassification")
     expected = {"status-" + key + "--1.json" for key in reports}
     expected.update("status-" + key + "-r2--1.json" for key, rev in reports.items() if rev == 2)
+    expected.update("status-" + key + "--2.json" for key in changes)
     if {p.name for p in (records / "disposition").glob("*.json")} != expected:
         raise ValueError("unexpected disposition history")
     if any((root / "sces/advisories").glob("*.json")):
         raise ValueError("reassess withdrawal before projecting")
     profile = parse(raw("fixtures/profile.json"))
-    if (set(profile["conditions"]) != set(contract["fields"]) - {
+    if (profile["missing"] != contract["missing"] or set(profile["conditions"]) != set(contract["fields"]) - {
             "area", "threshold", "definition", "statement", "outcome", "title", "edition", "rights",
             "locator", "passage", "captured", "limitations", "reported-modality"}
             or profile["search"] != ["modality", "task", "population", "setting"]
@@ -55,7 +59,23 @@ def project(root=ROOT):
         suffix = "-r2" if revision == 2 else ""
         if suffix:
             prior, _ = lookup("disposition", "status-" + key)
-            if prior["verification"] != "review-failed":
+            if key in changes:
+                before, old_path = lookup("claim", key)
+                after, new_path = lookup("claim", key, revision)
+                change = changes[key]
+                event, _ = lookup("disposition", "status-" + key, 2)
+                if (event["target"] != prior["target"] or event["evidence"] != "superseded"
+                        or event["successor"] != dict(kind="claim", id=key, revision=2)
+                        or event["replaces"] != dict(kind="disposition", id=prior["id"], revision=1)):
+                    raise ValueError("incomplete supersession")
+                if (prior["target"] != dict(kind="claim", id=key, revision=1)
+                        or prior["verification"] != "independently-reviewed"
+                        or prior["evidence"] != "supported" or not change["reason"].strip()
+                        or inputs[old_path] != change["previous"] or inputs[new_path] != change["current"]
+                        or before["predicate"] == after["predicate"]
+                        or dict(before, predicate=after["predicate"], revision=revision) != after):
+                    raise ValueError("unverified task reclassification")
+            elif prior["verification"] != "review-failed":
                 raise ValueError("recheck prior disposition")
         claim, filename = lookup("claim", key, revision)
         edge, _ = lookup("dependency", "report-" + key, revision)
@@ -115,6 +135,7 @@ def project(root=ROOT):
                      passage=edge["citation"]["locator"], captured=source["captured_sha256"])
         if set(facts) != set(contract["fields"]):
             raise ValueError("missing or undeclared report fields")
+        validate_context(facts, profile)
         alias = source["id"]
         if source["revision"] > 1:
             alias += "-r" + str(source["revision"])
@@ -139,7 +160,7 @@ def project(root=ROOT):
                source=digest(encode(inputs)), requires=["filter", "get", "rule"],
                schema=dict(id="perception/reported", edition="1.0.0", fields=contract["fields"]),
                records=rows, evidence=ledger, rules=dict(edition=EDITION, operations=operations(
-                   profile, reported=True, missing_values=contract["missing"])),
+                   profile, reported=True)),
                coverage=contract["coverage"])
     Engine(doc)
     return doc

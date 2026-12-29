@@ -4,7 +4,7 @@
   "claim": {
     "id": "flashbeep-window",
     "kind": "claim",
-    "revision": 1
+    "revision": 2
   },
   "owner": "software-commons/perception-index"
 }

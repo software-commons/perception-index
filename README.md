@@ -44,10 +44,20 @@ Use the engine's describe method for exact argument names and result types. The 
 |---|---|---|
 | find | Four case-sensitive strings. Study searches also accept `*` per field. Filter returns matched, excluded and unresolved IDs. CLI adds inspected records in details. | No matches imply no matching record in this file. Check both opposing rows even when metadata matches. |
 | inspect | Supply an id. Returns original facts, typed links, revision evidence and unknown fields. | Missing thresholds stay null. A record's unresolved status can reflect a single missing field. |
-| transfer | Supply id and proposed strings for the 19 fields in fixtures/profile.json. CLI maps omitted conditions to empty strings. Raw engine requires every input. | Any changed condition blocks. Otherwise any blank or study field marked unknown by the rule vocabulary makes transfer uncertain. Exact matches only establish context equality. Literal n/a denotes an explicitly inapplicable condition. |
+| transfer | Supply id and proposed strings for the 19 fields in fixtures/profile.json. CLI maps omitted conditions to empty strings. Raw engine requires every input. | A known change blocks. Otherwise any missing condition makes transfer uncertain. See the input contract below. Exact matches only establish context equality. Literal n/a denotes an explicitly inapplicable condition. |
 | distinguish | Supply id and conclusion. Reports same or different task for detection, discrimination, localization and integration. | Other questions are out of scope. Single-channel findings cannot establish a joint benefit. |
 
 For transfer and task decisions an unavailable outcome propagates as null with unresolved or conflicting status. Always inspect status, trace, unknown fields and the value together. Unknown operations, wrong types and extra fields fail. No ranking or composition basis, numerical conversion, pooling, cross-device certification, decision UI or specialized algorithm is included.
+
+## Transfer input contract
+
+Both clients and the raw reader use the same declarative rule. The source exporter requires unpadded nonempty condition strings and rejects the reserved wildcard and NUL. Represent an unknown source value with `unknown` or a field-specific marker from fixtures/profile.json. The study schema must agree with this vocabulary. On either side the generic marker is case-insensitive. Field markers are whole strings with exact case in the named dimension. Embedded uncertainty in a longer known description remains visible for human review. A value of `n/a` is known, explicitly inapplicable and compares literally.
+
+Raw calls require id and all 19 string conditions. The CLI alone fills omitted conditions with empty strings. Empty strings, whitespace-only strings and text with leading or trailing whitespace are treated as missing without trimming a known value into a match. The whitespace set is Python 3.12 str.isspace, encoded in the package. Interior spaces remain significant. A standalone star is a wildcard only in study find. A star as the entire transfer condition or any embedded NUL yields `invalid input` and the offending field names. Extra arguments, a missing id and non-string arguments are errors. No malformed condition supplies evidence of a factual difference.
+
+Read status before value. Unavailable outcomes such as withdrawn and conflicting evidence prevent a context verdict. For valid available inputs, inspect all 19 reasons. A mismatch between two known values takes precedence over missing information elsewhere. An exact match says nothing about the equivalence of measurements or outcomes.
+
+For many comparisons run `python -B observations.py transfer --jsonl < proposals.jsonl` in a shell supporting input redirection. Use one UTF-8 JSON object per line. Each answer is one JSON line in order. The first malformed request stops the stream with a line number. The regular single-object commands still work. [Regression evidence and task decisions](research/follow-up.md) explain the reviewed changes.
 
 ## Maintenance
 
@@ -69,4 +79,4 @@ python -B perception.py build --file ../rebuilt.json
 python -I -B ../standard/tools/qualification/knowledge.py knowledge.json fixtures/cases.json --fixture
 ```
 
-For a Git checkout also run the registry command with `--base 3c63b52f99ad53a987c6df1e1be239b91ba6495d` at this checkpoint. Compare ../reports.json to research/reports.json and ../rebuilt.json byte for byte to knowledge.json. The unit suite also checks the committed projection and repeats the build. For intentional edits use `python -B perception.py build` to replace the projection after reviewing the source changes.
+For a Git checkout also run the registry command with `--base 7c59a9c0125c320200a13889c5ef5b677b8b954d` at this checkpoint. Compare ../reports.json to research/reports.json and ../rebuilt.json byte for byte to knowledge.json. The unit suite also checks the committed projection and repeats the build. For intentional edits use `python -B perception.py build` to replace the projection after reviewing the source changes.

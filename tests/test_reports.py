@@ -82,7 +82,7 @@ class StudyReports(TestCase):
             root = Path(folder)
             for name in ("sces", "schemas", "fixtures", "registry"):
                 shutil.copytree(ROOT / name, root / name)
-            for rel in ("records/claim/letter-spacing--1.json", "artifacts/group-early-inspection.jsonl",
+            for rel in ("records/claim/flashbeep-window--1.json", "records/claim/letter-spacing--1.json", "artifacts/group-early-inspection.jsonl",
                         "records/disposition/status-letter-spacing--2.json"):
                 path = root / "sces" / rel
                 self.assertEqual(path.exists(), not rel.endswith("--2.json"))
