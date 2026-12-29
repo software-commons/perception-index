@@ -135,7 +135,7 @@ class Draft(TestCase):
 
     def test_compatible_rule_addition(self):
         doc = project()
-        doc["edition"] = doc["rules"]["edition"] = "0.1.1-synthetic"
+        doc["edition"] = doc["rules"]["edition"] = "0.2.1-synthetic"
         doc["rules"]["operations"]["has-channel"] = dict(
             kind="rule", explanation="Compare the exact available channel set.",
             evidence=["policy"], inputs={"requested": "string"}, output="boolean",
@@ -154,7 +154,7 @@ class Draft(TestCase):
 
     def test_addition(self):
         self.rows.append(self.rows[0] | dict(id="second-panel", device="panel B"))
-        self.profile["edition"] = "0.1.1-synthetic"
+        self.profile["edition"] = "0.2.1-synthetic"
         reader = Engine(build(self.rows, self.profile, load(SCHEMA)))
         result = query(reader, "find", {k: self.rows[0][k] for k in self.profile["search"]})
         self.assertEqual(result["value"]["matched"], ["alerts", "second-panel"])

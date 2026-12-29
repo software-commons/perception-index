@@ -1,0 +1,269 @@
+{
+  "started": "2026-12-29T19:42:58Z",
+  "completed": "2026-12-29T19:45:49Z",
+  "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+  "harness": "Codex desktop",
+  "model": "GPT-6",
+  "baseline": "7c59a9c0125c320200a13889c5ef5b677b8b954d",
+  "rule": "Classify by the reported estimate. Joint cross-modal timing or competition counts as integration. Within-sense order counts as discrimination even under cueing. No inference of fusion, advantage or equivalent measures.",
+  "limits": "PI-01 retained originals only. Hash and claim references identify the starting revisions. Existing scope, rights, exclusions and unresolved evidence stand. Reopen on changed methods or challenge. Independent review pending.",
+  "records": [
+    {
+      "id": "competing-modalities",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-db610d7c-a5c4-4098-aeb1-2d4ce8a6a68e",
+      "retrieved_at": "2026-12-29T19:44:10Z",
+      "sha256": "302102b194931d2e6f0200ed67a45c96f3cfbece5f11ea74d1df1ad511db681a",
+      "acquisition": "PMC13816297",
+      "locator": "PMC13816297.1, Methods, Sample, Colavita-paradigm and Colavita dominance. Results, Sample description and Colavita outcomes, Figure 1. Discussion, Limitations. XML body paragraphs 5–8, 11, 13, 19, 32 zero-based.",
+      "claim_sha256": "ee4e52d81d2cbe5769d48f3b36a5297b2b753981a06bb6401654e067288ddb68",
+      "predicate": "integration",
+      "reasoning": "On the 40 programmed simultaneous audiovisual trials the first-modality choice estimates visual dominance in competition. The separate 80 trials of each single modality assess accuracy. A modality key alone does not imply identification accuracy on paired trials or verify hardware synchrony.",
+      "source": {
+        "kind": "source",
+        "id": "pmid-42870001",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 42870001, DOI 10.1007/s00406-026-02409-5, PMC13816297",
+      "response": "Report first perceived modality with A or L via left or right index finger, mapping counterbalanced.",
+      "criterion": "Visual responses divided by audiovisual choices, estimated marginal means from bias-reduced logistic regression adjusting for age and sex.",
+      "outcome": "ADHD 43.4% (95% CI 40.1–46.7), controls 68.8% (64.9–72.4). Reported odds ratio 0.35 (0.28–0.44), q < .001.",
+      "limitations": [
+        "Programmed timing only. No simultaneity response or varied delays. Age, sex and depressive burden differed. Medication effects remain possible.",
+        "Programmed onset only. Adjusted response choice cannot distinguish sensory priority from response preference. No individual records for refitting."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "concussion-order",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-666708d3-e41f-4794-ab6c-0650f2788e1c",
+      "retrieved_at": "2026-12-29T19:44:15Z",
+      "sha256": "bfe27defb937e045965117df4729109e0df74816b5e11e83967783c5185ae96f",
+      "acquisition": "PMC5908974",
+      "locator": "PMC5908974.1, Materials and Methods, Participants, Experimental Setup, Experimental Tasks and Statistical Analysis Eq. 2. Results Fig. 3 and Bayesian paragraph. Discussion limitations. XML body paragraphs 5, 9–16, 19–21, 30 zero-based.",
+      "claim_sha256": "cb196e3d68dc45272d5749cb3e706991a3ec559639b6eb7dba4201963fab1903",
+      "predicate": "integration",
+      "reasoning": "The order response compares the auditory and visual events directly. Equation 2 treats sigmoid b as an audiovisual binding proxy. The label JND could suggest simple discrimination, but its estimate depends on relative timing across modalities. Preserve outlier uncertainty and keep the separate Gaussian simultaneity analysis distinct.",
+      "source": {
+        "kind": "source",
+        "id": "pmid-29706877",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 29706877, DOI 10.3389/fnhum.2018.00139, PMC5908974",
+      "response": "Right arrow for auditory first or left for visual first.",
+      "criterion": "Scale parameter b of the fitted order sigmoid in Equation 2, treated by authors as a just noticeable difference.",
+      "outcome": "Wider proxy with history, U = 163, reported p = .008, Bayesian independent t-test BF10 = 1.378.",
+      "limitations": [
+        "Small unbalanced self-report groups with outliers and no direct verification that all participants saw the brief flash reliably. No causal or return-to-activity inference.",
+        "Test sidedness not explicit. No individual fits for tie checks or Bayesian replay. Outliers, self-report and weak Bayes factor limit inference."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "flash-click-window",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-0cf3408c-5171-4def-8337-3db4961a4934",
+      "retrieved_at": "2026-12-29T19:44:49Z",
+      "sha256": "57296d3c425d98d996c7eaa8d14032ae9cfd438ef0741eb34aaa7202001f5497",
+      "acquisition": "PMC5466335",
+      "locator": "PMC5466335.1, Materials and methods, Participants paragraphs 1–2, Apparatus and stimuli, Procedure and Analysis paragraphs 1–2. Results, Binocular viewing condition, Main group analysis paragraph 1 and Table 2 window width and PSS rows. Amblyopia severity paragraph 1 and Monocular viewing conditions paragraph 1.",
+      "claim_sha256": "d508f7ad823402ec0e51db8019564d03f5e092bd55239b0e85c374c489fa1d20",
+      "predicate": "integration",
+      "reasoning": "One pair per judgment yields an audiovisual synchrony curve. The binocular result uses the full distance between 50% crossings of a truncated Gaussian, 500 minus 366 = 134 ms. The PSS comparison was nonsignificant. The six-person monocular subset cannot replace the main groups. Similar buttons do not imply the same width definition as flashbeep.",
+      "additional_capture": "exec-87c4f1e9-3887-4e4b-9a47-1801b37d7205",
+      "source": {
+        "kind": "source",
+        "id": "pmid-28598996",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 28598996, DOI 10.1371/journal.pone.0179516, PMC5466335",
+      "response": "Single-interval forced choice by gamepad between simultaneous and nonsimultaneous.",
+      "criterion": "Width between the two 50% simultaneous-response crossings of each maximum-likelihood truncated Gaussian fit.",
+      "outcome": "Mean (SD) 500 (136) ms versus 366 (91) ms. Reported difference 134 ms, one-way ANOVA F(1,32) = 11.313, p = 0.002.",
+      "limitations": [
+        "A joint timing judgment does not establish sensory fusion, a benefit over isolated channels, an individual delay limit or an effect of losing one eye. Small clinical groups and severity differences limit transfer.",
+        "No unrounded individual fits. Six monocular cases cannot justify extending this comparison to a viewing change."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "flashbeep-window",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-54bd2b4a-8d8e-44bf-a303-5f62dc833411",
+      "retrieved_at": "2026-12-29T19:43:53Z",
+      "sha256": "23e848dd283c3ebd165278e346a99d76b4139325bf35d790d7d46dec3aa1f499",
+      "acquisition": "inst33314710-0",
+      "locator": "Institute of Psychology 311026/38201, Zhou et al., pp. 670–671 Participants and Audiovisual Temporal Integration, Eq. 1 and Fig. 2, pp. 672–673 Behavioral Results and Table 1 Flashbeep_TBW with footnote a.",
+      "claim_sha256": "aba15294dad28e6b0af793b80b94dd8de049a59266b5b498399567b63936ad8f",
+      "predicate": "integration",
+      "reasoning": "The button distinguishes two responses, but the fitted quantity is the temporal binding window of paired auditory and visual events across relative delays. Equation 1 uses one individual Gaussian SD. Neither a yes/no choice nor the visual form alone establishes single-channel discrimination. Keep the flash-click crossing criterion separate.",
+      "additional_capture": "exec-0f5b9de8-fa8f-48d6-a8ff-e03f9b539415",
+      "source": {
+        "kind": "source",
+        "id": "pmid-33314710",
+        "revision": 1
+      },
+      "previous_predicate": "discrimination",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 33314710, DOI 10.1002/aur.2456, archived PDF 23e848dd283c",
+      "response": "Button press indicating whether the pair appeared simultaneous.",
+      "criterion": "Fit Gaussian to individual percentages of simultaneous responses by onset difference. Exclude if synchrony exceeded group mean by over two SD at either extreme or fell more than two SD below mean at zero.",
+      "outcome": "Table 1 flashbeep width mean 198.34 ms, between-person SD 63.74 ms, range 76.53–381.72 ms. Mean adjusted R² 0.78.",
+      "limitations": [
+        "Response-based exclusions and fixed task order. Largest fitted width exceeds the maximum absolute tested delay. No measured hardware latency, absent-channel condition, clinical cohort or directly observed cutoff established.",
+        "Individual responses unavailable in PDF for refitting. Width exceeds delay grid in some fits. No clinical inference or channel omission test."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "mirror-order",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-2a8bf317-bf9e-48bb-80d5-2aa3432d5e59",
+      "retrieved_at": "2026-12-29T19:44:48Z",
+      "sha256": "0db95bbc7cea2ee01d11477031794089074c7b1df6d3bdb599489b8e7014a54f",
+      "acquisition": "alternate-277",
+      "locator": "UCLouvain 2078.5/282131, manuscript paper mirror - V3. final.docx, word/document.xml zero-based w:p 10, 12–15, 17–24, 27–32 (2.1), 60, 62–63 (3.1), 74 (3.3.2), 83 and 86 (Discussion).",
+      "claim_sha256": "74c67d84bd9e6992266574f4fa4bebe857c7b2d27499f3e5a15514ba6984a2b3",
+      "predicate": "discrimination",
+      "reasoning": "The preceding hand cue can bias attention across senses. The varied delay and verbal first or second response compare the left and right LEDs only. The signed, averaged logistic midpoint is a visual order estimate conditional on cue and view. The slope comparison is separate.",
+      "additional_capture": "exec-05bf1a6f-464f-47d0-ad8c-cecc6b38e334",
+      "source": {
+        "kind": "source",
+        "id": "pmid-42988064",
+        "revision": 1
+      },
+      "previous_predicate": "discrimination",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 42988064, DOI 10.1016/j.bbr.2026.116572, repository manuscript 0db95bbc7cea",
+      "response": "Verbally identify left or right as first in one block and second in the other per view, emphasizing accuracy.",
+      "criterion": "Final logistic midpoint per cue side, view and response mode at equal first judgments. Right-cue midpoint sign reversed before side averaging. Modes averaged. Unstable fits excluded by protocol.",
+      "outcome": "Mirror mean 23.09 ms (SD 9.69), far 16.04 ms (SD 9.57), t(18) = 2.980, p = 0.008, d = 0.684.",
+      "limitations": [
+        "Fixation unverified. Hand visibility and physical target distance varied together. No absent-cue condition. The slope comparison was nonsignificant (p = 0.085). This midpoint indicates response bias and cannot establish a minimum discriminable delay.",
+        "No paired trial data examined to refit curves or estimate covariance. Fixation unmonitored, distance and hand visibility covary, both conditions cued. Medication screening concerns psychotropics and recent analgesics. No inference about minimum discriminable delay."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "speech-lead-window",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-44a15ec9-d2b0-40a8-9b4d-d44d0d10fd25",
+      "retrieved_at": "2026-12-29T19:44:46Z",
+      "sha256": "031d4a4edbc0d667aafc9b38bca91ae3bb68bb951cd010f810ebe4e081693c24",
+      "acquisition": "PMC9935937",
+      "locator": "PMC9935937.1, Sections 2.1–2.3.3 and 3.1, Fig. 3A. XML body paragraphs 6–7, 9–12, 14, 25–26 zero-based.",
+      "claim_sha256": "726660b5dfb856b8a2f3d66c5bd6588dbfe7bc8dbb8b650265e6d6f4d65366c5",
+      "predicate": "integration",
+      "reasoning": "The pretest asks about temporal agreement between mouth movements and sound. Each width runs from the intersection of two sigmoids to the corresponding 50% crossing. The initial Gaussian and the later EEG trials serve separate purposes. A binary report does not turn this into speech identification.",
+      "additional_capture": "exec-7239cfa4-5db0-4011-a8ac-ccbae4ac8256",
+      "source": {
+        "kind": "source",
+        "id": "pmid-36816126",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 36816126, DOI 10.3389/fnins.2023.1067632, PMC9935937",
+      "response": "F for synchronous, J for asynchronous after green cue.",
+      "criterion": "Distance from intersection of two fitted sigmoids to each side’s 50% synchronous-response crossing after initial Gaussian fit.",
+      "outcome": "Visual first 273.37 ms (SEM 24.24), auditory first 198.05 ms (SEM 19.28), paired t(18) = 2.46, p = .024.",
+      "limitations": [
+        "Single slow syllable with anticipatory mouth movement. Fit exclusion applies to pretest. No speech comprehension or general delay tolerance inference.",
+        "Individual curves and paired covariance unavailable here. Results concern a single slow syllable."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "synchrony-ratio",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-f8f12864-7a17-44a8-b738-43bd54eb34be",
+      "retrieved_at": "2026-12-29T19:44:28Z",
+      "sha256": "e7beafc58c0e550bc1e23608ed03f73fb463e7dbd1b85627dbb2d68b48343cb7",
+      "acquisition": "PMC13685960",
+      "locator": "PMC13685960.1, Materials and Methods, Participants, MSI task and Behavioral analysis. Results, Patients showed altered audiovisual simultaneity judgment paragraphs 1–3. XML body paragraphs 7–9, 46, 48–51 zero-based.",
+      "claim_sha256": "649a06e6754a8efd86c30824ccbf6c40c92ac964e03cad4407d450cf482be630",
+      "predicate": "integration",
+      "reasoning": "The delayed square and tone are judged jointly. The estimate compares long-delay and ambiguous-delay synchrony percentages pooled over preceding contexts. A ratio is not a fitted width. The two extreme patient ratios could reflect response errors and their exclusion attenuates the pooled result.",
+      "source": {
+        "kind": "source",
+        "id": "pmid-42905830",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 42905830, DOI 10.1126/sciadv.aeh5819, PMC13685960",
+      "response": "Choose synchrony via pseudorandomized left or right mapping with letter prompts.",
+      "criterion": "Divide average percentage of synchronous reports for 750 and 1000 ms by average percentage for 100, 150 and 200 ms, pooling preceding auditory-first and visual-first contexts.",
+      "outcome": "Patients higher, U = 396, p = .018. Removing two patients with pooled ratios above one yielded U = 346, p = .050.",
+      "limitations": [
+        "A ratio cannot isolate absolute response rates. Potential response mapping errors, sparse long delays and education differences. Behavioral sample differs from joint imaging sample.",
+        "Individual ranks, ties and exact test settings unavailable. Treat p-values strictly as author reports. Do not infer a validated significance level or effect size. Recheck on correction."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "tone-order-noise",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-511b4719-5379-4c66-8dcf-8b1d0bb4c98b",
+      "retrieved_at": "2026-12-29T19:44:51Z",
+      "sha256": "a033150d9efe60c4cd576c8a69eb3b4b6205a9b0d542dc79c7d3d2b5bb4738d1",
+      "acquisition": "alternate-292",
+      "locator": "Hearing Research 477 (2026) 109677, p. 1 title and license, p. 2 §1.1, p. 3 §§1.4 and 2.1–2.4, pp. 5–7 §§5.1.1–5.1.5, p. 7 Table 7 HLP and Total columns.",
+      "claim_sha256": "b10226924c007de019adfdf52da8a563bf2e538bbc6b0cd3a4f7441af2c6d29c",
+      "predicate": "discrimination",
+      "reasoning": "The ordered alternatives are two tones in the same sense. Narrowband noise manipulates cue availability without adding a second sense. K-means summarizes accuracy across gaps. The three-group omnibus comparison cannot isolate a high-group effect or prove a particular auditory mechanism.",
+      "additional_capture": "exec-10001188-efce-4ff3-a0e6-e0ed3c2007da",
+      "source": {
+        "kind": "source",
+        "id": "pmid-42160920",
+        "revision": 1
+      },
+      "previous_predicate": "discrimination",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 42160920, DOI 10.1016/j.heares.2026.109677, archived PDF a033150d9efe",
+      "response": "Use labeled high and low keyboard keys to report order.",
+      "criterion": "K-means with three clusters on accuracy across gaps, high group characterized by high accuracy even at short gaps.",
+      "outcome": "Table 7 high group counts 6/34 versus 14/34. Three-category omnibus test χ²(2) = 7.14, p = .028.",
+      "limitations": [
+        "Data-driven categories, no fixed accuracy cutoff or single-gap probabilities. Both groups heard noise. No quiet contrast, fixed listener trait, unique mechanism or audiovisual generalization.",
+        "No trial vectors for redoing clustering. The omnibus comparison does not establish a pairwise high-only test or an effect against quiet."
+      ],
+      "event": "direct-inspection"
+    },
+    {
+      "id": "trained-hemifield",
+      "execution": "01a2c353-7a30-7532-a768-d9911650c0eb",
+      "capture": "exec-2b8249db-32f4-417c-ac5c-e140cb83b956",
+      "retrieved_at": "2026-12-29T19:44:40Z",
+      "sha256": "85c26c923ca62ecf40719c8211cb98b3f34e0f176e6dabfceb3063425f7244be",
+      "acquisition": "PMC12238671",
+      "locator": "PMC12238671.1, Method, Participants through Data Analysis. Results, Temporal Binding Window paragraphs 1–2 and Discussion paragraph 2. Zero-based XML body paragraphs 8–15, 26, 28, 30.",
+      "claim_sha256": "874b4a509c7702b3422cf5f77fa3b85d95973420c1b13ace444034110bfae4e2",
+      "predicate": "integration",
+      "reasoning": "The interval choice depends on audiovisual synchrony. The sum of two fitted accuracy offsets tracks the binding window by hemifield. Location stratifies the test. Separate fixation and catch responses do not measure target localization. Similar changes do not establish equivalent effects.",
+      "source": {
+        "kind": "source",
+        "id": "pmid-40397011",
+        "revision": 1
+      },
+      "previous_predicate": "integration",
+      "authority": "Primary study, reported protocol and result only.",
+      "edition": "PMID 40397011, DOI 10.1177/03010066251342010, PMC12238671",
+      "response": "Key 1 or 2 for synchronous interval, 0 for central flicker on 10% deviant trials.",
+      "criterion": "Sum of absolute offsets where separate auditory-leading and visual-leading logistic accuracy fits reached the midpoint between individual minimum baseline accuracy and perfect performance.",
+      "outcome": "Trained decrease 40 ms, untrained 28 ms. Test F(1,32) = 27.74, p < .001. Hemifield and interaction both p >= .308.",
+      "limitations": [
+        "No untreated group. Nonsignificant interaction does not establish identical effects. Fixation monitored indirectly without eye tracking.",
+        "No individual fits for ANOVA replay. No untreated comparator or direct eye tracking. Equal transfer is unproven."
+      ],
+      "event": "direct-inspection"
+    }
+  ]
+}

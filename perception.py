@@ -1,8 +1,9 @@
 """Build and query a Perception Index draft using Commons Engine."""
 import argparse
+import sys
 from pathlib import Path
 
-from commons_engine import Engine, VERSION, digest, encode, parse
+from commons_engine import DataError, Engine, VERSION, digest, encode, parse
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent
@@ -27,7 +28,41 @@ def choose(test, yes, no):
     return {"if": [test, yes, no]}
 
 
-def operations(profile, *, reported=False, missing_values=None):
+# Python 3.12 str.isspace, frozen for the portable package.
+SPACE = ("\t\n\v\f\r\x1c\x1d\x1e\x1f \x85\xa0\u1680"
+         + "".join(chr(i) for i in range(0x2000, 0x200b))
+         + "\u2028\u2029\u202f\u205f\u3000")
+BOUNDARY = "\0"
+
+
+def validate_context(facts, profile):
+    for key in profile["conditions"]:
+        value = facts[key]
+        if (not isinstance(value, str) or not value or value != value.strip(SPACE)
+                or BOUNDARY in value or value == "*"):
+            raise ValueError(f"invalid source condition: {key}")
+
+
+def unavailable(key, markers):
+    # The reader supports contains but no trim. Delimit both ends to distinguish
+    # outer padding from meaningful spaces inside a condition. NUL is reserved.
+    arg = {"input": key}
+    field = {"field": key}
+    boundary = literal(BOUNDARY)
+    wrapped = {"concat": [boundary, arg, boundary]}
+    padded = {"any": [{"contains": [wrapped, literal(token)]}
+                      for char in SPACE for token in (BOUNDARY + char, char + BOUNDARY)]}
+
+    def missing(value):
+        return {"any": [{"eq": [{"lower": [value]}, literal("unknown")]},
+                        {"contains": [literal(["", *markers]), value]}]}
+
+    # The exporter validates the source, so an exact copy cannot be padded.
+    return choose(missing(field), literal(True),
+                  choose(match(key), literal(False), choose(missing(arg), literal(True), padded)))
+
+
+def operations(profile, *, reported=False):
     def op(kind, explanation, **options):
         return dict(kind=kind, explanation=explanation, evidence=["policy"], **options)
 
@@ -41,16 +76,20 @@ def operations(profile, *, reported=False, missing_values=None):
         explanation = "Exact study metadata or explicit * for any value. Inspect conditions and limitations."
     checks, gaps, differences = [], [], []
     for key in conditions:
-        missing = {"eq": [{"input": key}, literal("")]}
-        if reported:
-            missing = {"any": [missing, {"contains": [
-                literal(["unknown", *missing_values.get(key, [])]), {"field": key}]}]}
+        missing = unavailable(key, profile["missing"].get(key, []))
         gaps.append(missing)
         differences.append({"not": [{"any": [missing, match(key)]}]})
         checks.append(choose(missing, literal(key + "=missing "),
                              choose(match(key), literal(key + "=match "), literal(key + "=mismatch "))))
+    invalid = [{"any": [{"eq": [{"input": key}, literal("*")]},
+                        {"contains": [{"input": key}, literal(BOUNDARY)]}]} for key in conditions]
     verdict = choose({"any": differences}, literal("blocked "),
                      choose({"any": gaps}, literal("uncertain "), literal("same context ")))
+    comparison = choose({"any": invalid},
+                        {"concat": [literal("invalid input "), *[
+                            choose(test, literal(key + "=invalid "), literal(""))
+                            for key, test in zip(conditions, invalid)]]},
+                        {"concat": [verdict, *checks]})
     # Reading the outcome propagates disputed or unavailable evidence into decisions.
     available = {"eq": [{"field": "outcome"}, {"field": "outcome"}]}
     requested = {"input": "conclusion"}
@@ -60,8 +99,8 @@ def operations(profile, *, reported=False, missing_values=None):
         "find": op("filter", explanation,
                    inputs=dict.fromkeys(search, "string"), expression={"all": filters}),
         "transfer": op("rule", "Missing conditions leave transfer uncertain. Any mismatch blocks transfer. "
-                       "All matches mean context equality only.", inputs=dict.fromkeys(conditions, "string"),
-                       output="string", expression=choose(available, {"concat": [verdict, *checks]}, literal("unavailable"))),
+                       "All matches mean context equality only. Padding or unknown means missing. Star and NUL are invalid.", inputs=dict.fromkeys(conditions, "string"),
+                       output="string", expression=choose(available, comparison, literal("unavailable"))),
         "distinguish": op("rule", "Only the recorded sensory task applies. No comprehension, urgency, "
                           "execution or combined benefit follows.", inputs={"conclusion": "string"},
                           output="string", expression=choose(allowed, choose(available,
@@ -87,6 +126,7 @@ def build(rows, profile, schema):
     records = []
     fields = dict.fromkeys(set(rows[0]) - {"opposes", "id", "revision"}, "string")
     for row in rows:
+        validate_context(row, profile)
         key = row["id"]
         if key in ledger:
             raise ValueError("scenario collides with reserved evidence key")
@@ -129,6 +169,9 @@ def project():
 def query(engine, operation, inputs):
     if operation == "transfer":
         conditions = engine.describe()["operations"]["transfer"]["inputs"].keys() - {"id"}
+        for name in sorted(conditions.intersection(inputs)):
+            if not isinstance(inputs[name], str):
+                raise DataError(f"transfer.{name}: expected string")
         inputs = {**dict.fromkeys(conditions, ""), **inputs}
     result = engine.run(operation, **inputs)
     if operation == "find":
@@ -139,9 +182,12 @@ def query(engine, operation, inputs):
 def cli(builder, default_path):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation")
-    parser.add_argument("inputs", nargs="?", default="{}")
+    parser.add_argument("inputs", nargs="?")
+    parser.add_argument("--jsonl", action="store_true", help="read one transfer proposal per stdin line")
     parser.add_argument("--file", type=Path, default=default_path)
     args = parser.parse_args()
+    if args.jsonl and (args.operation != "transfer" or args.inputs is not None):
+        parser.error("--jsonl requires transfer without positional inputs")
     if VERSION != "1.1.1":
         parser.error("requires pinned Commons Engine 1.1.1")
     raw = encode(builder())
@@ -151,10 +197,18 @@ def cli(builder, default_path):
         return
     engine = Engine.open(args.file, sha256=digest(raw))
     if args.operation == "describe":
-        result = engine.describe()
-    else:
-        result = query(engine, args.operation, parse(args.inputs.encode()))
-    print(encode(result).decode(), end="")
+        print(encode(engine.describe()).decode(), end="")
+        return
+    proposals = sys.stdin.buffer if args.jsonl else [(args.inputs if args.inputs is not None else "{}").encode()]
+    for number, raw_input in enumerate(proposals, 1):
+        try:
+            inputs = parse(raw_input)
+            if not isinstance(inputs, dict):
+                parser.error(f"input {number}: expected an argument object")
+            result = query(engine, args.operation, inputs)
+        except DataError as exc:
+            parser.error(f"input {number}: {exc}")
+        sys.stdout.buffer.write(encode(result))
 
 
 if __name__ == "__main__":

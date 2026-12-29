@@ -2,6 +2,8 @@
 
 [Scope](scope.md) and [brief](brief.md) preserve the state before discovery. The [current register](../registry/coverage/current.json) counts candidates by search origin. The area on a claim identifies its substantive question. A study can answer a different question from the one that retrieved it. Do not sum overlapping searches.
 
+See [transfer and task review](follow-up.md) for the corrected missing values and the flashbeep-window successor.
+
 ## Access follow-up
 
 The [follow-up brief](access-brief.md) applies to the 69 open primary citations at [the original checkpoint](https://github.com/software-commons/perception-index/tree/3c63b52f99ad53a987c6df1e1be239b91ba6495d). [Decisions](access-review.json) retain every original PMID, its additional catalog checks and the first returned hosts from exact-title web searches. These hosts are discovery leads only. Use the ep batch keys for Europe PMC, s2 for Semantic Scholar and event_keys for additional [retrieval events](route-events.json). Original DOI and repository attempts remain in the screen and access.json. Public responses can be catalogs, unrelated publications, rate limits or outage pages even when HTTP status is 200. No full text or credentials accompany this draft.

@@ -88,5 +88,37 @@
     "remaining": 66,
     "reports": 54,
     "preprints": 1
+  },
+  "transfer_review": {
+    "revision": "0.4.0-draft",
+    "baseline": "7c59a9c0125c320200a13889c5ef5b677b8b954d",
+    "self_matches": 8,
+    "self_uncertain": 46,
+    "substitutions_per_marker": 941,
+    "known": 925,
+    "missing_descriptions": 16,
+    "baseline_false_blocks": {
+      "empty": 0,
+      "unknown": 925,
+      "space": 925
+    },
+    "corrected_false_blocks": {
+      "empty": 0,
+      "unknown": 0,
+      "space": 0
+    },
+    "study": {
+      "reader": 3802,
+      "cli": 4743
+    },
+    "synthetic": {
+      "reader": 424,
+      "cli": 538
+    },
+    "reviewed_tasks": 9,
+    "changed_tasks": [
+      "flashbeep-window"
+    ],
+    "evidence": "research/follow-up.md"
   }
 }

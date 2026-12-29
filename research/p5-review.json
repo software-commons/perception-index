@@ -1,0 +1,288 @@
+{
+  "started": "2026-12-29T19:46:32Z",
+  "completed": "2026-12-29T19:49:03Z",
+  "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+  "harness": "Codex desktop",
+  "model": "GPT-6",
+  "limits": "PI-01 retained originals only. Review of task assignments, no new search, raw refitting, equivalence or qualification. Existing rights and restrictions apply.",
+  "records": [
+    {
+      "id": "competing-modalities",
+      "claim_sha256": "ee4e52d81d2cbe5769d48f3b36a5297b2b753981a06bb6401654e067288ddb68",
+      "source": {
+        "id": "pmid-42870001",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC13816297.1, Methods, Sample, Colavita-paradigm and Colavita dominance. Results, Sample description and Colavita outcomes, Figure 1. Discussion, Limitations. XML body paragraphs 5–8, 11, 13, 19, 32 zero-based.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-08467d91-f5de-4420-88e0-bdfc8ba00d77",
+      "retrieved_at": "2026-12-29T19:47:48Z",
+      "sha256": "302102b194931d2e6f0200ed67a45c96f3cfbece5f11ea74d1df1ad511db681a",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "On the 40 joint trials participants selected the modality perceived first. The adjusted visual response percentages (43.4 vs 68.8) measure crossmodal competition at programmed zero delay. The separate unimodal trials cannot establish a benefit or measured synchrony.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 42870001, DOI 10.1007/s00406-026-02409-5, PMC13816297",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      }
+    },
+    {
+      "id": "concussion-order",
+      "claim_sha256": "cb196e3d68dc45272d5749cb3e706991a3ec559639b6eb7dba4201963fab1903",
+      "source": {
+        "id": "pmid-29706877",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC5908974.1, Materials and Methods, Participants, Experimental Setup, Experimental Tasks and Statistical Analysis Eq. 2. Results Fig. 3 and Bayesian paragraph. Discussion limitations. XML body paragraphs 5, 9–16, 19–21, 30 zero-based.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-cafd1735-d707-44bc-9d56-1885734a2d75",
+      "retrieved_at": "2026-12-29T19:47:51Z",
+      "sha256": "bfe27defb937e045965117df4729109e0df74816b5e11e83967783c5185ae96f",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "Equation 2 uses the order of sound and image for a JND proxy of joint timing. The reported group result (U 163, p .008) concerns TOJ width. The PSS result was null and Bayesian support for TOJ was weak. Keep the separate SJ task distinct.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 29706877, DOI 10.3389/fnhum.2018.00139, PMC5908974",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      },
+      "additional_capture": "exec-91542ce9-d3bf-4ee2-b71b-daa4b4d580e0"
+    },
+    {
+      "id": "flash-click-window",
+      "claim_sha256": "d508f7ad823402ec0e51db8019564d03f5e092bd55239b0e85c374c489fa1d20",
+      "source": {
+        "id": "pmid-28598996",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC5466335.1, Materials and methods, Participants paragraphs 1–2, Apparatus and stimuli, Procedure and Analysis paragraphs 1–2. Results, Binocular viewing condition, Main group analysis paragraph 1 and Table 2 window width and PSS rows. Amblyopia severity paragraph 1 and Monocular viewing conditions paragraph 1.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-245e982a-e451-4ad4-997f-0911867c3007",
+      "retrieved_at": "2026-12-29T19:47:37Z",
+      "sha256": "57296d3c425d98d996c7eaa8d14032ae9cfd438ef0741eb34aaa7202001f5497",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "Richards et al. explicitly study temporal audiovisual integration. The gamepad answer concerns one pair. The binocular estimate spans both 50% crossings of individual truncated Gaussian fits over 13 offsets (260 trials). Table 2 gives 500 (136) and 366 (91) ms, 17 per group, difference 134 ms, F(1,32) 11.313, p .002. Rounded control endpoints imply 367 ms, so retain the directly tabulated width. Neither the nonsignificant PSS contrast nor six additional monocular tests measure this outcome. No common criterion with Zhou or inference of fusion.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 28598996, DOI 10.1371/journal.pone.0179516, PMC5466335",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      }
+    },
+    {
+      "id": "flashbeep-window",
+      "claim_sha256": "f4ad677a4896e84730feba0b3d1ee88dcd38ac1a965e468f9605116f50660a81",
+      "source": {
+        "id": "pmid-33314710",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "Institute of Psychology 311026/38201, Zhou et al., pp. 670–671 Participants and Audiovisual Temporal Integration, Eq. 1 and Fig. 2, pp. 672–673 Behavioral Results and Table 1 Flashbeep_TBW with footnote a.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-3338fc27-5799-47c2-9958-26da03aeae0f",
+      "retrieved_at": "2026-12-29T19:47:29Z",
+      "sha256": "23e848dd283c3ebd165278e346a99d76b4139325bf35d790d7d46dec3aa1f499",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "The Institute of Psychology copy matches the Zhou article title, authors and Autism Research pagination. Its full digest matches the registered acquisition. Pages 670–671 describe healthy adults aged 18–30 in the dim sound-attenuated setup. Zhou et al. pair a central circle and headphone tone in the first run and vary their relative onset. Each button answer classifies the pair. Equation 1 uses the spread of the resulting synchrony curve to index joint audiovisual temporal binding, supporting integration. The center describes subjective simultaneity and amplitude reflects response bias. At both extremes high synchrony and at zero low synchrony trigger the two-SD screening rule. Table 1 and footnote a give mean 198.34 ms, between-person SD 63.74 and range 76.53–381.72 ms. The mean adjusted R² is 0.78. The reported absence of trait correlations is compatible with this descriptive estimate.",
+      "verdict": "supported",
+      "method": "Reopened the controlled original before reading the research assessment. Checked Eq. 1 and Fig. 2 against Table 1, recomputed planned trials and exclusions, tested confusion with PSS, syllables and imaging subsets. Challenged the binary discrimination interpretation using Richards and all seven other P5 methods.",
+      "results": "Nine delays in each direction plus zero give 19 × 15 = 285 trials. 115 − 10 = 105 matches the table. PSS is 18.53 ms, syllable width 214.65 ms for 107 and the flashbeep imaging subset 94. The maximum fit exceeds the greatest absolute delay by 75.72 ms. Richards uses two 50% crossings. The two single-sense order tasks vary delay within one sense even with a cue or masker. These alternatives do not contradict a joint timing label or permit equivalent widths.",
+      "limitations": "Controlled PI-01 PDF only, no trial data for refitting or new correction search. Fixed order and response exclusions apply. No measured latency, observed individual cutoff, clinical generalization, fusion, absent-channel advantage or transfer.",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 33314710, DOI 10.1002/aur.2456, archived PDF 23e848dd283c",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      }
+    },
+    {
+      "id": "mirror-order",
+      "claim_sha256": "74c67d84bd9e6992266574f4fa4bebe857c7b2d27499f3e5a15514ba6984a2b3",
+      "source": {
+        "id": "pmid-42988064",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "UCLouvain 2078.5/282131, manuscript paper mirror - V3. final.docx, word/document.xml zero-based w:p 10, 12–15, 17–24, 27–32 (2.1), 60, 62–63 (3.1), 74 (3.3.2), 83 and 86 (Discussion).",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-c87bad88-c3c6-485e-9f4f-2574b8e0b163",
+      "retrieved_at": "2026-12-29T19:47:53Z",
+      "sha256": "0db95bbc7cea2ee01d11477031794089074c7b1df6d3bdb599489b8e7014a54f",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "discrimination",
+      "reasoning": "The order comparison is between two visual flashes. A prior nociceptive cue defines the cued side. Experiment 1 fits equal first-choice points for flashes (23.09 vs 16.04 ms). A crossmodal influence is possible without judging the timing of pain relative to light.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 42988064, DOI 10.1016/j.bbr.2026.116572, repository manuscript 0db95bbc7cea",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      }
+    },
+    {
+      "id": "speech-lead-window",
+      "claim_sha256": "726660b5dfb856b8a2f3d66c5bd6588dbfe7bc8dbb8b650265e6d6f4d65366c5",
+      "source": {
+        "id": "pmid-36816126",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC9935937.1, Sections 2.1–2.3.3 and 3.1, Fig. 3A. XML body paragraphs 6–7, 9–12, 14, 25–26 zero-based.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-69137da2-f505-46c3-8927-f8610f3b8106",
+      "retrieved_at": "2026-12-29T19:47:56Z",
+      "sha256": "031d4a4edbc0d667aafc9b38bca91ae3bb68bb951cd010f810ebe4e081693c24",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "Slow /ba/ pretest judgments concern sound relative to vision. The two sigmoid curves give distances from their intersection to 50% synchrony, 273.37 ms visual lead versus 198.05 auditory. Neither EEG nor a full width supplies these half-windows.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 36816126, DOI 10.3389/fnins.2023.1067632, PMC9935937",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      },
+      "additional_capture": "exec-91542ce9-d3bf-4ee2-b71b-daa4b4d580e0"
+    },
+    {
+      "id": "synchrony-ratio",
+      "claim_sha256": "649a06e6754a8efd86c30824ccbf6c40c92ac964e03cad4407d450cf482be630",
+      "source": {
+        "id": "pmid-42905830",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC13685960.1, Materials and Methods, Participants, MSI task and Behavioral analysis. Results, Patients showed altered audiovisual simultaneity judgment paragraphs 1–3. XML body paragraphs 7–9, 46, 48–51 zero-based.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-5b123414-2739-4751-a907-e7fde0bffcfa",
+      "retrieved_at": "2026-12-29T19:47:58Z",
+      "sha256": "e7beafc58c0e550bc1e23608ed03f73fb463e7dbd1b85627dbb2d68b48343cb7",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "Square and tone judgments supply a joint synchrony rate ratio for 750/1000 versus 100/150/200 ms, pooled over prior leads (U 396, p .018). Values above one raise response concerns and were retained for the primary comparison. This ratio has no units of window width.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 42905830, DOI 10.1126/sciadv.aeh5819, PMC13685960",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      },
+      "additional_capture": "exec-91542ce9-d3bf-4ee2-b71b-daa4b4d580e0"
+    },
+    {
+      "id": "tone-order-noise",
+      "claim_sha256": "b10226924c007de019adfdf52da8a563bf2e538bbc6b0cd3a4f7441af2c6d29c",
+      "source": {
+        "id": "pmid-42160920",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "Hearing Research 477 (2026) 109677, p. 1 title and license, p. 2 §1.1, p. 3 §§1.4 and 2.1–2.4, pp. 5–7 §§5.1.1–5.1.5, p. 7 Table 7 HLP and Total columns.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-e8d6f663-af5b-4a42-9a53-99355cc81d0b",
+      "retrieved_at": "2026-12-29T19:48:01Z",
+      "sha256": "a033150d9efe60c4cd576c8a69eb3b4b6205a9b0d542dc79c7d3d2b5bb4738d1",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "discrimination",
+      "reasoning": "Experiment 3 measures order for two tones with an auditory masker. Table 7 high performers comprise 6/34 and 14/34 (rounded 18% and 41%). Spectral cues may affect order decisions. There is no second modality to bind.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 42160920, DOI 10.1016/j.heares.2026.109677, archived PDF a033150d9efe",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      },
+      "additional_capture": "exec-91542ce9-d3bf-4ee2-b71b-daa4b4d580e0"
+    },
+    {
+      "id": "trained-hemifield",
+      "claim_sha256": "874b4a509c7702b3422cf5f77fa3b85d95973420c1b13ace444034110bfae4e2",
+      "source": {
+        "id": "pmid-40397011",
+        "kind": "source",
+        "revision": 1
+      },
+      "locator": "PMC12238671.1, Method, Participants through Data Analysis. Results, Temporal Binding Window paragraphs 1–2 and Discussion paragraph 2. Zero-based XML body paragraphs 8–15, 26, 28, 30.",
+      "execution": "01a2c356-f1a1-7391-9043-b29a9b35f0b5",
+      "capture": "exec-03ffceb8-5eea-41a1-804f-a10f266366e4",
+      "retrieved_at": "2026-12-29T19:48:04Z",
+      "sha256": "85c26c923ca62ecf40719c8211cb98b3f34e0f176e6dabfceb3063425f7244be",
+      "event": "direct-inspection",
+      "started": "2026-12-29T19:46:32Z",
+      "predicate": "integration",
+      "reasoning": "Participants selected which interval contained a synchronous audiovisual pair. The estimated window sums two logistic thresholds based on the midpoint from baseline minimum accuracy to perfection. Reductions of 40 and 28 ms with nonsignificant interaction do not prove equivalent training effects.",
+      "verdict": "supported",
+      "completed": "2026-12-29T19:49:03Z",
+      "authority": "Primary study, reported task only",
+      "edition": "PMID 40397011, DOI 10.1177/03010066251342010, PMC12238671",
+      "checks": {
+        "authenticity": "pass",
+        "integrity": "pass",
+        "relevance": "pass",
+        "interpretation": "pass",
+        "applicability": "pass",
+        "contradiction": "pass"
+      },
+      "additional_capture": "exec-91542ce9-d3bf-4ee2-b71b-daa4b4d580e0"
+    }
+  ]
+}

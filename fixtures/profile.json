@@ -1,5 +1,5 @@
 {
-  "edition": "0.1.0-synthetic",
+  "edition": "0.2.0-synthetic",
   "conditions": [
     "modality",
     "task",
@@ -32,5 +32,29 @@
     "detection",
     "integration",
     "localization"
-  ]
+  ],
+  "missing": {
+    "adaptation": [
+      "No timed light adaptation specified.",
+      "No timed adaptation specified.",
+      "No timed adaptation specified for the passive task."
+    ],
+    "background": [
+      "Ambient noise unknown.",
+      "No added pitch masker specified, absolute presentation level unknown."
+    ],
+    "feedback": [
+      "Unknown.",
+      "adult-specific feedback unknown",
+      "No trial accuracy feedback described.",
+      "No feedback described."
+    ],
+    "lighting": [
+      "Unknown. Hands hidden.",
+      "Room lighting unspecified."
+    ],
+    "site": [
+      "Ear allocation unknown."
+    ]
+  }
 }
