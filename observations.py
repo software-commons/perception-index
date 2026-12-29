@@ -138,7 +138,8 @@ def project(root=ROOT):
     doc = dict(contract="software-commons/1.0", dataset="perception-index", edition=EDITION,
                source=digest(encode(inputs)), requires=["filter", "get", "rule"],
                schema=dict(id="perception/reported", edition="1.0.0", fields=contract["fields"]),
-               records=rows, evidence=ledger, rules=dict(edition=EDITION, operations=operations(profile, reported=True)),
+               records=rows, evidence=ledger, rules=dict(edition=EDITION, operations=operations(
+                   profile, reported=True, missing_values=contract["missing"])),
                coverage=contract["coverage"])
     Engine(doc)
     return doc

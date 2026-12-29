@@ -38,7 +38,9 @@ class StudyReports(TestCase):
                 proposal = {k: facts[k] for k in ops["transfer"]["inputs"] if k != "id"}
                 proposal["id"] = key
                 verdict = query(self.reader, "transfer", proposal)["value"]
-                self.assertTrue(verdict.startswith("uncertain " if any(v.lower().startswith("unknown") for v in proposal.values()) else "same context "))
+                missing = parse((ROOT / "schemas/domain/report-1.json").read_bytes())["missing"]
+                unavailable = any(v == "unknown" or v in missing.get(k, []) for k, v in proposal.items())
+                self.assertTrue(verdict.startswith("uncertain " if unavailable else "same context "))
                 proposal["device"] = "unverified replacement"
                 self.assertIn("device=mismatch", query(self.reader, "transfer", proposal)["value"])
                 for what in ("execution", "urgent", "comprehension", "combined benefit"):
@@ -50,6 +52,23 @@ class StudyReports(TestCase):
         self.assertNotIn("maze-alarm", result["value"]["matched"])
         row = self.reader.run("inspect", id="pmid-42980358")["value"]
         self.assertEqual(row["id"], "letter-spacing")
+
+    def test_unknown_background(self):
+        keys = self.reader.describe()["operations"]["transfer"]["inputs"].keys() - {"id"}
+        facts = self.reader.run("inspect", id="molds-elevation")["value"]["facts"]
+        proposal = {k: facts[k]["value"] for k in keys}
+        self.assertEqual(proposal["background"], "Ambient noise unknown.")
+        for background in (proposal["background"], "Quiet"):
+            proposal["background"] = background
+            result = self.reader.run("transfer", id="molds-elevation", **proposal)["value"]
+            self.assertTrue(result.startswith("uncertain "))
+            self.assertIn("background=missing", result)
+        # The location cue is known even though feedback about correctness is unspecified.
+        facts = self.reader.run("inspect", id="letter-spacing")["value"]["facts"]
+        proposal = {k: facts[k]["value"] for k in keys}
+        self.assertIn("response feedback unknown", proposal["feedback"])
+        result = self.reader.run("transfer", id="letter-spacing", **proposal)["value"]
+        self.assertIn("feedback=match", result)
 
     def test_lighting(self):
         facts = self.reader.run("inspect", id="letter-spacing")["value"]["facts"]

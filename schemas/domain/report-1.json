@@ -61,5 +61,24 @@
     "Visual and proprioceptive": "visual-proprioceptive",
     "audiovisual": "audiovisual",
     "Visual temporal order with unilateral somatosensory cue": "visual-somatosensory"
+  },
+  "missing": {
+    "adaptation": [
+      "No timed light adaptation specified."
+    ],
+    "background": [
+      "Ambient noise unknown.",
+      "No added pitch masker specified, absolute presentation level unknown."
+    ],
+    "feedback": [
+      "Unknown.",
+      "adult-specific feedback unknown"
+    ],
+    "lighting": [
+      "Unknown. Hands hidden."
+    ],
+    "site": [
+      "Ear allocation unknown."
+    ]
   }
 }

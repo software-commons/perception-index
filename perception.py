@@ -27,7 +27,7 @@ def choose(test, yes, no):
     return {"if": [test, yes, no]}
 
 
-def operations(profile, *, reported=False):
+def operations(profile, *, reported=False, missing_values=None):
     def op(kind, explanation, **options):
         return dict(kind=kind, explanation=explanation, evidence=["policy"], **options)
 
@@ -44,7 +44,7 @@ def operations(profile, *, reported=False):
         missing = {"eq": [{"input": key}, literal("")]}
         if reported:
             missing = {"any": [missing, {"contains": [
-                literal(["unknown", "Unknown.", "Unknown. Hands hidden."]), {"field": key}]}]}
+                literal(["unknown", *missing_values.get(key, [])]), {"field": key}]}]}
         gaps.append(missing)
         differences.append({"not": [{"any": [missing, match(key)]}]})
         checks.append(choose(missing, literal(key + "=missing "),
