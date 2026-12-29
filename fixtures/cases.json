@@ -1,0 +1,316 @@
+[
+  {
+    "operation": "find",
+    "case": "positive",
+    "inputs": {
+      "modality": "vision",
+      "task": "discrimination",
+      "population": "adults",
+      "setting": "lab"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "alerts"
+        ],
+        "excluded": [
+          "detent",
+          "masked",
+          "noise-a",
+          "noise-b",
+          "paired"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "find",
+    "case": "negative",
+    "inputs": {
+      "modality": "vision",
+      "task": "discrimination",
+      "population": "children",
+      "setting": "lab"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [],
+        "excluded": [
+          "alerts",
+          "detent",
+          "masked",
+          "noise-a",
+          "noise-b",
+          "paired"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "find",
+    "case": "boundary",
+    "inputs": {
+      "modality": "vision",
+      "task": "discrimination",
+      "population": "adults",
+      "setting": "Lab"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [],
+        "excluded": [
+          "alerts",
+          "detent",
+          "masked",
+          "noise-a",
+          "noise-b",
+          "paired"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "find",
+    "case": "conflict",
+    "inputs": {
+      "modality": "hearing",
+      "task": "detection",
+      "population": "adults",
+      "setting": "lab"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "noise-a",
+          "noise-b"
+        ],
+        "excluded": [
+          "alerts",
+          "detent",
+          "masked",
+          "paired"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "positive",
+    "inputs": {
+      "modality": "vision",
+      "task": "discrimination",
+      "population": "adults",
+      "setting": "lab",
+      "signal": "red circle",
+      "alternative": "blue triangle",
+      "baseline": "rest",
+      "exposure": "one pulse",
+      "device": "panel A",
+      "background": "grey",
+      "adaptation": "light",
+      "lighting": "bright",
+      "geometry": "central at 60 cm",
+      "site": "n/a",
+      "channels": "visual",
+      "timing": "single",
+      "feedback": "none",
+      "response": "choose shape",
+      "criterion": "above fixture boundary",
+      "id": "alerts"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "same context modality=match task=match population=match setting=match signal=match alternative=match baseline=match exposure=match device=match background=match adaptation=match lighting=match geometry=match site=match channels=match timing=match feedback=match response=match criterion=match "
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "negative",
+    "inputs": {
+      "modality": "touch",
+      "task": "detection",
+      "population": "adults",
+      "setting": "lab",
+      "signal": "key detent",
+      "alternative": "smooth key",
+      "baseline": "rest",
+      "exposure": "one pulse",
+      "device": "keyboard K",
+      "background": "quiet",
+      "adaptation": "settled",
+      "lighting": "n/a",
+      "geometry": "seated",
+      "site": "palm",
+      "channels": "tactile",
+      "timing": "single",
+      "feedback": "passive contact",
+      "response": "forced choice",
+      "criterion": "above fixture boundary",
+      "id": "detent"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "blocked modality=match task=match population=match setting=match signal=match alternative=match baseline=match exposure=match device=match background=match adaptation=match lighting=match geometry=match site=mismatch channels=match timing=match feedback=match response=match criterion=match "
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "boundary",
+    "inputs": {
+      "modality": "vision",
+      "task": "discrimination",
+      "population": "adults",
+      "setting": "lab",
+      "signal": "red circle",
+      "alternative": "blue triangle",
+      "baseline": "rest",
+      "exposure": "one pulse",
+      "device": "panel A",
+      "background": "grey",
+      "adaptation": "light",
+      "lighting": "",
+      "geometry": "central at 60 cm",
+      "site": "n/a",
+      "channels": "visual",
+      "timing": "single",
+      "feedback": "none",
+      "response": "choose shape",
+      "criterion": "above fixture boundary",
+      "id": "alerts"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "uncertain modality=match task=match population=match setting=match signal=match alternative=match baseline=match exposure=match device=match background=match adaptation=match lighting=missing geometry=match site=match channels=match timing=match feedback=match response=match criterion=match "
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "conflict",
+    "inputs": {
+      "modality": "hearing",
+      "task": "detection",
+      "population": "adults",
+      "setting": "lab",
+      "signal": "tone",
+      "alternative": "silence",
+      "baseline": "rest",
+      "exposure": "one pulse",
+      "device": "headset H",
+      "background": "mask B",
+      "adaptation": "settled",
+      "lighting": "n/a",
+      "geometry": "seated",
+      "site": "n/a",
+      "channels": "audio",
+      "timing": "single",
+      "feedback": "none",
+      "response": "forced choice",
+      "criterion": "above fixture boundary",
+      "id": "noise-a"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "distinguish",
+    "case": "positive",
+    "inputs": {
+      "id": "alerts",
+      "conclusion": "discrimination"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "same task"
+    }
+  },
+  {
+    "operation": "distinguish",
+    "case": "negative",
+    "inputs": {
+      "id": "alerts",
+      "conclusion": "detection"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "different task"
+    }
+  },
+  {
+    "operation": "distinguish",
+    "case": "boundary",
+    "inputs": {
+      "id": "paired",
+      "conclusion": "benefit"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "out of scope"
+    }
+  },
+  {
+    "operation": "distinguish",
+    "case": "conflict",
+    "inputs": {
+      "id": "noise-a",
+      "conclusion": "detection"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "positive",
+    "inputs": {
+      "id": "detent"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "f49d6ca8467d99fcde541f8989b5d8adf466a151adabc88d5183a582236d5a98"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "negative",
+    "inputs": {
+      "id": "noise-b"
+    },
+    "expect": {
+      "status": "conflicting",
+      "sha256": "00258c3e6b41cd9c5330d5bae4a7a15ece8e0ef354ad0cdd3b543ea56507c3ea"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "boundary",
+    "inputs": {
+      "id": "alerts"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "eb7b473b9eeacd50dd2db290cf65f92484c4e4400b362b565e344dc937a10e63"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "conflict",
+    "inputs": {
+      "id": "noise-a"
+    },
+    "expect": {
+      "status": "conflicting",
+      "sha256": "6b6822d54988c9491318628b515a8dc1b58b74e042fe1b0144b193e1dc0db565"
+    }
+  }
+]

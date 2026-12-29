@@ -1,0 +1,36 @@
+{
+  "edition": "0.1.0-synthetic",
+  "conditions": [
+    "modality",
+    "task",
+    "population",
+    "setting",
+    "signal",
+    "alternative",
+    "baseline",
+    "exposure",
+    "device",
+    "background",
+    "adaptation",
+    "lighting",
+    "geometry",
+    "site",
+    "channels",
+    "timing",
+    "feedback",
+    "response",
+    "criterion"
+  ],
+  "search": [
+    "modality",
+    "task",
+    "population",
+    "setting"
+  ],
+  "conclusions": [
+    "discrimination",
+    "detection",
+    "integration",
+    "localization"
+  ]
+}
