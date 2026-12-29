@@ -17,7 +17,7 @@ All three requested operations and inspection work on synthetic inputs. See READ
 
 ## Local checks
 
-Python 3.12.16 on Windows. Registry valid without publication. Project suite 12 passed. Common fixture verifier 16 passed, published false. Repeated projection SHA-256 3a139722b90776bb025c0da122ece1752bfa6e7966e10e33b7fa8473679388e1. Run README commands and demo. Changes to pins, evidence, scope, rules, access or rights invalidate affected checks.
+Python 3.12.16 on Windows. Registry valid without publication. Project suite 14 passed. A review reproduced a record overwriting the policy ledger via the id policy. The builder now rejects that collision, undefined thresholds and changes that silently narrow the search fields. Direct source comparisons supplement the four inspection snapshots for all six records. Common fixture verifier 16 passed, published false. Repeated projection SHA-256 3a139722b90776bb025c0da122ece1752bfa6e7966e10e33b7fa8473679388e1. Run README commands and demo. Changes to pins, evidence, scope, rules, access or rights invalidate affected checks.
 
 At the standard export run `python -B -m unittest discover -s tests/sces` and repeat for tests/qualification and tests/knowledge. The latter suites passed 10 and 5 tests. The reference example passed 4 cases. SCES passed 62 across runs. One symlink test skipped on Windows. After the ambient-environment test Git reported a missing process configuration value. All 17 affected tests passed in a fresh process using their exact unittest IDs from tests/sces. Repeat on a symlink-capable CI host.
 

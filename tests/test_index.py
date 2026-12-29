@@ -104,6 +104,35 @@ class Draft(TestCase):
             with self.assertRaises((ValueError, ValidationError)):
                 build([self.rows[0] | patch, *self.rows[1:]], self.profile, load(SCHEMA))
 
+    def test_preserve_evidence_and_scope_on_addition(self):
+        for patch in (dict(id="policy"), dict(id="undefined", threshold="5")):
+            with self.assertRaises(ValueError):
+                build([*self.rows, self.rows[0] | patch], self.profile, load(SCHEMA))
+        for patch in (dict(search=["modality"]), dict(conditions=self.profile["conditions"] + ["site"])):
+            with self.assertRaises(ValueError):
+                build(self.rows, self.profile | patch, load(SCHEMA))
+
+    def test_inspection_from_source(self):
+        # Reconstruct each observation directly from the scenario, without snapshot hashes.
+        for original in self.rows:
+            key = original["id"]
+            result = self.engine.run("inspect", id=key)
+            record = result["value"]
+            self.assertEqual(record["id"], key)
+            expected = {k: v for k, v in original.items() if k not in {"id", "revision", "opposes"}}
+            self.assertEqual({k: f["value"] for k, f in record["facts"].items()}, expected)
+            ledger = result["trace"][0]["evidence"]
+            self.assertEqual(ledger["policy"]["status"], "policy")
+            for name, fact in record["facts"].items():
+                ref, = fact["evidence"]
+                self.assertEqual(ledger[ref]["locator"], DATA + "#id=" + key)
+                self.assertEqual(ledger[ref]["revision"], str(original["revision"]))
+                state = original["state"] if name in {"outcome", "threshold"} else "provisional"
+                self.assertEqual(ledger[ref]["status"], state)
+            peer = original["opposes"]
+            self.assertEqual([(link["relation"], link["id"]) for link in record["links"]],
+                             [("opposes", peer)] if peer else [])
+
     def test_addition(self):
         self.rows.append(self.rows[0] | dict(id="second-panel", device="panel B"))
         self.profile["edition"] = "0.1.1-synthetic"

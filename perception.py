@@ -67,7 +67,9 @@ def build(rows, profile, schema):
     conditions = profile["conditions"]
     expected = set(schema["items"]["properties"]) - {
         "id", "revision", "definition", "threshold", "opposes", "limitations", "outcome", "state"}
-    if set(conditions) != expected or profile["conclusions"] != schema["items"]["properties"]["task"]["enum"]:
+    if (set(conditions) != expected or len(conditions) != len(expected)
+            or profile["search"] != ["modality", "task", "population", "setting"]
+            or profile["conclusions"] != schema["items"]["properties"]["task"]["enum"]):
         raise ValueError("profile differs from domain contract")
     by_id = {r["id"]: r for r in rows}
     if len(by_id) != len(rows):
@@ -77,6 +79,11 @@ def build(rows, profile, schema):
     fields = dict.fromkeys(set(rows[0]) - {"opposes", "id", "revision"}, "string")
     for row in rows:
         key = row["id"]
+        if key in ledger:
+            raise ValueError("scenario collides with reserved evidence key")
+        if row["threshold"] is not None and (
+                not row["threshold"].strip() or row["definition"].strip().casefold() in {"unknown", "n/a"}):
+            raise ValueError("reported thresholds require a definition")
         other = row["opposes"]
         if (other is not None) != (row["state"] == "conflicting"):
             raise ValueError("dispute requires opposition")
