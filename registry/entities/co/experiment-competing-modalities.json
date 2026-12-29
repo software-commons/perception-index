@@ -1,0 +1,10 @@
+{
+  "id": "experiment-competing-modalities",
+  "kind": "experiment",
+  "claim": {
+    "id": "competing-modalities",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

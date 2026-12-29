@@ -1,0 +1,10 @@
+{
+  "id": "experiment-trained-hemifield",
+  "kind": "experiment",
+  "claim": {
+    "id": "trained-hemifield",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

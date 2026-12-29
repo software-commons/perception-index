@@ -1,0 +1,196 @@
+{
+  "execution": "01a2bfce-881a-7a72-bec8-558e251e9322",
+  "harness": "Codex",
+  "model": "GPT-6",
+  "started_at": "2026-12-29T03:18:41.6197711Z",
+  "inspection_calls": {
+    "exec-32bbdf4b-b0f1-455d-80e0-9a21990e7634": "03:18:41Z brief and instructions",
+    "exec-81c70ad0-5111-4957-8757-4b4e158a815e": "03:18:48Z protocol, registered questions and amendment",
+    "exec-399834e5-df33-476e-9e52-b3bedc316d61": "03:18:55Z standard and pins",
+    "exec-b6acfd84-653f-4dea-ae4d-b35467190e09": "03:19:04Z six search snapshots and all three PubMed XML files, publication dates, titles and abstracts",
+    "exec-ed0382e5-09e0-461b-85ae-664038275ae0": "03:19:09Z article and screening helpers",
+    "exec-8e42fcee-a859-45b4-b744-7a6935293858": "03:19:14Z prior coverage and wearable correction",
+    "exec-02d062a5-cef2-4d17-abf4-7c8892eb21a0": "03:19:23Z highest claim revisions, primary screen term and identity challenge",
+    "exec-18a0efea-50b5-4918-8474-556a7a2d888c": "03:19:30Z candidate register and adjacent leads",
+    "exec-b7fd97dc-4d23-4827-a83a-242e836e2d47": "03:19:39Z selected primary passages and conditions",
+    "exec-327d0ec2-9dbc-4d78-b099-598151bf0223": "03:19:50Z primary contrasts and counterexamples",
+    "exec-294fab21-0c52-409f-9bc3-17b68bd4bd1d": "03:19:58Z publication dates and area counts",
+    "exec-7b58427b-6450-431e-b635-9f85d69dfe5c": "2026-12-29T03:20:44.132574+00:00 ranking recomputation, hashes and verdicts",
+    "exec-70eafdc3-096c-467c-8266-49bc8ea301c5": "2026-12-29T03:20:59.439375+00:00 refreshed original register and coverage hashes"
+  },
+  "sha256": {
+    "articles.py": "4ab0ae9fe403af3b1efc34e9f13d18a2219e9a4064873b1f25e822bf3972d890",
+    "base/docs/protocols/CODEX_RESEARCH_PROTOCOL.md": "257e11de064cdc5fd19a0ccdf989fd461d5377fc0870f693d1c433ff380ad8d6",
+    "base/docs/standards/EVIDENCE_STANDARD.md": "0e3d95d3acea861e9e2126cb23ddf2e950afba6b6681cb263112400492cee62e",
+    "brief.md": "82a27934dabad7bb52715beed8b0642787d601e240ca9451442b700fbcb59f61",
+    "pi01/a0cf90cef10a6b9b5.xml": "d91c4494ff431fe874f60eaaf24df32a1bc8ec65804335c6e0a33668fcaa4df4",
+    "pi01/a8e48c9254db2ebab.xml": "2b706b4e7bd54a9980e4fa38b78a461793a99b206c72d6e05fb550add01d4927",
+    "pi01/ac68c67af151f70fc.xml": "675d300920450d408f0b3f4da7e67b14551d8863187557dc75c84c2144c683e1",
+    "pi01/ad9cba3835a041529.xml": "15ad7aad199a6eddab1a3252286e2b16c7dc77f2f00fc9fdb92d6213e055f9d2",
+    "pi01/gap-aideda.json": "6dff59c1137b73e8c3c5568d1615611a20ddeee140ff4aab96bd56d6e8db4034",
+    "pi01/gap-aideda.xml": "506912d88be3e0b94db786817266b984a1e4ce66846bd4085cb549909b3b7a36",
+    "pi01/gap-aidedb.json": "44e4f80b344097113b452ca44227ededc2738bd34505d17386d02a7eea9a0150",
+    "pi01/gap-aidedb.xml": "62a7ecf3fa5769e7d637ddee0d225c2396409b5105d573cdb34bd466de34f4b5",
+    "pi01/gap-detenta.json": "20b395a11a8879eabcd8360576fd730658eacc4eaf092cdc8378adc66eac40bb",
+    "pi01/gap-detentb.json": "78b354b6fb30366e25047640c724cd0dadc7d856db2b2fb78149f162476bd49a",
+    "pi01/gap-wrista.json": "400edb66a51e8cc8e411b5f3d61b3ca74ba4847ce11be8c069f59a8b9fb804cf",
+    "pi01/gap-wrista.xml": "9e24ddc31d602db8a8928da9a0007e003e147526a844f393c64ec998fab38ef1",
+    "pi01/gap-wristb.json": "a2983251c4a231d54cdca471f280ce3868343fd628ad45ac23e1ab89fea69519",
+    "pi01/PMC12772985.xml": "c6e7718898237a69c23b12cdf8724ee69044ea51ea0b8878475a9c5f47a89dac",
+    "pi01/PMC13258021.xml": "4307356fc30cba06af4b6747928992902151430824c5640b98d7d7fa084310e6",
+    "pi01/PMC13743824.xml": "4320b654a29bd992f6f37b194fdd53af707960dafd12a8fd89ea331fdaa7e357",
+    "pi01/PMC5466335.xml": "57296d3c425d98d996c7eaa8d14032ae9cfd438ef0741eb34aaa7202001f5497",
+    "pi01/PMC5889663.xml": "9bdafa6f429a50f2e64c5bcaf0d944c3f0c5af80c73824c18205867e08251215",
+    "pi01/PMC6162289.xml": "ba0e037e4dc9f3317bb51ae8689d27eb4d4752666da828740d6f4260aab94a66",
+    "pi01/PMC9886588.xml": "57d41f53ba7fbbcd521fcfc73344f139f8ddc8038509131933627aedd134dc23",
+    "ranks.json": "53f1ecbd3ca317cae7066ca0e967b469fd57ac4d0b92267bb6c8f62783ad34d9",
+    "screen.py": "4c4696a9868cf4246de82a8f3604ab57d89cf1ba12d628f86c076a1130e9b408",
+    "stage/.github/workflows/sces-ci.yml": "4511a0b56cb82ced370bc86e303e04699db9d502ac5e6517df0e4201d51301b2",
+    "stage/AGENTS.md": "16d1b6068dd38dd73209de93e65af3f02e6959d628bf5e0d83695206b4d6e1bc",
+    "stage/GOVERNANCE.md": "749c6d0cad25a1e16fe6f4d62c809a0f36e6223770fd1089720930e8282fc9d0",
+    "stage/HANDOFF.md": "e256d0b5ceaefe9549f07d24a34cefa99f1f1510004c60f0eb538e84daa525a6",
+    "stage/registry/candidates/pi-01.jsonl": "84fbb202e3418264f8f3f4a5c37269d1a284ddb122c9c53b02da0353970e66ce",
+    "stage/registry/coverage/current.json": "c58816a4234f6b56233df9ad2e45ca1790cc6990739bcfde9e98d4b6df08891b",
+    "stage/research/amendment-queries.json": "23f52a2aa4b58540e9cda212a1284eaf08017d5cad8073b5fbfc983376a4a7f3",
+    "stage/research/amendment.md": "e2606b63272b8cf7167882fdcad379e848577a266f091d6953fae1aaa00c308c",
+    "stage/research/scope.md": "1b1f6d4a4daf987650b6bdb58b7f07f742d476ff8d80fd76dbfbd2a9d30dbe70",
+    "stage/sces/adoption.json": "83e7d72f14ddabbe76ba62b2bbf1280e82c81cca84ae951b32b04d3ad9c2ffd0",
+    "stage/sces/records/claim/adjacent-adaptation--1.json": "1c627d7651c369e57b64a1034f74a9ad1f574dde4404008145ea2c40df8964f1",
+    "stage/sces/records/claim/adult-trigram--1.json": "10e9f3e3b5a91375f4a2dff72f558e4e013ea00626c2cc75bb22cb5833353e5c",
+    "stage/sces/records/claim/advanced-heading--1.json": "d2a3c05188c6945b5ce1234d69b450beb898818c9652614a8962beece9272cb4",
+    "stage/sces/records/claim/ankle-inversion--1.json": "6a895841e3d74fdb1624f71c9ab7354584b68aa916750af53136544acb40864e",
+    "stage/sces/records/claim/backward-masking--1.json": "2047f784cd8e37c94801b76e204d82a1fec63bbaa54cad03676df142bdf9414e",
+    "stage/sces/records/claim/base-oil-touch--1.json": "eed741e63c130c1a3de53c7476c80d77d44b1010a789a3c6091cf53ee3f908f4",
+    "stage/sces/records/claim/chair-rotation--1.json": "69b2ed7ef8f4f82c217b6461388fc8a1bc16ddd67eaccf7a34cdbfdeb9197eb2",
+    "stage/sces/records/claim/circadian-luminance--1.json": "7f0e24450b938dcf215a83dae00d653cef7a0cb7fb678e41fdb873d8f70387d2",
+    "stage/sces/records/claim/clinical-hue--1.json": "84caa5021ca111297853d9450e57eb72666fa2b680caf03eacddd0c757d38d4b",
+    "stage/sces/records/claim/cold-flutter--1.json": "0ad42fe8ea2e9e1f7db28921acf7a3a2a43e6241ff9b98c0a1e3030a6dbc064f",
+    "stage/sces/records/claim/competing-modalities--1.json": "ee4e52d81d2cbe5769d48f3b36a5297b2b753981a06bb6401654e067288ddb68",
+    "stage/sces/records/claim/concussion-order--1.json": "cb196e3d68dc45272d5749cb3e706991a3ec559639b6eb7dba4201963fab1903",
+    "stage/sces/records/claim/cone-flicker--1.json": "eb1ad793c7b8af494b6e5044481d472f9ee499dd6bd0f8a4495af7d0d8669b21",
+    "stage/sces/records/claim/filter-caps--1.json": "835b8e6e50513936cc0895ba1a7775ac769f3ee1cf780d8d8a9779b4cdb2d736",
+    "stage/sces/records/claim/finger-localization--1.json": "d1bae6ee71557c1b2a961b0028ca867a820947bb8f7f1ae47833d151f0cad811",
+    "stage/sces/records/claim/finger-localization--2.json": "624872effb1c2f26a72edbd359a9fc2d50e93cfcbdc6c908e8fa146935a77ef2",
+    "stage/sces/records/claim/flash-click-window--1.json": "d508f7ad823402ec0e51db8019564d03f5e092bd55239b0e85c374c489fa1d20",
+    "stage/sces/records/claim/flutter-ten-five--1.json": "47712ea6b588cb7021231c5e576db7829f442d8797569dbd7e5458bc4ed514ad",
+    "stage/sces/records/claim/foot-height--1.json": "5f618cc332d54f8c7214d3dfa8cf2624e4bb242e2486b9b0170bffb1bb9fc678",
+    "stage/sces/records/claim/hand-filaments--1.json": "dec11e152f0ce33ff7c8e0085c057b5742895d2be625b788cfcd5b220bc958b0",
+    "stage/sces/records/claim/implant-pitch-440--1.json": "0c939a94d46965011b6e8efae5968434e651e37da40b2fda10893691d62e1751",
+    "stage/sces/records/claim/interaural-lateralization--1.json": "283626fcdbd9f4b9ca0fedc6e0e0e359d2b7f027865270d83b6fd037cf4a8724",
+    "stage/sces/records/claim/letter-spacing--1.json": "480c2087c4ba8f080164878bed056ad65640745a3713c1cf63a3f538084a28d6",
+    "stage/sces/records/claim/maze-alarm--1.json": "b873d576e0f6aa387a26029d79bd8ce86daba78b95b233abc7ff8265a781e948",
+    "stage/sces/records/claim/metamer-scaling--1.json": "cc55410c2acd0f2f39e297f72c419457959dc648c3fb3976cbb552a529e272ab",
+    "stage/sces/records/claim/molds-elevation--1.json": "7c6a7eb0a10feeee6226f2654b93d267bdc126cf9bf9020560c1566aa9f455c3",
+    "stage/sces/records/claim/noise-gap--1.json": "d01f6719ebfcf0dd4dee20223897081ffbf7806b24307d85c047ae9f873016db",
+    "stage/sces/records/claim/orange-vr--1.json": "7db5b1200be0338ff309d147196e30b488a66392f5db5fc7428f6e454a31aae0",
+    "stage/sces/records/claim/peripheral-blur--1.json": "8a4d7a4734ab80b4155bb9485878171d3e830127c9245247a8d311b60de7e774",
+    "stage/sces/records/claim/phase-one--1.json": "0da8d4eb36a1608b4f2db0f49337d1bfcf1b29eb7b17d86faa5b851c525f948b",
+    "stage/sces/records/claim/pitch-feedback--1.json": "ed7d66db0b252819cc0c52d0c6993f0d629e216af8048dd95650141311ad36bd",
+    "stage/sces/records/claim/pitch-increment--1.json": "728ba3a3c1f489019b75d922a56e581dbe8937a13adc97f0b56d007a3fd4602f",
+    "stage/sces/records/claim/pitch-sophistication--1.json": "aa11edc5e3263a7a7a63dbc384ee564a67fcc2a13a3c860364611ff56fde3d93",
+    "stage/sces/records/claim/pneumatic-localization--1.json": "8f2ff6cd65d47048ceb05be5dc824d839fce6f5a927ecef5228b4794013ed3f6",
+    "stage/sces/records/claim/receding-acuity--1.json": "83eec5f14b6c1353a218aab05ca9fb30ba5901c26f2a9c3bbe1af174722dd269",
+    "stage/sces/records/claim/roll-direction-sham--1.json": "bff1c18ce261f39bf88f46b23b4e34e41c0b0a0bbbeaa25901765df78799e311",
+    "stage/sces/records/claim/skipped-forearm--1.json": "2f980c35ec980121a54406abfd18c30e36a9562daffce31356ddbbd3a36e42cd",
+    "stage/sces/records/claim/skipped-forearm--2.json": "04a343be2fa6b463f289f80be806cfee800897f309638a6c5be599345ae76fe3",
+    "stage/sces/records/claim/speech-lead-window--1.json": "726660b5dfb856b8a2f3d66c5bd6588dbfe7bc8dbb8b650265e6d6f4d65366c5",
+    "stage/sces/records/claim/stroke-position--1.json": "b83feda896be004e4e0efc9465f785e4e09696aee3f332f1ae9ef82d121d67d4",
+    "stage/sces/records/claim/synchrony-ratio--1.json": "649a06e6754a8efd86c30824ccbf6c40c92ac964e03cad4407d450cf482be630",
+    "stage/sces/records/claim/tagged-color--1.json": "e140965334fa4dcfc55a3868d45bf805065568b8c7072d0afa344329daaf432f",
+    "stage/sces/records/claim/texture-guidance--1.json": "7beb34e2e062332ea5ff1547d632871ae10edeaa8f69d159a48d23140466e808",
+    "stage/sces/records/claim/tone-error-noise--1.json": "d902a4a8140d43bc7a13cae6c74715c3e13a5ece29fcf5da10819ece19a0b40a",
+    "stage/sces/records/claim/tone-order-noise--1.json": "b10226924c007de019adfdf52da8a563bf2e538bbc6b0cd3a4f7441af2c6d29c",
+    "stage/sces/records/claim/trained-hemifield--1.json": "874b4a509c7702b3422cf5f77fa3b85d95973420c1b13ace444034110bfae4e2",
+    "stage/sces/records/claim/translation-training--1.json": "3bd2a9976611884641de745f427e057f2eed80d14eaddf0aa48c2a4f03fdb728",
+    "stage/sces/records/claim/visible-hue--1.json": "4e1d0214fc052dbd6b8c5d6e432258bd97994f4a2d921694d014ea898c1bc0a5",
+    "stage/sces/records/claim/vr-hue-order--1.json": "f2472598d339d3bec4fe0e1a07f61896d5863c82c9c80490c3d484c14db3dd81",
+    "stage/sces/records/claim/wearable-vibration--1.json": "cafee733bce331236d6cc186571190c96f3234d95e142735212a95191acc7f85",
+    "stage/sces/records/claim/wearable-vibration--2.json": "a576cf9ef3d77d2244838ace4d4bc87a724d7140a725ff97c19b5fa2937d75e3",
+    "summaries.json": "3e9475978ed62583e51d7b0eb450fe01f1a344b20a3ff770331b93720a9193af"
+  },
+  "rankings": {
+    "gap-aideda": [
+      "37803218",
+      "34923555",
+      "31689608",
+      "30998543",
+      "29194080",
+      "21864470",
+      "20634774",
+      "17092570",
+      "16908876",
+      "8219300"
+    ],
+    "gap-aidedb": [
+      "34923555",
+      "30998543",
+      "29194080",
+      "20634774",
+      "17092570",
+      "16908876"
+    ],
+    "gap-detenta": [],
+    "gap-detentb": [],
+    "gap-wrista": [
+      "24112371"
+    ],
+    "gap-wristb": []
+  },
+  "ranking_method": "Issue year and first listed month from PubDate, then PMID descending. No same-month ties. All retrieved IDs reconcile with XML. 17 retained slots, 11 distinct leads, none shared with original 385 by PMID or available DOI. PMID 6512097 ranks 11 in aided A and is outside the screen. Neither detent variant returned records. This is a retrieval limit.",
+  "candidates": {
+    "37803218": [
+      "unresolved",
+      "Unilateral aid study lists localization and gain but the abstract gives no matched localization stimulus, criterion or result. Seek full protocol."
+    ],
+    "34923555": [
+      "exclude",
+      "Pediatric singing accuracy is a production endpoint."
+    ],
+    "31689608": [
+      "exclude",
+      "Paired quiet pure-tone data concern ages 4–17. Localization is self-rated."
+    ],
+    "30998543": [
+      "exclude",
+      "Worse aided localization in pediatric gaze trials cautions against assuming benefit. No adult sample."
+    ],
+    "29194080": [
+      "insufficient",
+      "Adult pitch-glide discrimination improved with contralateral aid added to CI. CI-only comparison retains electrical input. Unaided thresholds are correlates. Preserve as related device evidence."
+    ],
+    "21864470": [
+      "unresolved",
+      "Officers had a direct aided versus unaided spatial comparison. Preserve nonsignificant left/right change and front/back errors in some participants. The abstract leaves stimulus identity, geometry details and criterion unresolved. Quiet and noise speech effects cannot fill these gaps."
+    ],
+    "20634774": [
+      "exclude",
+      "Cantonese lexical contrast task in children."
+    ],
+    "17092570": [
+      "exclude",
+      "Pediatric bone-anchored device study includes no detected unilateral localization benefit."
+    ],
+    "16908876": [
+      "exclude",
+      "Infant babbling outcomes."
+    ],
+    "8219300": [
+      "exclude",
+      "Single adult phoneme recovery across ears and time. Similar thresholds do not test aid switching."
+    ],
+    "24112371": [
+      "insufficient",
+      "Wrist and hand provide noise while fingertips receive monofilament and two-point tests. Improved light touch and nonsignificant two-point change do not compare vibration detection at matched finger and wrist contacts."
+    ]
+  },
+  "areas": {
+    "P1": "Open. Peripheral lighting contrast at 12 degrees (PMC13743824 body p index 31) and central trigrams differ in task. VR screen groups cannot establish a full eccentricity by color deficiency, size, illumination, adaptation and background comparison for all terms.",
+    "P2": "Open. PMC5889663 p47 leaves habitual aid use uncertain. Pitch fitting in CI users, headphone masking and noise localization do not cross aided status with geometry and quiet versus masking. Gap in noise differs from tone onset. Preserve officer lead.",
+    "P3": "Open. PMC13258021 p11 compares digit sets. Pooled wearable discrimination has an accuracy discrepancy and lacks matched finger and wrist exposure. Forearm motion and wrist proprioception are distinct. No matched smooth versus detented key or reduced sensation comparison established.",
+    "P4": "Open. PMC6162289 pp6–7,49 changes leg visibility while retaining obstacle cues. PMC9886588 p11 tests roll in darkness. A feedback contrast in older limb judgments cannot fill vestibular impairment by visual feedback or reference frame.",
+    "P5": "Open. Binocular flash-click trials in unilateral amblyopia (PMC5466335 p8 and flash-click-window) retain both modalities. Programmed simultaneity choices and auditory ordering cannot supply a matched joint versus absent channel comparison at calibrated delays, or stand-alone onset detection.",
+    "P6": "Open. PMC12772985 pp10–11,34 compares cancellation scenarios and includes bench measurements. Ear-level threshold error differs from aided reception. Older tactile adaptation and leg visibility do not establish transfer by age, impairment, aid, lighting, noise and feedback across all areas. Cross-tabulate missing cells explicitly."
+  },
+  "limits": "Local screening and coverage review only. No online verification or supplemental full-text adjudication. Search hits and zero counts do not establish capability or absence. The register changed during review. Rechecked baseline reconciliation with 46 included and 69 access-open records. Search-origin counts differ from substantive assignment. Highest revisions by area 13/9/10/7/7/2 are inventory only. No endorsement of individual claim verification, release or row closure. Reopen on full text, corrected scope, new evidence or changed records. Primary paragraph indices zero based via articles.ps.",
+  "completed_at": "2026-12-29T03:20:59.439375+00:00"
+}

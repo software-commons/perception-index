@@ -1,0 +1,84 @@
+{
+  "fields": {
+    "modality": "string",
+    "task": "string",
+    "population": "string",
+    "setting": "string",
+    "signal": "string",
+    "alternative": "string",
+    "baseline": "string",
+    "exposure": "string",
+    "device": "string",
+    "background": "string",
+    "adaptation": "string",
+    "lighting": "string",
+    "geometry": "string",
+    "site": "string",
+    "channels": "string",
+    "timing": "string",
+    "feedback": "string",
+    "response": "string",
+    "criterion": "string",
+    "area": "string",
+    "threshold": "string",
+    "definition": "string",
+    "statement": "string",
+    "outcome": "string",
+    "title": "string",
+    "edition": "string",
+    "rights": "string",
+    "locator": "string",
+    "passage": "string",
+    "captured": "string",
+    "limitations": "strings",
+    "reported-modality": "string"
+  },
+  "coverage": {
+    "scope": "PI-01. Reported experiments only through 2026-12-28.",
+    "limitations": [
+      "Unqualified. No active SCES selection.",
+      "Preserve limitations and study conditions. No threshold pooling or combined benefit inference."
+    ],
+    "exclusions": {
+      "conversion": "No Measurement authority",
+      "comparison": "No device equivalence",
+      "ranking": "No utility function",
+      "composition": "No evidence for cue combination"
+    }
+  },
+  "modalities": {
+    "vision": "vision",
+    "auditory": "hearing",
+    "hearing": "hearing",
+    "touch": "touch",
+    "Vibrotactile": "touch",
+    "Indirect haptic texture": "touch",
+    "Static tactile pressure": "touch",
+    "Mechanical touch": "touch",
+    "Vestibular": "vestibular",
+    "Vestibular spatial orientation": "vestibular",
+    "Kinesthesia": "proprioception",
+    "Visual and proprioceptive": "visual-proprioceptive",
+    "audiovisual": "audiovisual",
+    "Visual temporal order with unilateral somatosensory cue": "visual-somatosensory"
+  },
+  "missing": {
+    "adaptation": [
+      "No timed light adaptation specified."
+    ],
+    "background": [
+      "Ambient noise unknown.",
+      "No added pitch masker specified, absolute presentation level unknown."
+    ],
+    "feedback": [
+      "Unknown.",
+      "adult-specific feedback unknown"
+    ],
+    "lighting": [
+      "Unknown. Hands hidden."
+    ],
+    "site": [
+      "Ear allocation unknown."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "experiment-circadian-luminance",
+  "kind": "experiment",
+  "claim": {
+    "id": "circadian-luminance",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

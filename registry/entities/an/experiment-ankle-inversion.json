@@ -1,0 +1,10 @@
+{
+  "id": "experiment-ankle-inversion",
+  "kind": "experiment",
+  "claim": {
+    "id": "ankle-inversion",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

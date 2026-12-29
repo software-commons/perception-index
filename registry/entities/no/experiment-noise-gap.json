@@ -1,0 +1,10 @@
+{
+  "id": "experiment-noise-gap",
+  "kind": "experiment",
+  "claim": {
+    "id": "noise-gap",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

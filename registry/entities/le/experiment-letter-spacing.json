@@ -1,0 +1,10 @@
+{
+  "id": "experiment-letter-spacing",
+  "kind": "experiment",
+  "claim": {
+    "id": "letter-spacing",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

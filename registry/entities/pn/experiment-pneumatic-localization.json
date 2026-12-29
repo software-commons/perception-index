@@ -1,0 +1,10 @@
+{
+  "id": "experiment-pneumatic-localization",
+  "kind": "experiment",
+  "claim": {
+    "id": "pneumatic-localization",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

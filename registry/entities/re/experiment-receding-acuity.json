@@ -1,0 +1,10 @@
+{
+  "id": "experiment-receding-acuity",
+  "kind": "experiment",
+  "claim": {
+    "id": "receding-acuity",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

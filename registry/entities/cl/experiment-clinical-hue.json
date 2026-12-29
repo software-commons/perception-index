@@ -1,0 +1,10 @@
+{
+  "id": "experiment-clinical-hue",
+  "kind": "experiment",
+  "claim": {
+    "id": "clinical-hue",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

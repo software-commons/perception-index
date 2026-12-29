@@ -1,0 +1,10 @@
+{
+  "id": "experiment-translation-training",
+  "kind": "experiment",
+  "claim": {
+    "id": "translation-training",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

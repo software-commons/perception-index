@@ -1,0 +1,10 @@
+{
+  "id": "experiment-speech-lead-window",
+  "kind": "experiment",
+  "claim": {
+    "id": "speech-lead-window",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

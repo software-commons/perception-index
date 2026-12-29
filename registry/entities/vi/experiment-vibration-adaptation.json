@@ -1,0 +1,10 @@
+{
+  "id": "experiment-vibration-adaptation",
+  "kind": "experiment",
+  "claim": {
+    "id": "vibration-adaptation",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

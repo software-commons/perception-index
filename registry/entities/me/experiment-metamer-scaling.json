@@ -1,0 +1,10 @@
+{
+  "id": "experiment-metamer-scaling",
+  "kind": "experiment",
+  "claim": {
+    "id": "metamer-scaling",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

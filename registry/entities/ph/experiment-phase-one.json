@@ -1,0 +1,10 @@
+{
+  "id": "experiment-phase-one",
+  "kind": "experiment",
+  "claim": {
+    "id": "phase-one",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

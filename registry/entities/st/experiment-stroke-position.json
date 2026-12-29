@@ -1,0 +1,10 @@
+{
+  "id": "experiment-stroke-position",
+  "kind": "experiment",
+  "claim": {
+    "id": "stroke-position",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "experiment-advanced-heading",
+  "kind": "experiment",
+  "claim": {
+    "id": "advanced-heading",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

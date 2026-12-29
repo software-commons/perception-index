@@ -1,0 +1,795 @@
+{
+  "a0cf90cef10a6b9b5": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=42775919%2C41957309%2C42066925%2C41370710%2C39659030%2C42350681%2C42345625%2C43110500%2C42971128%2C43154988%2C43138646%2C42832006%2C42933904%2C42864146%2C42664865%2C42706938%2C42703750%2C42593072%2C42262640%2C41579455%2C41775782%2C41760993%2C41640046%2C42951287%2C42265801%2C41983811%2C41261453%2C40198300%2C40014482%2C35120354%2C33417608%2C34041986%2C33003879%2C43067335%2C42478026%2C43224079%2C43197755%2C43129951%2C42387053%2C43084343%2C43002808%2C42623735%2C42598984%2C42867351%2C42809777%2C42756237%2C42798194%2C42715005%2C42976847%2C43000497%2C42392871%2C42045067%2C42141758%2C42123202%2C41512818%2C41015122%2C43177808%2C41418395%2C37386024%2C34853084%2C32171114%2C30703504%2C28478690%2C29523834%2C42913008%2C42275888%2C42215088%2C42475246%2C41766336%2C41233463%2C40903938%2C40295748%2C40515802%2C39827645%2C39427013%2C38750521%2C37190619%2C33711483%2C34939472%2C31145470%2C25737285%2C24223927%2C43216805%2C43216156%2C43200825%2C43183020%2C43076914%2C43176965%2C43020288%2C43075030%2C43054450%2C42926584%2C42704801%2C43145114%2C42528267%2C42531054%2C42095871%2C42296367%2C42275386%2C42635646&retmode=xml",
+    "sha256": "d91c4494ff431fe874f60eaaf24df32a1bc8ec65804335c6e0a33668fcaa4df4",
+    "retrieved_at": "2026-12-29T02:39:02Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "a8e48c9254db2ebab": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=42273994%2C42221828%2C41500836%2C41236168%2C41157875%2C40950710%2C40170260%2C39545382%2C39658556%2C38332382%2C38445099%2C34983835%2C30625005%2C28452406%2C29487518%2C28109545%2C27697737%2C42826438%2C43200435%2C43200333%2C43200273%2C42260314%2C41171344%2C42210430%2C41957780%2C41896802%2C41602797%2C41266779%2C39920256%2C39520770%2C38805369%2C39968636%2C40186622%2C39463030%2C39356275%2C38844198%2C39237668%2C38748235%2C37699250%2C38695940%2C38441610%2C37308757%2C36324034%2C33103821%2C26719385%2C26358128%2C25941373%2C8561904%2C43187431%2C43118193%2C42957314%2C43076493%2C42912155%2C43099081%2C42671112%2C42485023%2C42497342%2C42102542%2C41885533%2C41870015%2C41243213%2C41243131%2C40345486%2C39901831%2C40673734%2C40409917%2C39984813%2C33187562%2C27377663%2C26153659%2C26026582%2C24770709%2C23816264%2C22162387%2C22416589%2C21833206%2C8682529%2C42988064%2C43051086%2C42815702%2C43155267%2C42804263%2C42627472%2C41678252%2C42991868%2C42978154%2C42663115%2C43048516%2C42537482%2C42127466%2C42053593%2C41586865%2C42160920%2C42373993%2C42149725%2C41973504%2C42905830%2C41701990%2C41167248%2C40397011&retmode=xml",
+    "sha256": "2b706b4e7bd54a9980e4fa38b78a461793a99b206c72d6e05fb550add01d4927",
+    "retrieved_at": "2026-12-29T02:39:04Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "ac68c67af151f70fc": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=38388825%2C38850854%2C38243583%2C36816126%2C35195723%2C32978707%2C33314710%2C32388209%2C29706877%2C28598996%2C28056152%2C27131076%2C19793985%2C43068494%2C43110502%2C42665226%2C43249608%2C43149384%2C42858779%2C43137642%2C43131275%2C43205938%2C42870001%2C42570457%2C42952086%2C42700691%2C41793709%2C42955128%2C42949794%2C42844429%2C42843156%2C43049464%2C42104712%2C42563074%2C42654393%2C42227677%2C42514166%2C40425903%2C41077169%2C40754837%2C40063463%2C39032222%2C37286349%2C35696173%2C36345010%2C35998293%2C34333199%2C41886646%2C39041970%2C38486293%2C30267026%2C29465322%2C21637344%2C19126411%2C3700859%2C6657286%2C42607581%2C42785208%2C42887837%2C42745211%2C42711906%2C42929452%2C42308114%2C42142365%2C41428933%2C42611608%2C42597545%2C42558011%2C42197739%2C42409234%2C42650375%2C42216888%2C39668755%2C42356652%2C42281115%2C41948890%2C41798114%2C42085110%2C41729966%2C41800688%2C41479189%2C41502787%2C40945081%2C40525385%2C40628526&retmode=xml",
+    "sha256": "675d300920450d408f0b3f4da7e67b14551d8863187557dc75c84c2144c683e1",
+    "retrieved_at": "2026-12-29T02:39:05Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "ad9cba3835a041529": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=42702338%2C43216438%2C43037173%2C42956698%2C42790207%2C42622059%2C42542214%2C43210613%2C36256771%2C43126094%2C42887148%2C42855024%2C42592777%2C42537719%2C41940475%2C43219779%2C43210218%2C43136507%2C42879233%2C42800655%2C43113960%2C43045940%2C43026444%2C43006983%2C43018414%2C42872932%2C42285469%2C42242606%2C42757924%2C42551846%2C42207527%2C41931914%2C41881234%2C41800706%2C43165618%2C42760470%2C42963675%2C42820794%2C42752380%2C42541986%2C42235309%2C42712656%2C42678232%2C42122049%2C41975051%2C42216707%2C40053280%2C40498039%2C42998570%2C42307291%2C42788316%2C42132333%2C42614895%2C42247490%2C41872298%2C42531299%2C42378539%2C41398790%2C40139545%2C39116004%2C33973012%2C32925592%2C32148331%2C29555752%2C43239402%2C42828781%2C42980358%2C42841590%2C42744753%2C42308563%2C42666959%2C42019045%2C42090277%2C42043424%2C41762299%2C42616359%2C40705987%2C40726348%2C41411554%2C41060154%2C40780967%2C42993997%2C42822587%2C43193217%2C43078458%2C42288660%2C42878640%2C42826108%2C42167975%2C42493695%2C41797244%2C41979401%2C43033683%2C43184307%2C43025995%2C42913420%2C43130427%2C43064597%2C42966653%2C42348455&retmode=xml",
+    "sha256": "15ad7aad199a6eddab1a3252286e2b16c7dc77f2f00fc9fdb92d6213e055f9d2",
+    "retrieved_at": "2026-12-29T02:39:01Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "gap-aideda": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=37803218%2C34923555%2C31689608%2C30998543%2C29194080%2C21864470%2C20634774%2C17092570%2C16908876%2C8219300%2C6512097&retmode=xml",
+    "sha256": "506912d88be3e0b94db786817266b984a1e4ce66846bd4085cb549909b3b7a36",
+    "retrieved_at": "2026-12-29T03:15:52Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+  },
+  "gap-aidedb": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=34923555%2C30998543%2C29194080%2C20634774%2C17092570%2C16908876&retmode=xml",
+    "sha256": "62a7ecf3fa5769e7d637ddee0d225c2396409b5105d573cdb34bd466de34f4b5",
+    "retrieved_at": "2026-12-29T03:15:53Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+  },
+  "gap-wrista": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=24112371&retmode=xml",
+    "sha256": "9e24ddc31d602db8a8928da9a0007e003e147526a844f393c64ec998fab38ef1",
+    "retrieved_at": "2026-12-29T03:15:50Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8e09ffd3-0a51-484a-8b4d-53db3769dc18"
+  },
+  "PMC10310855": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10310855&retmode=xml",
+    "sha256": "118f98160c5a3a5030d586b3222d3cbbbd689109d3a3f1e65dbf4b69efe8e962",
+    "retrieved_at": "2026-12-29T02:51:47Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC10310855"
+  },
+  "PMC11096118": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11096118&retmode=xml",
+    "sha256": "54b4de089fab2772b960dcaeba48178d5bab2e608df81da469ebf3dfee367fc0",
+    "retrieved_at": "2026-12-29T02:53:58Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-6f36a354-07a6-4362-b8d6-a24311a6995d-PMC11096118"
+  },
+  "PMC11136745": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11136745&retmode=xml",
+    "sha256": "d49dbe7509ae227c1021a01e692e1e6f39e3e999941eacb426eed13eef1c14c4",
+    "retrieved_at": "2026-12-29T02:42:42Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC11136745"
+  },
+  "PMC11319426": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11319426&retmode=xml",
+    "sha256": "9d7f0a38d4a276003d003f151ff354ed05bf7923fab7fc490544826968765902",
+    "retrieved_at": "2026-12-29T02:56:06Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC11319426"
+  },
+  "PMC11377758": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11377758&retmode=xml",
+    "sha256": "e09fecc014efeb73602c88ad643bbddcaad935e28fb944b611ccabdc134cabc6",
+    "retrieved_at": "2026-12-29T02:51:56Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC11377758"
+  },
+  "PMC11543760": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11543760&retmode=xml",
+    "sha256": "20e41be383bf3cddd365bd328875a1595a94f449551af1e7460bf1110ab979ec",
+    "retrieved_at": "2026-12-29T02:52:01Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC11543760"
+  },
+  "PMC11622321": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11622321&retmode=xml",
+    "sha256": "bab56be7272a30550d5a537d60246109d4516c29af908a5bbd8e2c36756947b2",
+    "retrieved_at": "2026-12-29T02:56:05Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC11622321"
+  },
+  "PMC11733666": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11733666&retmode=xml",
+    "sha256": "866388d218d49568b6cca40c02efdb47c51dbd1ec79af3dbb1be45a7d7aa23c5",
+    "retrieved_at": "2026-12-29T02:51:53Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC11733666"
+  },
+  "PMC11962174": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11962174&retmode=xml",
+    "sha256": "faf4df82967e1cbd643eadf55535639790595bf1f378c3f85c6711464ace189b",
+    "retrieved_at": "2026-12-29T02:51:52Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC11962174"
+  },
+  "PMC12058885": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12058885&retmode=xml",
+    "sha256": "09dd1b141ec77783c5f67b079563b19e8a530e7eacc742cffb03b60215700550",
+    "retrieved_at": "2026-12-29T02:42:38Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC12058885"
+  },
+  "PMC12166505": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12166505/fullTextXML",
+    "sha256": "e6f8e55b316509c6d4689579b0d8687004d9f348f69bfa166a4d717b27eb3ee7",
+    "retrieved_at": "2026-12-29T02:45:19Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7c086e6e-5bc0-4245-96e4-f0782d6c989d-PMC12166505"
+  },
+  "PMC12238671": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12238671&retmode=xml",
+    "sha256": "85c26c923ca62ecf40719c8211cb98b3f34e0f176e6dabfceb3063425f7244be",
+    "retrieved_at": "2026-12-29T02:52:00Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC12238671"
+  },
+  "PMC12497918": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12497918&retmode=xml",
+    "sha256": "12ee50e4d78c088e15239bc149c3cd8f342a60ce769a463db6333dcb1e701be6",
+    "retrieved_at": "2026-12-29T02:51:43Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC12497918"
+  },
+  "PMC12517361": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12517361&retmode=xml",
+    "sha256": "55f9c7131a3c3399145b7c34cc5d3bf8d80bbe8efed5c8eab7b4debaa225829a",
+    "retrieved_at": "2026-12-29T02:51:44Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC12517361"
+  },
+  "PMC12569387": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12569387&retmode=xml",
+    "sha256": "12a6c07634cfa58ca9bd324e6ccefff95270796bcc619e692741294bcd9c2707",
+    "retrieved_at": "2026-12-29T02:42:41Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC12569387"
+  },
+  "PMC12627195": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12627195&retmode=xml",
+    "sha256": "9ada0e8657c3aaa5d123d9d8420a1c029eb710d0366a5c42d53d81dcf465f1d0",
+    "retrieved_at": "2026-12-29T02:52:07Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC12627195"
+  },
+  "PMC12772985": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12772985&retmode=xml",
+    "sha256": "c6e7718898237a69c23b12cdf8724ee69044ea51ea0b8878475a9c5f47a89dac",
+    "retrieved_at": "2026-12-29T02:42:34Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC12772985"
+  },
+  "PMC12833426": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12833426&retmode=xml",
+    "sha256": "92eae41bf03f433a398b3e45dcccad8829c84c6df48ca2d742b5bd48d5ebd425",
+    "retrieved_at": "2026-12-29T02:42:40Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC12833426"
+  },
+  "PMC12873458": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12873458&retmode=xml",
+    "sha256": "3c183351e50d452397a9e2ae7682dc802dacb18f857e97ecd0a5463775314eb7",
+    "retrieved_at": "2026-12-29T02:53:56Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-6f36a354-07a6-4362-b8d6-a24311a6995d-PMC12873458"
+  },
+  "PMC12948796": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12948796&retmode=xml",
+    "sha256": "43003672654a97a8676eb83f0e7d4aa0a3b0be0548118bc0d7d7a7cec9bbc1aa",
+    "retrieved_at": "2026-12-29T02:53:55Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-6f36a354-07a6-4362-b8d6-a24311a6995d-PMC12948796"
+  },
+  "PMC13055033": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13055033&retmode=xml",
+    "sha256": "c714b4e69f819f71f8448f907a23190e43306f0c121ae3fcefd566bb43c2811a",
+    "retrieved_at": "2026-12-29T02:55:58Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13055033"
+  },
+  "PMC13163575": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13163575/fullTextXML",
+    "sha256": "ba428e205c34fb86e84bf6f9da1e9bb87ad867c80835040264f7ba2d12a73572",
+    "retrieved_at": "2026-12-29T02:44:48Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7c086e6e-5bc0-4245-96e4-f0782d6c989d-PMC13163575"
+  },
+  "PMC13170733": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13170733&retmode=xml",
+    "sha256": "8f6e3bf078df120ab345a23e2ea7dc896f09ffef1989ed59b3afc91a8f16a576",
+    "retrieved_at": "2026-12-29T02:56:02Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13170733"
+  },
+  "PMC13179477": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13179477&retmode=xml",
+    "sha256": "1eed42594491c6759244ca9d469f8de82428bf9cfae4ac28a835747188bda786",
+    "retrieved_at": "2026-12-29T02:51:45Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13179477"
+  },
+  "PMC13258021": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13258021&retmode=xml",
+    "sha256": "4307356fc30cba06af4b6747928992902151430824c5640b98d7d7fa084310e6",
+    "retrieved_at": "2026-12-29T02:42:39Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13258021"
+  },
+  "PMC13259159": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13259159&retmode=xml",
+    "sha256": "590efd92ab1aa65fd1637c4491b4f55ba40e7d684ff4af939ff6917e0f7aa148",
+    "retrieved_at": "2026-12-29T02:42:36Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13259159"
+  },
+  "PMC13291598": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13291598&retmode=xml",
+    "sha256": "97b14f4bdccb8bd548bb0a92c5a43d3edede3374ffa5fe77cbafc66304c56971",
+    "retrieved_at": "2026-12-29T02:51:51Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13291598"
+  },
+  "PMC13549400": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13549400/fullTextXML",
+    "sha256": "d67124da4e2a6cbc164d3d15874b3cdbee336ba5e35fdf51ef7b4494224ca1a6",
+    "retrieved_at": "2026-12-29T02:48:35Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7c086e6e-5bc0-4245-96e4-f0782d6c989d-PMC13549400"
+  },
+  "PMC13550230": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13550230&retmode=xml",
+    "sha256": "3546f9eac1d58c9f4ac68081b538f7e5d561193a03285502afa2e9beb39fe5cd",
+    "retrieved_at": "2026-12-29T02:56:00Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13550230"
+  },
+  "PMC13582665": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13582665&retmode=xml",
+    "sha256": "32fc1d98eb7e72f3de85307cf30c78262e463a1f754f3ee569f7149e3d803df9",
+    "retrieved_at": "2026-12-29T02:42:46Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13582665"
+  },
+  "PMC13615357": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13615357&retmode=xml",
+    "sha256": "d25a5807bc0499ee8ebe4b8e720541f205d18895d8436975bbc7de75fefd38d5",
+    "retrieved_at": "2026-12-29T02:42:47Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13615357"
+  },
+  "PMC13645249": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13645249&retmode=xml",
+    "sha256": "bef8987970ad377f3895d690f81c3b628133b772ebef81b9dd1d7a8824bf9ade",
+    "retrieved_at": "2026-12-29T02:52:09Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13645249"
+  },
+  "PMC13648565": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13648565/fullTextXML",
+    "sha256": "7208b0f7db9e009c5d7c8c4a353b3d409fe50ea60b15662daee7ba777659fe58",
+    "retrieved_at": "2026-12-29T02:41:57Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7c086e6e-5bc0-4245-96e4-f0782d6c989d-PMC13648565"
+  },
+  "PMC13657127": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13657127&retmode=xml",
+    "sha256": "05e6737b5e43204b92201322a2d32f94c67552bbd54a089a2a8c51b447c9a2b7",
+    "retrieved_at": "2026-12-29T02:51:42Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13657127"
+  },
+  "PMC13671716": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13671716&retmode=xml",
+    "sha256": "a74d1b3f572d14135d3d5e94085c80382c38412481bc16867dc80152ccdf5674",
+    "retrieved_at": "2026-12-29T02:56:03Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13671716"
+  },
+  "PMC13676244": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13676244&retmode=xml",
+    "sha256": "bc2a673cf7955b6a2d155129dc591b599cdc85d824605d6a7f2c4e9d3d4da90f",
+    "retrieved_at": "2026-12-29T02:51:40Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13676244"
+  },
+  "PMC13685960": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13685960&retmode=xml",
+    "sha256": "e7beafc58c0e550bc1e23608ed03f73fb463e7dbd1b85627dbb2d68b48343cb7",
+    "retrieved_at": "2026-12-29T02:56:07Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13685960"
+  },
+  "PMC13691234": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13691234&retmode=xml",
+    "sha256": "2b1c62a8d8cb4719cffecd4021915c9c2042cdb34f76f98f101d5de84748b6f2",
+    "retrieved_at": "2026-12-29T02:51:37Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13691234"
+  },
+  "PMC13743824": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13743824&retmode=xml",
+    "sha256": "4320b654a29bd992f6f37b194fdd53af707960dafd12a8fd89ea331fdaa7e357",
+    "retrieved_at": "2026-12-29T02:42:31Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13743824"
+  },
+  "PMC13772931": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13772931&retmode=xml",
+    "sha256": "5baa60594d310024fc62136248986918f4ac00a80c813af713de2d3662445a0d",
+    "retrieved_at": "2026-12-29T02:51:38Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13772931"
+  },
+  "PMC13775894": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13775894&retmode=xml",
+    "sha256": "fd085fc2e55b91ef5c7186ade2df882e9b18a76ea20391eb02e685bb9d0c869d",
+    "retrieved_at": "2026-12-29T02:51:59Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13775894"
+  },
+  "PMC13776847": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13776847&retmode=xml",
+    "sha256": "491cd6c884472ddbca68ce9ad08f7ab5d9c34f59f949ce46caec74d3d0b15611",
+    "retrieved_at": "2026-12-29T02:51:39Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13776847"
+  },
+  "PMC13791133": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13791133&retmode=xml",
+    "sha256": "4bd2f5bc6867b4d0994344e968f1b80440c905070be7cb88e0dac5cae642f80e",
+    "retrieved_at": "2026-12-29T02:51:50Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13791133"
+  },
+  "PMC13796721": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13796721&retmode=xml",
+    "sha256": "e07dba6765366b5df9dc5f14bdfab0b85dd1ae4546ee4c5b74ecce49193351db",
+    "retrieved_at": "2026-12-29T02:53:57Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-6f36a354-07a6-4362-b8d6-a24311a6995d-PMC13796721"
+  },
+  "PMC13808774": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13808774&retmode=xml",
+    "sha256": "878a386492fc45c526f02d48ed130334937fda7d8e5577e950ac28e17c914d8e",
+    "retrieved_at": "2026-12-29T02:56:04Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13808774"
+  },
+  "PMC13816297": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13816297&retmode=xml",
+    "sha256": "302102b194931d2e6f0200ed67a45c96f3cfbece5f11ea74d1df1ad511db681a",
+    "retrieved_at": "2026-12-29T02:52:06Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13816297"
+  },
+  "PMC13833060": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13833060&retmode=xml",
+    "sha256": "dbf66ccaca045d0ac057021426be9d68d1cdf03b36ae4bbe267a7eda43cb94ce",
+    "retrieved_at": "2026-12-29T02:52:38Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-0bbad8a7-686e-43b5-9d21-f77b58fc531f-PMC13833060"
+  },
+  "PMC13855051": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13855051&retmode=xml",
+    "sha256": "3e98f5d0a9506de967c88cb645f9b400f43021ed5140898a12dd82524b853ff3",
+    "retrieved_at": "2026-12-29T02:51:41Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13855051"
+  },
+  "PMC13862953": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13862953&retmode=xml",
+    "sha256": "1261465121ad2be3f8c0053450fafc547d3c0f5abedcbcdd1fb3884734d3f110",
+    "retrieved_at": "2026-12-29T02:51:46Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC13862953"
+  },
+  "PMC13889552": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13889552&retmode=xml",
+    "sha256": "39314fee640f87eb5b056c004c276b31ddd23f47ed152ed022ffe08ad206aeb3",
+    "retrieved_at": "2026-12-29T02:55:59Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC13889552"
+  },
+  "PMC13910805": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13910805&retmode=xml",
+    "sha256": "e4ae206772482c8d6853050116e0bdf378f2467772374e1511813d3baf49cfff",
+    "retrieved_at": "2026-12-29T02:42:43Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC13910805"
+  },
+  "PMC2771316": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2771316.1/PMC2771316.1.xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5fae7e81-712f-4b12-8495-5d1f5bd30c28-PMC2771316.1.xml",
+    "sha256": "124310d99e33b8d2ecc9b64c7043097bdf863fa0d89f7f2a248fd0f96b072cc8",
+    "retrieved_at": "2026-12-29T03:10:33Z"
+  },
+  "PMC4805090": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4805090&retmode=xml",
+    "sha256": "312f4777ce7e8aa6fad15f1f70d2be11dec796b2c2811a5d0c0d3854a55c64c1",
+    "retrieved_at": "2026-12-29T02:51:58Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC4805090"
+  },
+  "PMC5466335": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5466335&retmode=xml",
+    "sha256": "57296d3c425d98d996c7eaa8d14032ae9cfd438ef0741eb34aaa7202001f5497",
+    "retrieved_at": "2026-12-29T02:42:37Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC5466335"
+  },
+  "PMC5816905": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5816905&retmode=xml",
+    "sha256": "82b0d323c15a35dd30d318782fd7d856ddf489969e2510e6e22829757ceee0d3",
+    "retrieved_at": "2026-12-29T02:51:54Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC5816905"
+  },
+  "PMC5844903": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5844903&retmode=xml",
+    "sha256": "fedb1d1ebf8e3ab2b48210d015edddd4251c7b1d61def417ae0aaf89a697116c",
+    "retrieved_at": "2026-12-29T02:51:48Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC5844903"
+  },
+  "PMC5889663": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5889663&retmode=xml",
+    "sha256": "9bdafa6f429a50f2e64c5bcaf0d944c3f0c5af80c73824c18205867e08251215",
+    "retrieved_at": "2026-12-29T02:56:01Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-7b8c7d76-9c1d-4e8c-aa44-be97730d8dd4-PMC5889663"
+  },
+  "PMC5908974": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5908974&retmode=xml",
+    "sha256": "bfe27defb937e045965117df4729109e0df74816b5e11e83967783c5185ae96f",
+    "retrieved_at": "2026-12-29T02:52:03Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC5908974"
+  },
+  "PMC6162289": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6162289&retmode=xml",
+    "sha256": "ba0e037e4dc9f3317bb51ae8689d27eb4d4752666da828740d6f4260aab94a66",
+    "retrieved_at": "2026-12-29T02:52:08Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC6162289"
+  },
+  "PMC8165530": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8165530&retmode=xml",
+    "sha256": "600275a4515958689ad57a47dd5ba664abd59b461d59a60e70d6adb0407c4059",
+    "retrieved_at": "2026-12-29T02:42:45Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC8165530"
+  },
+  "PMC8863488": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8863488&retmode=xml",
+    "sha256": "c70ca8f16f59f44668b9fb511dc268a1e2ecad26b840e2bfd1f9aff4e902dd3c",
+    "retrieved_at": "2026-12-29T02:51:57Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC8863488"
+  },
+  "PMC9886588": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9886588&retmode=xml",
+    "sha256": "57d41f53ba7fbbcd521fcfc73344f139f8ddc8038509131933627aedd134dc23",
+    "retrieved_at": "2026-12-29T02:42:33Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-afdced28-25a9-4d04-a85b-23c76850e95a-PMC9886588"
+  },
+  "PMC9935937": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9935937&retmode=xml",
+    "sha256": "031d4a4edbc0d667aafc9b38bca91ae3bb68bb951cd010f810ebe4e081693c24",
+    "retrieved_at": "2026-12-29T02:52:02Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-d33a9dc7-9539-4ccf-a8e3-e54b6ba9f241-PMC9935937"
+  },
+  "refs": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&tool=PerceptionIndex&id=5437004%2C36180497%2C26576626%2C11515953%2C41442797&retmode=xml",
+    "sha256": "d04369a8ff0fe046f127cee511ef7e9d1529a1b5510541788dc3b2e7e0524fa0",
+    "retrieved_at": "2026-12-29T02:44:40Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-3f8cf812-ce4a-4ca1-a351-b2c34c469ff7"
+  },
+  "s08ff7e2daa9ce184": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=42929452%2C42932313%2C42933904%2C42945114%2C42945179%2C42945976%2C42949794%2C42951287%2C42952086%2C42955128%2C42955578%2C42956698%2C42957314%2C42963675%2C42966357%2C42966653%2C42971128%2C42972052%2C42974088%2C42976179%2C42976847%2C42978154%2C42980358%2C42988064%2C42989205%2C42990066%2C42991868%2C42993997%2C42998570%2C43000497%2C43002808%2C43006983%2C43007819%2C43013159%2C43018414%2C43020288%2C43025584%2C43025995%2C43026444%2C43029723%2C43032803%2C43033683%2C43037173%2C43037400%2C43040618%2C43045940%2C43048516%2C43049464%2C43051086%2C43054450%2C43063860%2C43064597%2C43067335%2C43068494%2C43073276%2C43075030%2C43076481%2C43076493%2C43076914%2C43078458%2C43084343%2C43095868%2C43099081%2C43110500%2C43110502%2C43113678%2C43113844%2C43113960%2C43118193%2C43126094%2C43128873%2C43129951%2C43130427%2C43131275%2C43136507%2C43137642%2C43138646%2C43143960%2C43145114%2C43149384%2C43154988%2C43155267%2C43158697%2C43158700%2C43161888%2C43165618%2C43176965%2C43177808%2C43183020%2C43184307%2C43185200%2C43187431%2C43193217%2C43197755%2C43200273%2C43200333%2C43200435%2C43200825%2C43205938%2C43210218&retmode=json",
+    "sha256": "6c445f9cb6576733fe74b20be6efbdc708b9dcfeafe777e06cc4f7a63ead18d9",
+    "retrieved_at": "2026-12-29T02:38:59Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "s176895fdd4605fbe": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=42598984%2C42602471%2C42607581%2C42611608%2C42614895%2C42616359%2C42618861%2C42619295%2C42622059%2C42623735%2C42625122%2C42627036%2C42627472%2C42630084%2C42630625%2C42633763%2C42635646%2C42640162%2C42642686%2C42650375%2C42654393%2C42663115%2C42664865%2C42665226%2C42666959%2C42671112%2C42674205%2C42678232%2C42690494%2C42693598%2C42696534%2C42700691%2C42702338%2C42703750%2C42704801%2C42706938%2C42709534%2C42711906%2C42712656%2C42715005%2C42733831%2C42744753%2C42745211%2C42749348%2C42752380%2C42756237%2C42757924%2C42760470%2C42761167%2C42766663%2C42775919%2C42776154%2C42776265%2C42785208%2C42785992%2C42788316%2C42790207%2C42798194%2C42800655%2C42804263%2C42809777%2C42810419%2C42815702%2C42820794%2C42822587%2C42826108%2C42826438%2C42826599%2C42828781%2C42830471%2C42832006%2C42832364%2C42838426%2C42839421%2C42840095%2C42841590%2C42843156%2C42844429%2C42852972%2C42855024%2C42858779%2C42862861%2C42864146%2C42867351%2C42868160%2C42870001%2C42872932%2C42878640%2C42879233%2C42885994%2C42887148%2C42887837%2C42904882%2C42905830%2C42912155%2C42913008%2C42913420%2C42920037%2C42926461%2C42926584&retmode=json",
+    "sha256": "d4608190f59de30222c15bb72d742af161bfb61689632a0094e2aef71b09572c",
+    "retrieved_at": "2026-12-29T02:38:57Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "s5a47fa92748e1fa3": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=28050647%2C28056152%2C28109545%2C28190731%2C28316841%2C28355275%2C28450537%2C28452406%2C28478690%2C28598996%2C28687325%2C28715575%2C29238387%2C29461657%2C29465322%2C29487518%2C29495692%2C29518571%2C29523834%2C29555752%2C29575155%2C29656906%2C29687204%2C29700577%2C29706877%2C29716248%2C29999203%2C30267026%2C30593921%2C30625005%2C30703504%2C30726165%2C30904515%2C31145470%2C31488747%2C31505432%2C31509053%2C31585772%2C31797430%2C32054910%2C32148331%2C32171114%2C32191889%2C32320925%2C32388209%2C32718153%2C32761108%2C32860498%2C32925592%2C32976080%2C32978707%2C33003879%2C33021019%2C33103821%2C33187562%2C33242498%2C33272110%2C33314710%2C33368717%2C33417608%2C33450007%2C33534654%2C33593118%2C33637325%2C33661284%2C33677147%2C33706276%2C33709537%2C33711483%2C33724964%2C33913006%2C33967724%2C33973012%2C34038163%2C34041986%2C34333199%2C34403655%2C34424361%2C34543992%2C34690111%2C34735208%2C34837766%2C34853084%2C34876580%2C34886287%2C34892503%2C34935877%2C34939472%2C34953796%2C34983835%2C34990696%2C35120354%2C35182892%2C35188496%2C35195723%2C35214483%2C35279475%2C35474755%2C35503508%2C35508382&retmode=json",
+    "sha256": "432021eedb84264cdd11c2055ee2d4c7ece76f3a1a6b404208f189645e5620a5",
+    "retrieved_at": "2026-12-29T02:38:49Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "s849546b098e09933": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=41601603%2C41602797%2C41603624%2C41605040%2C41605410%2C41622124%2C41640046%2C41664252%2C41665304%2C41665435%2C41678252%2C41694138%2C41701990%2C41703667%2C41729966%2C41730162%2C41738997%2C41746587%2C41748414%2C41760993%2C41762299%2C41766336%2C41766842%2C41775782%2C41784405%2C41786949%2C41793709%2C41796769%2C41797244%2C41798114%2C41800684%2C41800688%2C41800706%2C41806045%2C41825159%2C41838405%2C41847797%2C41851594%2C41870015%2C41870374%2C41872298%2C41880954%2C41881234%2C41885533%2C41886646%2C41893864%2C41893991%2C41895171%2C41896802%2C41911161%2C41916756%2C41931914%2C41940475%2C41948890%2C41949397%2C41954354%2C41957309%2C41957780%2C41973504%2C41973576%2C41975051%2C41979401%2C41979719%2C41983266%2C41983811%2C41984073%2C42002288%2C42002843%2C42019045%2C42043424%2C42043787%2C42045067%2C42047600%2C42053364%2C42053593%2C42054743%2C42057504%2C42061592%2C42066925%2C42070177%2C42085110%2C42090277%2C42095871%2C42096607%2C42102038%2C42102542%2C42104712%2C42117790%2C42119259%2C42122049%2C42122297%2C42123202%2C42127466%2C42132333%2C42141758%2C42142365%2C42143390%2C42144024%2C42146156%2C42149725&retmode=json",
+    "sha256": "3c5e5db406990a2a3fcf0baeda5baa799333d9d337eda58ad6bb81f86cc68c76",
+    "retrieved_at": "2026-12-29T02:38:55Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sb8f11f84cf0b8fd0": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=35509705%2C35579534%2C35604990%2C35656706%2C35691090%2C35696173%2C35816048%2C35875843%2C35915131%2C35921089%2C35998293%2C36047767%2C36074176%2C36107696%2C36113812%2C36221656%2C36243067%2C36256771%2C36261764%2C36314774%2C36324034%2C36345010%2C36498071%2C36533658%2C36535577%2C36548963%2C36732108%2C36745452%2C36812143%2C36816126%2C36935032%2C36964471%2C37004491%2C3700859%2C37043240%2C37132999%2C37190619%2C37286349%2C37296287%2C37308757%2C37334446%2C37344255%2C37347925%2C37386024%2C37432845%2C37572645%2C37599520%2C37699250%2C37750681%2C37768277%2C37828382%2C37848289%2C37920903%2C37923251%2C37950381%2C38164583%2C38190669%2C38197941%2C38212348%2C38243583%2C38286825%2C38294775%2C38307318%2C38332382%2C38388825%2C38441610%2C38442709%2C38445099%2C38478545%2C38486293%2C38504004%2C38573511%2C38593717%2C38695940%2C38706138%2C38748235%2C38750521%2C38763588%2C38805369%2C38834578%2C38844198%2C38850854%2C38863276%2C38889504%2C38908790%2C38918211%2C38918578%2C38933347%2C38940821%2C38981520%2C38988056%2C39010812%2C39014070%2C39014967%2C39015473%2C39028978%2C39032222%2C39037706%2C39041970%2C39058438&retmode=json",
+    "sha256": "35bd33dd736941cefb73525f7f70f804399085c555fcd84bafcbadd5901165ea",
+    "retrieved_at": "2026-12-29T02:38:51Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sc4b31840c9f718c3": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=39084355%2C39088526%2C39116004%2C39117752%2C39132691%2C39133516%2C39134736%2C39146046%2C39180174%2C39196573%2C39199448%2C39215517%2C39237668%2C39295499%2C39298202%2C39312223%2C39326717%2C39356275%2C39375299%2C39395189%2C39412219%2C39417331%2C39427013%2C39463030%2C39483934%2C39500845%2C39520770%2C39529200%2C39545382%2C39633301%2C39656167%2C39658556%2C39659030%2C39668613%2C39668755%2C39680109%2C39738414%2C39786766%2C39822971%2C39827645%2C39835829%2C39896460%2C39901831%2C39920256%2C39928708%2C39968636%2C39978672%2C39984813%2C40011619%2C40014482%2C40021429%2C40029288%2C40053280%2C40063463%2C40071242%2C40077836%2C40138389%2C40139545%2C40170260%2C40186622%2C40198300%2C40198788%2C40202865%2C40252881%2C40295748%2C40323838%2C40325710%2C40345486%2C40350289%2C40359216%2C40362765%2C40366888%2C40383910%2C40397011%2C40401755%2C40409917%2C40425903%2C40482546%2C40489057%2C40498039%2C40499214%2C40512472%2C40515802%2C40524662%2C40525385%2C40577301%2C40581785%2C40589208%2C40611968%2C40623420%2C40628526%2C40652117%2C40669128%2C40673734%2C40692807%2C40705987%2C40716133%2C40724051%2C40726348%2C40728529&retmode=json",
+    "sha256": "402a44fb672dd21ed592f4ba7cf179f57d232c1ce051ae923c29a6966599f2c1",
+    "retrieved_at": "2026-12-29T02:38:52Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sd158ea3b73b7f85f": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=10503916%2C10610812%2C10909251%2C11541519%2C11821978%2C11866355%2C11999863%2C12356433%2C12821097%2C14998115%2C15358074%2C15381016%2C15484889%2C16292642%2C16478326%2C16775211%2C17205141%2C17525360%2C17541662%2C17618668%2C17640630%2C17643239%2C17676025%2C18459253%2C18505326%2C18702719%2C18831603%2C18855824%2C19038277%2C19126411%2C19417874%2C19793985%2C19918109%2C2031632%2C20495501%2C20592615%2C20637619%2C20655508%2C20678510%2C20833194%2C20850465%2C21593667%2C21637344%2C21833206%2C21969696%2C22100859%2C22162387%2C22304658%2C22416589%2C22507184%2C22652386%2C23025162%2C23053369%2C2307780%2C23231120%2C23454431%2C23584630%2C23707286%2C23716256%2C23719803%2C23816264%2C23907541%2C23910150%2C24223927%2C24323230%2C24337229%2C24422252%2C24518261%2C24770709%2C24862627%2C25266264%2C25414661%2C25484307%2C25534365%2C25720759%2C25737285%2C25941373%2C26024459%2C26026582%2C26041822%2C26153659%2C26332183%2C26350763%2C26358128%2C26446218%2C26505966%2C26553240%2C26719385%2C26864757%2C26918797%2C26986180%2C27122254%2C27131076%2C27199737%2C27233148%2C27377663%2C27422569%2C27519536%2C27697737%2C27926745&retmode=json",
+    "sha256": "43ae9aca70e825ac8cd54ae3ea55702b91ed86eb86046e6615bb8078ae8aed16",
+    "retrieved_at": "2026-12-29T02:38:48Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sd233f1d016265fe6": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=43210613%2C43216156%2C43216438%2C43216805%2C43219779%2C43224079%2C43225204%2C43233159%2C43239402%2C43249608%2C6657286%2C8134243%2C8561904%2C8609302%2C8682529%2C9118835&retmode=json",
+    "sha256": "3ad3e609adb4d6994d34dfa82f664d03cafb3ce32f8ed836d48fa9a3d27bd712",
+    "retrieved_at": "2026-12-29T02:39:00Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sef4d6b6f5b2a5ef1": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=40735174%2C40737295%2C40754837%2C40757597%2C40780440%2C40780967%2C40789977%2C40795583%2C40839827%2C40857950%2C40866440%2C40882587%2C40882944%2C40884280%2C40889625%2C40892499%2C40901857%2C40903938%2C40906824%2C40915519%2C40923704%2C40945081%2C40947401%2C40950710%2C40952446%2C40961236%2C40966106%2C40975923%2C40977613%2C40990861%2C40991799%2C40992522%2C41015122%2C41042451%2C41060153%2C41060154%2C41062282%2C41077169%2C41094896%2C41129452%2C41157875%2C41165404%2C41167248%2C41171344%2C41175682%2C41193946%2C41225079%2C41233463%2C41236168%2C41243131%2C41243213%2C41259617%2C41261453%2C41266779%2C41269854%2C41270112%2C41270847%2C41284416%2C41287155%2C41296346%2C41298969%2C41314549%2C41337062%2C41342686%2C41348385%2C41361181%2C41365237%2C41370710%2C41370866%2C41378942%2C41381835%2C41387359%2C41398790%2C41405681%2C41411554%2C41413897%2C41418395%2C41428933%2C41452698%2C41464515%2C41479189%2C41480021%2C41482902%2C41500836%2C41501868%2C41502787%2C41512818%2C41525172%2C41527453%2C41528169%2C41533916%2C41538164%2C41547815%2C41558771%2C41561588%2C41572334%2C41579455%2C41586865%2C41590407%2C41593372&retmode=json",
+    "sha256": "b94670937e0895feca2cde7622d0a8018b5d5e9a6a230a2ce4daec4d98fedbdc",
+    "retrieved_at": "2026-12-29T02:38:53Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "sf0dd1a09bd3ec4fb": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=42154769%2C42159415%2C42160920%2C42165642%2C42167975%2C42168510%2C42175576%2C42182980%2C42197739%2C42207527%2C42210430%2C42213165%2C42213701%2C42215088%2C42216707%2C42216888%2C42221828%2C42224837%2C42227677%2C42234493%2C42235309%2C42241926%2C42242606%2C42247490%2C42248087%2C42259064%2C42260314%2C42262640%2C42265801%2C42273994%2C42275386%2C42275888%2C42275976%2C42281115%2C42285448%2C42285469%2C42288660%2C42289147%2C42292912%2C42296367%2C42302315%2C42307076%2C42307291%2C42308114%2C42308563%2C42319244%2C42336982%2C42339912%2C42345625%2C42348185%2C42348455%2C42348885%2C42349302%2C42350681%2C42356652%2C42362413%2C42373993%2C42378539%2C42387053%2C42392871%2C42396783%2C42406850%2C42409234%2C42412117%2C42423699%2C42425133%2C42439523%2C42457751%2C42463611%2C42470187%2C42472921%2C42474200%2C42475246%2C42478026%2C42484592%2C42485023%2C42493695%2C42497342%2C42501620%2C42505459%2C42514166%2C42528267%2C42531054%2C42531299%2C42535355%2C42537482%2C42537719%2C42541986%2C42542214%2C42551376%2C42551846%2C42553180%2C42558001%2C42558011%2C42563074%2C42570457%2C42592777%2C42593072%2C42594005%2C42597545&retmode=json",
+    "sha256": "d16bbe3ec0a428ca71f45837145ad1cfcc75c21113212e4bb457176af1f0ba47",
+    "retrieved_at": "2026-12-29T02:38:56Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-8ad78861-e9a2-44bb-898e-31c3642ccf02"
+  },
+  "swide0": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=10200329%2C10335627%2C10348339%2C10509841%2C10525701%2C10530726%2C10545398%2C10546344%2C10555797%2C10583483%2C10615495%2C10665493%2C10790043%2C10805926%2C10837834%2C10951283%2C10982748%2C11133785%2C11228904%2C11436736%2C11502086%2C11681384%2C11702548%2C11787904%2C11802463%2C11950540%2C12014492%2C12112105%2C12322929%2C12359607%2C12382157%2C12417765%2C12432770%2C12522839%2C12574482%2C12597188%2C1262592%2C12653411%2C12821512%2C12850821%2C12900082%2C12900084%2C12940311%2C13677819%2C1374860%2C1403240%2C14502670%2C14567204%2C14594702%2C14607153%2C14714810%2C14745466%2C15066394%2C15076725%2C15101647%2C15119464%2C15139633%2C15139634%2C15166686%2C15195098%2C15233573%2C15305143%2C15311658%2C15508865%2C15607874%2C15706543%2C15706567%2C15721560%2C15743609%2C15846000%2C15868173%2C15896473%2C15953526%2C15957772%2C15957781%2C15984473%2C16006172%2C16053607%2C16124871%2C16139772%2C16246777%2C16261267%2C16306268%2C16325377%2C16334697%2C16357647%2C16379493%2C16407754%2C16409214%2C16567700%2C16604837%2C16690099%2C16788336%2C1682647%2C16826673%2C16829048%2C16843625%2C16844346%2C16846286%2C16961994&retmode=json",
+    "sha256": "c18f8d90eeb33e3d3a33bc0e8f076d378c50c4041a9217f88b8d3a03fe5cd48e",
+    "retrieved_at": "2026-12-29T03:06:41Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide100": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=16962005%2C17005493%2C17069895%2C17201464%2C17203914%2C17203916%2C17242881%2C1730857%2C17317241%2C17320836%2C17325157%2C17334540%2C17343890%2C17405803%2C17451979%2C17498672%2C17538100%2C17550182%2C17702286%2C17853192%2C17993208%2C17997649%2C17997679%2C18055802%2C18060050%2C18161498%2C18217820%2C18217829%2C18267323%2C18291948%2C1831289%2C18331644%2C18345842%2C18348137%2C18361983%2C18394522%2C18396089%2C18419843%2C1842459%2C18474769%2C18537383%2C18549789%2C1857630%2C18598419%2C18598423%2C18625265%2C18646990%2C18681497%2C18954478%2C19062855%2C19074452%2C19093272%2C19146312%2C19173414%2C19173419%2C19190522%2C19206803%2C19206880%2C19243723%2C19253088%2C19289932%2C19300432%2C19302342%2C19336239%2C19444122%2C19451717%2C19452145%2C19467354%2C19507981%2C19526267%2C19549498%2C19603884%2C19605644%2C19617570%2C19626368%2C19653743%2C19665036%2C19665555%2C19673766%2C19692596%2C19755458%2C19761344%2C19766609%2C19786083%2C19810793%2C19833448%2C19840048%2C19892868%2C19915188%2C1991775%2C19937459%2C19955364%2C20017682%2C20053091%2C20053104%2C20121297%2C2017890%2C20183013%2C2030269%2C20441424&retmode=json",
+    "sha256": "180ce8d10442dc0b5464cadecc49301c3680bf24808b26383820f17f75b10697",
+    "retrieved_at": "2026-12-29T03:06:43Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1000": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=34700326%2C34705649%2C34714704%2C34727540%2C34773491%2C34789618%2C34800141%2C34812838%2C34821355%2C34831530%2C34847582%2C34861672%2C34864941%2C34865147%2C34882619%2C34892253%2C34905053%2C34910102%2C34915398%2C34920299%2C34946802%2C34954624%2C34964525%2C34971758%2C34982095%2C34983817%2C34998148%2C34999352%2C35002660%2C35007617%2C35013992%2C35032946%2C35044005%2C35048159%2C35053777%2C35066917%2C35078133%2C35082313%2C35094726%2C35098783%2C35101663%2C35102502%2C35119689%2C35132510%2C35134072%2C35145614%2C35147723%2C35151837%2C35153705%2C35160036%2C35196448%2C35211849%2C35213337%2C35213470%2C35217676%2C35220107%2C35239639%2C35258623%2C35260965%2C35275536%2C35295394%2C35297723%2C35299329%2C35310109%2C35316099%2C35317969%2C35323868%2C35338667%2C35351829%2C35352814%2C35354515%2C35363752%2C35379850%2C35381603%2C35390778%2C35394798%2C35395249%2C35402087%2C35452804%2C35459062%2C35461511%2C35466953%2C35468981%2C35482089%2C35482274%2C35483160%2C35493928%2C35506917%2C35536383%2C35557502%2C35588503%2C35598518%2C35603804%2C35623202%2C35674823%2C35675061%2C35696467%2C35711077%2C35712533%2C35737401&retmode=json",
+    "sha256": "dbf46286b7a36dbc6a98b01b4003a0c407fa162497bb77be0270cf25130a6378",
+    "retrieved_at": "2026-12-29T03:07:00Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1100": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=35754372%2C35761459%2C35767317%2C35775021%2C35778192%2C35819714%2C35831678%2C3584678%2C35848904%2C35849353%2C35868247%2C35884039%2C35886248%2C35908295%2C35914589%2C35917460%2C35946160%2C35954584%2C35987661%2C35990163%2C35995804%2C36006438%2C36028729%2C36032824%2C36038631%2C36044501%2C36050190%2C36071210%2C36078342%2C36078453%2C36109145%2C36121040%2C36137226%2C36137862%2C36148962%2C36163106%2C36173775%2C36182312%2C36196538%2C36198072%2C36199136%2C36215059%2C36221522%2C36226362%2C36242261%2C36242474%2C36285910%2C36301592%2C36310849%2C36330115%2C36332309%2C36334271%2C36351979%2C36370192%2C36380148%2C36387517%2C36409221%2C36417766%2C36419642%2C36456289%2C36463632%2C36495104%2C36517928%2C36527520%2C36554336%2C36580296%2C36584092%2C36597692%2C36598458%2C36601079%2C36640621%2C36652265%2C36652704%2C36657691%2C36706105%2C36719444%2C36728258%2C36736711%2C36752177%2C36754684%2C36777233%2C36780940%2C36788323%2C36789758%2C36792051%2C36793184%2C36794551%2C36795125%2C36795421%2C36808950%2C36820895%2C36833575%2C36859134%2C36863608%2C36888612%2C36913292%2C36930393%2C36931972%2C36933815%2C3693702&retmode=json",
+    "sha256": "719b3e5075bcbb35056f0464148f3fd8d66359cb4361580e5addc46c0e559789",
+    "retrieved_at": "2026-12-29T03:07:01Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1200": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=36947429%2C36947448%2C36963312%2C36970918%2C36991680%2C36991974%2C36995280%2C36995907%2C37018114%2C37019441%2C37075683%2C37080730%2C37101342%2C37101406%2C37127283%2C37128598%2C37133002%2C37151332%2C37159207%2C37161248%2C37162275%2C37167041%2C37183213%2C37194477%2C37195297%2C37203275%2C37222097%2C37230042%2C37256907%2C37258894%2C37290936%2C37291447%2C37299750%2C37306016%2C37306319%2C37311776%2C37330780%2C37339053%2C37358491%2C37379207%2C37392062%2C37399518%2C37402032%2C37415268%2C37415497%2C37421365%2C37442893%2C37443335%2C37473439%2C37479873%2C37481147%2C37498939%2C37499233%2C37515890%2C37518000%2C37526622%2C37535007%2C37540179%2C37545309%2C37552843%2C37553469%2C37559477%2C37563011%2C37564367%2C37578939%2C37581511%2C37587166%2C37587355%2C37589437%2C37627790%2C37629325%2C37646741%2C37665102%2C37665324%2C37684499%2C37703039%2C37714887%2C37714896%2C37725107%2C37728286%2C37735629%2C37738769%2C37748673%2C37768368%2C37788011%2C37789043%2C37803502%2C37821744%2C37823212%2C37866253%2C37872432%2C37878957%2C37905025%2C37909429%2C37931080%2C37941258%2C37967923%2C37974328%2C37983296%2C37996006&retmode=json",
+    "sha256": "bd3d49920048a825a39a716d3bba070abb9d8f3d2b017a15805e747d65be46d8",
+    "retrieved_at": "2026-12-29T03:07:03Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1300": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=38007633%2C38010629%2C38015842%2C38037080%2C38039984%2C38052522%2C38053311%2C38057355%2C38059965%2C38067807%2C38070387%2C38078216%2C38082456%2C38082766%2C38082896%2C38112025%2C38135190%2C38142531%2C38143302%2C38147879%2C38154191%2C38178308%2C38179670%2C38191869%2C38211469%2C38216848%2C38224513%2C38227399%2C38234241%2C38263510%2C38270858%2C38271625%2C38281473%2C38291126%2C38303554%2C38311207%2C38313034%2C38315586%2C38317161%2C38321068%2C38328377%2C38333182%2C38342179%2C38347058%2C38373642%2C38376853%2C38382861%2C38383383%2C38385777%2C38389129%2C38404632%2C38405870%2C38416720%2C38423830%2C38432678%2C38478753%2C38480839%2C38486679%2C38487275%2C38499857%2C38506801%2C38521156%2C38526895%2C38531192%2C38545698%2C38548750%2C38557158%2C38561085%2C38570828%2C38589506%2C38598144%2C38599370%2C38602203%2C38602851%2C38607637%2C38613760%2C38622053%2C38625088%2C38629049%2C38652371%2C38661256%2C38662347%2C38665327%2C38670806%2C38671047%2C38684625%2C38693174%2C38693749%2C38704116%2C38750302%2C38771584%2C38773516%2C38773778%2C38787547%2C38819648%2C38837437%2C38857521%2C38887094%2C38921646%2C38948808&retmode=json",
+    "sha256": "37c2ea4de56e80f8dedf3111fa3463ec1b62473a6234bca39cc389dd865dfa1f",
+    "retrieved_at": "2026-12-29T03:07:05Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1400": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=38958198%2C38958486%2C38973746%2C38980866%2C38981478%2C38984899%2C38990233%2C38990239%2C38992865%2C38995902%2C38996833%2C38997432%2C39010050%2C39015072%2C39018017%2C39044323%2C39046720%2C39066674%2C39075153%2C39082905%2C39090791%2C39096214%2C39110584%2C39111158%2C39113646%2C39116708%2C39130326%2C39161654%2C39172607%2C39188092%2C39191005%2C39226068%2C39235398%2C39236659%2C39242623%2C39243488%2C39252006%2C39257092%2C39258341%2C39259799%2C39261478%2C39278825%2C39284674%2C39302501%2C39302646%2C39328823%2C39375990%2C39400266%2C39402256%2C39415012%2C39426326%2C39428879%2C39444375%2C39448714%2C39461934%2C39470034%2C39470827%2C39475684%2C39487160%2C39487909%2C39499524%2C39507086%2C3950803%2C39509114%2C39514439%2C39532102%2C39535414%2C39536140%2C39536193%2C39537636%2C39554702%2C39561955%2C39569999%2C39580884%2C39588968%2C39597160%2C39601638%2C39622462%2C39660814%2C39672888%2C39675475%2C39692327%2C39693785%2C39698978%2C39705227%2C39716343%2C39774025%2C39787412%2C39787550%2C39788741%2C39792687%2C39794655%2C39818105%2C39822747%2C39823079%2C39851834%2C39879402%2C39890056%2C39895244%2C39898904&retmode=json",
+    "sha256": "600355da6c9a2be2310a1ac7f9f6c6a39e86708eac674064678cf4c94df0a2d5",
+    "retrieved_at": "2026-12-29T03:07:07Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1500": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=39900013%2C39913505%2C39915430%2C39924966%2C39933256%2C39951619%2C39953347%2C39964460%2C39965152%2C39975420%2C39979500%2C39987004%2C39994637%2C40004550%2C40009394%2C40009395%2C40009765%2C40010402%2C40014898%2C40016547%2C40029888%2C40032237%2C40052563%2C40058076%2C40059778%2C40062650%2C40084033%2C40085450%2C40101255%2C40107966%2C40108061%2C40111426%2C40116028%2C40118894%2C40119142%2C40129905%2C40130952%2C40138750%2C40140005%2C40154647%2C40164881%2C40172373%2C40197073%2C40199837%2C40220552%2C40226493%2C40233309%2C40244473%2C40247701%2C40254014%2C40283361%2C40294237%2C40294859%2C40295245%2C40296543%2C40302104%2C40302113%2C40302633%2C40310884%2C40311391%2C40320235%2C40325511%2C40328108%2C40338177%2C40354395%2C40368405%2C40394253%2C40399452%2C40404923%2C40407606%2C40407753%2C40408095%2C40418507%2C40420887%2C40424144%2C40426653%2C40438000%2C40447794%2C40448324%2C40455041%2C40466357%2C40467303%2C40474049%2C40478169%2C40484879%2C40492360%2C40494162%2C40498609%2C40502084%2C40505853%2C40506478%2C40528711%2C40530606%2C40533889%2C40540365%2C40542129%2C40544031%2C40549592%2C40557727%2C40561007&retmode=json",
+    "sha256": "a65952e1e8e2b05d744aadba8f357b0e3de0987188b1bcfa597959dec762bdc2",
+    "retrieved_at": "2026-12-29T03:07:09Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1600": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=40566884%2C40569715%2C40571408%2C40580348%2C40594181%2C40599633%2C40601576%2C40607885%2C40607992%2C40611671%2C40614552%2C40615928%2C40619531%2C40621361%2C40623052%2C40623835%2C40631495%2C40633040%2C40642855%2C40644116%2C40644120%2C40644225%2C40645478%2C40652017%2C40652893%2C40653814%2C40657970%2C40689936%2C40704719%2C40704864%2C40710959%2C40715443%2C40720741%2C40732572%2C40739862%2C40742236%2C40743820%2C40746664%2C40747967%2C40753069%2C40754054%2C40763500%2C40770410%2C40777303%2C40779371%2C40779372%2C40790755%2C40793529%2C40800956%2C40807872%2C40811664%2C40813779%2C40820357%2C40820545%2C40828722%2C40830151%2C40835996%2C40851522%2C40859570%2C40882584%2C40883375%2C40883686%2C40886907%2C40891983%2C40897257%2C40910460%2C40912896%2C40919993%2C40930336%2C40930509%2C40938112%2C40952553%2C40953101%2C40956654%2C40956804%2C40957485%2C40957568%2C40965369%2C40965422%2C40966984%2C40971964%2C40983645%2C40986572%2C40986692%2C40988632%2C41002099%2C41006051%2C41006570%2C41011072%2C41013156%2C41014885%2C41021936%2C41032563%2C41042658%2C41046901%2C41051160%2C41051827%2C41060788%2C41061947%2C41062786&retmode=json",
+    "sha256": "493ed51930e5c66d06f258e89d744d76dc640b04074c39f7d83e8bf27528faab",
+    "retrieved_at": "2026-12-29T03:07:10Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1700": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=41063338%2C41065483%2C41066216%2C41068150%2C41069445%2C41071032%2C41076905%2C41083559%2C41085057%2C41092319%2C41094704%2C41099824%2C41110384%2C41118462%2C41118466%2C41123252%2C41128504%2C41128535%2C41128552%2C41129792%2C41135452%2C41135746%2C41145389%2C41147846%2C41150489%2C41157291%2C41159510%2C41162340%2C41166559%2C41167237%2C41167247%2C41167256%2C41167444%2C41168236%2C41173026%2C41174134%2C41187518%2C41196588%2C41199448%2C41200538%2C41201380%2C41205345%2C41207660%2C41213528%2C41232859%2C41248179%2C41266901%2C41268815%2C41274057%2C41278825%2C41286404%2C41292454%2C41292464%2C41292475%2C41292479%2C41292483%2C41292485%2C41309845%2C41313950%2C41329003%2C41331273%2C41332569%2C41342924%2C41345788%2C41346292%2C41363151%2C41372330%2C41379474%2C41398136%2C41405094%2C41418937%2C41419936%2C41420710%2C41422679%2C41427944%2C41442797%2C41447484%2C41460138%2C41468848%2C41491373%2C41497615%2C41504603%2C41507630%2C41512710%2C41519926%2C41520174%2C41521482%2C41526609%2C41526753%2C41528391%2C41528909%2C41533730%2C41533952%2C41544815%2C41549372%2C41554396%2C41563732%2C41563885%2C41573477%2C41587655&retmode=json",
+    "sha256": "f69cc0dda80d06d4bc06259dd504b334f3448e8ae21c2b96688f47f13d385088",
+    "retrieved_at": "2026-12-29T03:07:12Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1800": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=41588926%2C41604340%2C41616991%2C41642820%2C41645211%2C41650208%2C41653551%2C41666364%2C41668271%2C41670699%2C41671095%2C41672367%2C41688786%2C41689812%2C41697156%2C41697812%2C41699242%2C41702718%2C41703196%2C41703225%2C41703349%2C41706603%2C41708644%2C41709717%2C41711505%2C41724448%2C41729659%2C41729660%2C41729858%2C41731272%2C41733906%2C41740101%2C41744558%2C41764593%2C41776191%2C41784766%2C41790310%2C41796179%2C41804546%2C41805879%2C41806431%2C41807665%2C41811981%2C41812534%2C41817568%2C41822787%2C41824536%2C41826528%2C41830708%2C41833223%2C41837841%2C41841653%2C41848964%2C41850128%2C41863381%2C41870333%2C41870664%2C41882307%2C41892391%2C41906035%2C41910267%2C41911107%2C41912008%2C41913526%2C41915076%2C41922300%2C41926401%2C41926411%2C41926413%2C41926783%2C41931002%2C41932122%2C41941759%2C41945821%2C41947631%2C41951847%2C41954159%2C41963091%2C41966511%2C41971200%2C41981460%2C41990245%2C42001150%2C42009336%2C42012231%2C42019051%2C42024453%2C42026360%2C42034751%2C42041159%2C42041967%2C42043759%2C42044763%2C42047554%2C42049220%2C42071046%2C42076469%2C42085694%2C42085926%2C42089703&retmode=json",
+    "sha256": "0158c24cb2006df4fd20094e25025ace4f6a99ced954d53c3920b482725e1b4a",
+    "retrieved_at": "2026-12-29T03:07:14Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide1900": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=42096221%2C42102052%2C42106186%2C42110720%2C42113944%2C42114180%2C42115343%2C42115564%2C42115664%2C42116547%2C42128086%2C42129852%2C42132002%2C42132836%2C42138505%2C42149045%2C42153804%2C42155833%2C42161361%2C42162386%2C42183948%2C42185870%2C42187124%2C42187175%2C42192584%2C42200763%2C42209616%2C42213190%2C42213367%2C42215547%2C42229878%2C42235422%2C42247508%2C42251280%2C42253610%2C42258690%2C42263133%2C42265359%2C42270639%2C42271975%2C42275357%2C42277137%2C42277174%2C42283535%2C42290168%2C42292334%2C42299455%2C42303151%2C42303304%2C42303702%2C42308068%2C42308069%2C42308710%2C42310149%2C42321219%2C42323203%2C42327184%2C42329283%2C42329899%2C42331517%2C42331878%2C42335188%2C42335852%2C42335967%2C42341601%2C42342563%2C42345690%2C42349163%2C42349229%2C42350931%2C42360087%2C42364137%2C42369298%2C42371872%2C42373576%2C42379404%2C42379408%2C42399599%2C42414692%2C42415634%2C42418571%2C42422899%2C42422910%2C42424607%2C42429245%2C42431462%2C42432714%2C42439160%2C42441667%2C42447020%2C42461149%2C42463268%2C42464202%2C42468319%2C42475208%2C42477882%2C42478542%2C42484203%2C42488357%2C42490399&retmode=json",
+    "sha256": "946e3a5c0463dc7bb3ff1147ce57c7d79e509bd32338727f0368d9b9f2e11d9a",
+    "retrieved_at": "2026-12-29T03:07:16Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide200": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=20456914%2C20464755%2C20508452%2C20542103%2C20616132%2C20640372%2C20674733%2C20680887%2C20720335%2C20721915%2C20883359%2C20884482%2C20884555%2C20884573%2C20937290%2C20943916%2C21076964%2C21098286%2C21132051%2C21149304%2C21186360%2C21190394%2C21273412%2C21277208%2C21307315%2C21310781%2C21321310%2C21431913%2C21491100%2C21534996%2C21557644%2C21559744%2C21646931%2C21658397%2C21669269%2C21682405%2C21688947%2C21741215%2C21877806%2C21938546%2C21957256%2C22006524%2C22037360%2C22048258%2C22080398%2C22100530%2C22114950%2C2213287%2C2213312%2C22149180%2C22149912%2C22183583%2C22194919%2C22225063%2C22228608%2C22248246%2C22291035%2C22317480%2C22326862%2C22399751%2C22423085%2C22424869%2C22445779%2C22468821%2C22501084%2C22515473%2C22553032%2C22562589%2C22588305%2C22661298%2C22718324%2C22733121%2C22749926%2C22783186%2C22784657%2C22836766%2C22841571%2C22921366%2C22925516%2C22978899%2C22982519%2C22987529%2C23009956%2C23019118%2C23039444%2C23049505%2C23049884%2C23139831%2C23145617%2C23147270%2C23185249%2C23231118%2C23254452%2C23256185%2C23307952%2C23326548%2C23338560%2C23407951%2C23429419%2C23551826&retmode=json",
+    "sha256": "231dc25c649b4a48907af8a2542803462bcda0ca6fdd6839a064e2aaa08fea0b",
+    "retrieved_at": "2026-12-29T03:06:45Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide2000": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=42491282%2C42502738%2C42507515%2C42510459%2C42512829%2C42513420%2C42514407%2C42517298%2C42526222%2C42526479%2C42527909%2C42530675%2C42539734%2C42550346%2C42560005%2C42573218%2C42578811%2C42593180%2C42596368%2C42600509%2C42616354%2C42616779%2C42620723%2C42643030%2C42643263%2C42644478%2C42661180%2C42669522%2C42673572%2C42675284%2C42676811%2C42678234%2C42678948%2C42679018%2C42697719%2C42726864%2C42754584%2C42762311%2C42766596%2C42775094%2C42780841%2C42789137%2C42793360%2C42803629%2C42805613%2C42808977%2C42814727%2C42818769%2C42842440%2C42842444%2C42863033%2C42870237%2C42881328%2C42888398%2C42902294%2C42905149%2C42912514%2C42924993%2C42932299%2C42934601%2C42964655%2C42975101%2C42986172%2C42992808%2C43000284%2C43010731%2C43013564%2C43014265%2C43019101%2C43031435%2C43037401%2C43055776%2C43099489%2C43114462%2C43116735%2C43152228%2C432083%2C461093%2C4611183%2C465281%2C6480249%2C6481511%2C6619913%2C6651626%2C671217%2C6725770%2C6975553%2C7059622%2C7275432%2C7280023%2C7310413%2C7336278%2C7500219%2C7596748%2C7936054%2C7941366%2C7991127%2C8047335%2C8110630%2C8116275&retmode=json",
+    "sha256": "766ab06b93e3e2d28490d716f1f3ea775a10dcbe4903751c53cbed664ecc3357",
+    "retrieved_at": "2026-12-29T03:07:18Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide2100": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=8201117%2C8293274%2C8304681%2C8344475%2C8451843%2C8614929%2C8628503%2C8710445%2C8749175%2C8795753%2C8973969%2C9055620%2C908968%2C9187004%2C9191641%2C9193042%2C9222186%2C9295255%2C938348%2C9401459%2C9514024%2C9573661%2C9682612%2C9728727%2C9751663&retmode=json",
+    "sha256": "3fa247ef308b6f9da5690bb40dd18340752090881b9c2c06c88d18339743fac5",
+    "retrieved_at": "2026-12-29T03:07:20Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide300": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=23636209%2C23658163%2C23716206%2C23716207%2C23742366%2C23799186%2C23833128%2C23868563%2C23893057%2C23966675%2C24023272%2C24054462%2C24092360%2C24094582%2C24116426%2C24168529%2C24205375%2C24249574%2C24260105%2C24290205%2C24323259%2C24335799%2C24364683%2C24364703%2C24371292%2C24382259%2C24403156%2C24432356%2C24434679%2C24437779%2C24437853%2C24440394%2C24446719%2C24454612%2C24464162%2C24467701%2C24504346%2C24524865%2C24582921%2C24603595%2C24607265%2C24613304%2C24643918%2C24650604%2C24656591%2C24659170%2C24712561%2C24738774%2C24788332%2C24816757%2C24939575%2C24953878%2C24960029%2C24961924%2C24962229%2C24985476%2C25027164%2C25030988%2C25041286%2C25058057%2C25096102%2C25101335%2C25112281%2C25183760%2C25194017%2C25210165%2C25211689%2C25247602%2C25274322%2C25295594%2C25311046%2C25324727%2C25325783%2C25341649%2C25351740%2C25361642%2C25407566%2C25417192%2C25424981%2C25440579%2C25449163%2C25485660%2C25506776%2C25529406%2C25549166%2C25589292%2C25593046%2C25624152%2C25634773%2C25634777%2C25653364%2C25660544%2C25668773%2C25680615%2C25726292%2C25744869%2C25751039%2C25762665%2C25776120%2C25779914&retmode=json",
+    "sha256": "e38b2abc9dd4b150680b0495e744c8f5b338d1113c1f0e29cc4bb759045db71f",
+    "retrieved_at": "2026-12-29T03:06:46Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide400": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=25788590%2C25807394%2C25843541%2C25895507%2C25906683%2C25979141%2C25997991%2C26016432%2C26054927%2C26057548%2C26067532%2C26068458%2C26113448%2C26113826%2C26129863%2C26152057%2C26189179%2C26203143%2C26220787%2C26223579%2C26226287%2C2629203%2C26328685%2C26354318%2C26355681%2C26375968%2C26391126%2C26400581%2C26418825%2C26438255%2C26443978%2C26444720%2C26455577%2C26474576%2C26485368%2C26505915%2C26547240%2C26561889%2C26562866%2C26566046%2C26583101%2C26595954%2C26609110%2C26609112%2C26611684%2C26640162%2C26654157%2C26688470%2C26704077%2C26708357%2C26709693%2C26716987%2C26747903%2C26759788%2C26763781%2C26768124%2C26790141%2C26810574%2C26829609%2C26834585%2C26864304%2C26883840%2C26893483%2C26897264%2C26899397%2C26902249%2C26945913%2C26974922%2C26984422%2C26994265%2C27003546%2C27015548%2C27019593%2C27027571%2C27046090%2C27068050%2C27088616%2C27115239%2C27127892%2C27135407%2C27166690%2C27183830%2C27214917%2C27218452%2C27294427%2C27329178%2C27342938%2C27353223%2C27359043%2C27380635%2C27386744%2C27391805%2C27393081%2C2739381%2C27440247%2C27466452%2C27478357%2C27541635%2C27551918%2C27556518&retmode=json",
+    "sha256": "1ccda23648ae82f76587c6d4a6b8dcd9603cc3841a3d477e91df1a4cb73595ee",
+    "retrieved_at": "2026-12-29T03:06:49Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide500": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=27565534%2C27604780%2C27605607%2C27633241%2C27640748%2C27647158%2C27683889%2C27684317%2C27687041%2C27698261%2C27722789%2C27726845%2C27742131%2C27742161%2C27764598%2C27764664%2C27796483%2C27804251%2C27901026%2C27917764%2C27934937%2C2794245%2C27958311%2C27982045%2C28006069%2C28054276%2C28137971%2C28159973%2C28160223%2C28182476%2C28225735%2C28230396%2C28242738%2C28263629%2C28270013%2C28287166%2C28303479%2C28315696%2C28330742%2C28333502%2C28356475%2C28361261%2C28371095%2C28372133%2C28386881%2C28391027%2C28403870%2C28437128%2C28463818%2C28464693%2C28485701%2C28502878%2C28518063%2C28542644%2C28555603%2C28557689%2C28558394%2C28569046%2C28573724%2C28590881%2C28617864%2C28701936%2C28723907%2C28735177%2C28752806%2C28765375%2C28768738%2C28799866%2C28813788%2C28843538%2C28856387%2C28877547%2C28889325%2C28912703%2C28924674%2C28936548%2C28938250%2C28947578%2C28973560%2C28987765%2C29018928%2C29022879%2C29050381%2C29067673%2C29105548%2C29112535%2C2913566%2C29135866%2C29154901%2C29165538%2C29175496%2C29177711%2C29224982%2C29230544%2C29252979%2C29255918%2C29282652%2C29312104%2C29330497%2C29332120&retmode=json",
+    "sha256": "73c3b89a5b06a438020f9ed52e6403a1b2edc666c261ed2669cbadd4539205fa",
+    "retrieved_at": "2026-12-29T03:06:50Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide600": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=29343859%2C29357447%2C29371318%2C29392305%2C29408262%2C29410574%2C29428581%2C29431023%2C29504238%2C29533495%2C29549871%2C29551756%2C29558836%2C29568259%2C29570059%2C29581455%2C29674633%2C29679920%2C29685421%2C29745682%2C29761832%2C29771362%2C29777310%2C29782908%2C29888942%2C29890174%2C29902952%2C29908164%2C29909427%2C29921714%2C29960089%2C29960219%2C29971350%2C29979774%2C29980123%2C30007879%2C30019275%2C30024257%2C30055337%2C30081458%2C30114672%2C30124789%2C30133382%2C30153239%2C30160504%2C30213548%2C30221775%2C30224372%2C30232470%2C30240717%2C30288852%2C30293171%2C30303484%2C30321585%2C30326382%2C30355521%2C30357899%2C30375459%2C30375835%2C30390171%2C30406190%2C30440427%2C30442354%2C30444066%2C30469090%2C30470238%2C30514130%2C30515114%2C30516172%2C30531308%2C30535256%2C30559085%2C30582971%2C30596435%2C30603989%2C30625291%2C30660632%2C30686734%2C30693416%2C30714317%2C30730176%2C30796994%2C30807540%2C30816131%2C30835720%2C30850689%2C30851626%2C30852262%2C30864167%2C30890005%2C30909294%2C30917133%2C30969895%2C31006700%2C31019199%2C31033464%2C31035850%2C31059487%2C31070524%2C31071536&retmode=json",
+    "sha256": "e7ada5ef5270d0ff1a3a4ea36d5570e92117a2be61d96f1a74ed70b44cc5cd73",
+    "retrieved_at": "2026-12-29T03:06:52Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide700": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=31073187%2C31075286%2C31077708%2C31176535%2C31176741%2C31180264%2C31185093%2C31232743%2C31259425%2C31287549%2C31302585%2C31312115%2C31318800%2C31336032%2C31363154%2C31373584%2C31374382%2C31448701%2C31469722%2C31492814%2C31507084%2C31518213%2C31539590%2C31546577%2C3154953%2C3154954%2C31560652%2C31583624%2C31608488%2C31622472%2C31648192%2C31648198%2C31735806%2C31736833%2C31750838%2C31797179%2C31808047%2C31820788%2C31821867%2C31824381%2C31846598%2C3186864%2C31875310%2C31875488%2C31917008%2C31918074%2C31923846%2C31923880%2C31946592%2C31969579%2C31971421%2C31971977%2C31972446%2C31999697%2C32000085%2C32009344%2C32046205%2C32052344%2C32075868%2C32116905%2C32130431%2C32135386%2C32139692%2C32140934%2C32172941%2C32179571%2C32182434%2C32193344%2C32234254%2C32248290%2C32249038%2C32271122%2C32272430%2C32274265%2C32276064%2C32285284%2C32321368%2C32324033%2C32338595%2C32342343%2C32350038%2C32364169%2C32392284%2C32400512%2C32406088%2C32413540%2C32422452%2C32427071%2C32428211%2C32442777%2C32445777%2C32472088%2C32479264%2C32492098%2C32498743%2C32501732%2C32511666%2C32514799%2C32541035%2C32544540&retmode=json",
+    "sha256": "33b41be65036f2f92c02715f10e84f6b3632ae63d7731964efee400bdb971677",
+    "retrieved_at": "2026-12-29T03:06:54Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide800": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=32545438%2C32545587%2C32581733%2C32587354%2C32599550%2C32615458%2C32623950%2C32646208%2C32688274%2C32692780%2C32697673%2C32722353%2C32730071%2C32746736%2C32747167%2C32749447%2C32756882%2C32797082%2C32804156%2C32828921%2C32841632%2C32843659%2C32853238%2C32855884%2C32857110%2C32859222%2C32881723%2C32910385%2C32925129%2C32956985%2C32960768%2C32965159%2C32976249%2C33001157%2C33009001%2C33009905%2C33044740%2C33049201%2C33055508%2C33064123%2C33066655%2C33067677%2C33081721%2C33125179%2C33132821%2C33137069%2C33141254%2C33146747%2C33169372%2C33191054%2C33197359%2C33212140%2C33219122%2C33228691%2C33250798%2C33252542%2C33263704%2C33270037%2C33272971%2C33288907%2C33316225%2C33341403%2C33344053%2C33359925%2C33372550%2C33372986%2C33384885%2C33388528%2C33394930%2C33395975%2C33424565%2C33432699%2C33435305%2C33436445%2C33466937%2C33482474%2C33483581%2C33483608%2C33492163%2C33494023%2C33499481%2C33508003%2C33525917%2C33533878%2C33533880%2C33535397%2C33538428%2C33566175%2C33571475%2C33596712%2C33630281%2C33634750%2C33652144%2C33653176%2C33660560%2C33676958%2C33682043%2C33683287%2C33690477%2C33706262&retmode=json",
+    "sha256": "5e7ef3e22b705f86aa7144aacfce5e07f308cd20ba6cd8ca22d0cf43e4867a84",
+    "retrieved_at": "2026-12-29T03:06:56Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "swide900": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&tool=PerceptionIndex&id=33710307%2C33722975%2C33752582%2C33757844%2C33772447%2C33772799%2C33772897%2C33784185%2C33795710%2C33826663%2C33832679%2C33843029%2C33844019%2C33870139%2C33887536%2C33893780%2C33908809%2C33926320%2C33928924%2C33932625%2C33979290%2C33986558%2C33991271%2C34007990%2C34045947%2C34053354%2C34057381%2C34062087%2C34062447%2C34071729%2C34075846%2C34080137%2C34081564%2C34082396%2C34106222%2C3414000%2C34171500%2C34197551%2C34198537%2C34205949%2C34215784%2C34225320%2C34228703%2C34240340%2C34241116%2C34251433%2C34254966%2C34256728%2C34260434%2C34280816%2C34288630%2C34291758%2C34292298%2C34293614%2C34293627%2C34298476%2C3430371%2C34304144%2C34315091%2C34324384%2C34332335%2C34338615%2C34341940%2C34401898%2C34417828%2C34427903%2C34440922%2C34449843%2C34449849%2C34450545%2C34450568%2C34461160%2C34473570%2C34474624%2C34494109%2C34501880%2C34519951%2C34525311%2C34533433%2C34534156%2C34536021%2C34558212%2C34564903%2C34570779%2C34580215%2C34581770%2C34581840%2C34582174%2C34599244%2C34606381%2C34608603%2C34617503%2C34618618%2C34625459%2C34630225%2C34640895%2C34656247%2C34668932%2C34673900%2C34686178&retmode=json",
+    "sha256": "e7f6a0897ce2b2cd4014b56b71f7a0563035e4bf43a91cafbc058ec0c6d31e9c",
+    "retrieved_at": "2026-12-29T03:06:58Z",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-9f3a1b0e-9bfd-4a89-8d30-e825ded22d82"
+  },
+  "alternate-115": {
+    "url": "https://www.e-ceo.org/upload/pdf/ceo-2026-00039.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-115",
+    "status": "pdf",
+    "sha256": "3568488e1f79df42d288f074b92bd4fb66be1ec2911a3814a6f4ddcf298cea60",
+    "retrieved_at": "2026-12-29T03:00:49Z"
+  },
+  "alternate-148": {
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/247551/1/ThermoTac_final.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-148",
+    "status": "pdf",
+    "sha256": "bc1054545a8bada2b5480241f0d3715cc88cd82cc00317795628e079a87011db",
+    "retrieved_at": "2026-12-29T03:00:31Z"
+  },
+  "alternate-161": {
+    "url": "https://eprints.bournemouth.ac.uk/34378/8/HanleyEtAl_Accepted.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-161",
+    "status": "pdf",
+    "sha256": "d8a7781ab395c04ae8d2e6e246fbef6d50865b8b277fb89e043c59d038c78a04",
+    "retrieved_at": "2026-12-29T03:00:26Z"
+  },
+  "alternate-292": {
+    "url": "https://www.repository.cam.ac.uk/bitstreams/8cf23e78-8b5d-4d0d-9b7a-430cd809ea37/download",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-292",
+    "status": "pdf",
+    "sha256": "a033150d9efe60c4cd576c8a69eb3b4b6205a9b0d542dc79c7d3d2b5bb4738d1",
+    "retrieved_at": "2026-12-29T03:01:11Z"
+  },
+  "alternate-3": {
+    "url": "https://ourarchive.otago.ac.nz/view/delivery/64OTAGO_INST/12466591730001891/13466520160001891",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-3",
+    "status": "pdf",
+    "sha256": "68f81ecf8b835e3fa5b262a5f9f20558e3c6834988ba34e211de9ea1d7c72ae2",
+    "retrieved_at": "2026-12-29T03:00:08Z"
+  },
+  "alternate-343": {
+    "url": "https://zenodo.org/records/7233471/files/The%20Development%20of%20Adaptation%20Aftereffects%20in%20the%20Vibrotactile%20Domain.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-882d3928-9974-41ea-98a9-414929b8bd3c",
+    "status": "pdf",
+    "sha256": "d74c207cfc054522c61d8c804cfad3ec05821d81424e01fd2e006c59b7b0bb06",
+    "retrieved_at": "2026-12-29T03:22:52Z"
+  },
+  "alternate-78": {
+    "url": "https://hal.science/hal-05287715v1/document",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-78",
+    "status": "pdf",
+    "sha256": "349951d49608af8e1deb105fd663c8d51f37aed3d92b39ef9d85318982356c17",
+    "retrieved_at": "2026-12-29T03:00:01Z"
+  },
+  "alternate-90": {
+    "url": "https://hal.science/hal-05738011v1/file/RMgroupingCognition.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f0398ab3-e547-4a22-a803-ff84b27d0aba-90",
+    "status": "pdf",
+    "sha256": "caa77e14feb05b2f96ba1d293baea1042bb5941628835573edddc3493979a545",
+    "retrieved_at": "2026-12-29T03:00:23Z"
+  },
+  "alternate-277": {
+    "url": "https://research.dial.uclouvain.be/bitstreams/9549fa91-5ae8-4bbd-9f6b-2b6725426b09/download",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-882d3928-9974-41ea-98a9-414929b8bd3c",
+    "status": "no-pdf",
+    "sha256": "0db95bbc7cea2ee01d11477031794089074c7b1df6d3bdb599489b8e7014a54f",
+    "retrieved_at": "2026-12-29T03:22:45Z"
+  }
+}

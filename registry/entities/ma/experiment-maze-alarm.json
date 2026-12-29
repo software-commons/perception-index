@@ -1,0 +1,10 @@
+{
+  "id": "experiment-maze-alarm",
+  "kind": "experiment",
+  "claim": {
+    "id": "maze-alarm",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

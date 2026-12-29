@@ -1,0 +1,59 @@
+{
+  "early": {
+    "execution": "01a2bfb1-476f-7bf1-9cd5-b980270deb50",
+    "capture": [
+      "exec-33ddf080-59f5-4c7a-be67-fb1255b4af6c",
+      "exec-cb80b34a-4733-4b4d-bc66-6fd32aed6b78",
+      "exec-4d8bf744-5219-4620-9cd8-a09c5cb7e202",
+      "exec-30592ee5-d3ec-4a97-93ca-c5ec809468c0",
+      "exec-a771235b-8f20-48f8-8ef7-b220323ecc82",
+      "exec-60bd9924-fc1b-4339-8b60-05f867b4df04",
+      "exec-fde35700-495d-4d3c-ae43-4e576f8d74e5",
+      "exec-323058b7-ef9c-4684-b78a-1c1da926b893",
+      "exec-37a59814-b389-4ff7-83e3-94b64f1a26fb",
+      "exec-495ec51b-7b44-4792-9805-82d271673bcd",
+      "exec-6cedda88-9b65-4768-a1ec-0439b5cf8649",
+      "exec-da4e7640-0b20-48c9-8885-72d7e5b1c6f3"
+    ],
+    "challenges": {
+      "P1": "66 addresses peripheral spacing under two luminances only. Prioritize 47 for central duration and masking, 49 for spatial detail, 24 for location, 34 and 43 for color deficiency, 67 and review 64 for glaucoma. Check 3 adaptation, 9 age and noise, 18 angular size, 21 transient light, 39 lens and regional nulls, 65 real versus simulated impairment. Neither 25 circadian null nor 66 controls resolve adaptation time or central and peripheral color deficiency by background.",
+      "P2": "145 tests dynamic left/right decisions with uncertain aggregate rates. Prioritize 119 binaural pitch, 113 masked detection and pitch, 121 backward masking, 123 forward masking null, 48 geometry and SNR, 140 confounded music and device. 131 lacks confirmed normal-hearing ages. 146 adaptation and 114, 115, 142, 143, 147 loss or implant conditions cannot resolve conventional hearing aids versus unaided tone onset, pitch and localization under matched quiet and masking with speakers and headphones."
+    }
+  },
+  "middle": {
+    "execution": "01a2bfb1-6edc-7733-a9a4-368dc3fa8f76",
+    "capture": [
+      "exec-d33eb9e3-2841-4067-9511-581b9846c1b8",
+      "exec-dd79a39a-345b-487a-9b8c-eb2c1b2ee1a5",
+      "exec-4b8cb96a-bc26-43af-bff3-aaea4d81d8be",
+      "exec-291f862c-e085-4015-8ceb-0d6a3e0d4072",
+      "exec-cedda6dc-9e67-487b-bd6a-389db9885717",
+      "exec-a1afd36d-5e41-4e80-8e4d-4440743420f5",
+      "exec-4bbc8274-aea2-4ade-9da5-23ce11f0319e",
+      "exec-d6fbd1ee-ad85-45f5-80c4-d7cbc69b23d8",
+      "exec-57dbd730-e256-48ec-89ed-5c707a97978c"
+    ],
+    "challenges": {
+      "P3": "198 tests digit count. 189 adult array and 197 wearable spatial task deserve priority. 158 compares sites including fingertip and forearm, 206 tests near wrist and 207 uses wrist as reference. A matched finger versus wrist test and detent versus smooth remain unresolved. Check 175 for passive texture and 192 for sleeve localization. Verify reduced sensation separately from visual loss, motor replication and clinical labels. Distinguish duration in 163 and 214 from delays in 206.",
+      "P4": "226 isolates passive ankle motion without vision, including a plantarflexion null. 186 needs confirmation of passive positioning relative to visible targets. 230 varies vision for weight distribution. For vestibular motion compare 236 older trainees, 240 chair group null, 242 impaired roll and 244 dark orientation only within their own protocols. 243 separates optic flow and platform. Retrieve 245 for joint discordance and 247 for object versus self motion. Matched feedback on/off, frame, age and impairment contrasts remain open. Check overlap 237/240 and 241/243."
+    }
+  },
+  "late": {
+    "execution": "01a2bfb1-9498-7222-87e2-78d34829a5c1",
+    "capture": [
+      "exec-d88b6d29-8ecd-4761-b983-e4e80412cfc8",
+      "exec-5c8f25d2-610e-4c8c-8260-a975676c061d",
+      "exec-ddd6bcd5-9bfa-49d4-b752-ff70d2090ad2",
+      "exec-dbbebc3b-fbbf-49fd-9501-de3ccdaf9c3f",
+      "exec-20ee6eb4-b890-4192-a856-f3898d121c61",
+      "exec-837b34ee-cf4f-44f4-adfc-3b3edac48b5a",
+      "exec-1ae8a1f3-ff02-4e98-ae5f-ce5e4aa610cb",
+      "exec-27f2cb3f-6340-48f0-a3d0-3626af9cd2f4",
+      "exec-3ef255ad-efa5-4b80-ae91-d7eb6396c16d"
+    ],
+    "challenges": {
+      "P5": "Start with 329 for matched, competing and missing sounds, 322 for modality selection with separate single-channel trials, 298 for age and 287 for timing-task divergence. Programmed simultaneity in 322 cannot establish delay tolerance. Retain null contrasts in 280, 297, 299, 306, 308 and 309. Complete unilateral loss, aided transfer and delayed competition remain unresolved.",
+      "P6": "P1 contrast exposure 346 and color history 337 leave device-specific AMD effects 359 unresolved. P2 compare 372, 380 and 381 by device, noise and protocol before aided transfer. P3 check 343 adaptation and 348 site, retaining uncertainty for reduced sensation and wrist contact. P4 prioritize 350 passive feedback across age, leaving vestibular impairment open. P5 check 299 training, 307 background and 298 age separately. Crossed age, impairment, aid, lighting, adaptation, noise and feedback strata remain open."
+    }
+  }
+}

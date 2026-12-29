@@ -1,6 +1,6 @@
 # Perception Index
 
-An offline **synthetic development draft** for asking how a sensory signal was tested. No scientific findings, release authorization or human performance estimates. See [governance](GOVERNANCE.md), [handoff](HANDOFF.md), [scope](research/scope.md) and [deferred tests](research/measurement.md).
+This unqualified development draft lets a reader find studies, compare their reported conditions and check which sensory task they tested. Use [the research register](research/README.md) for coverage and [the handoff](HANDOFF.md) for the exact snapshot, checks and limits. [Governance](GOVERNANCE.md) and the [Measurement boundary](research/measurement.md) apply throughout.
 
 ## Reproduce offline
 
@@ -9,6 +9,21 @@ Use clean sibling exports of software-commons/.github named `base` and `standard
 ```sh
 python -I -m pip install --no-index --find-links ../wheels -r ../base/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
 python -I -m pip install --no-index --no-build-isolation --no-deps ../reader
+python -B observations.py describe
+python -B study_demo.py
+python -B observations.py find '{"modality":"hearing","task":"detection","population":"*","setting":"*"}'
+python -B observations.py inspect '{"id":"letter-spacing"}'
+python -B observations.py distinguish '{"id":"letter-spacing","conclusion":"understood"}'
+python -B observations.py transfer '{"id":"flash-click-window","channels":"visual"}'
+```
+
+Use Python UTF-8 mode for terminals with limited native encoding. The study demo follows [the peripheral letter study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743824/) from exact study metadata through its original experiment and back to Figure 3A. It shows the two reported critical spacings, removes lighting, then checks comprehension. Changing the channels of a flash and click trial blocks context transfer even if other facts are absent.
+
+### Synthetic checks
+
+The following commands operate exclusively on fictional records.
+
+```sh
 python -B perception.py describe
 python -B demo.py
 python -B perception.py find '{"modality":"vision","task":"discrimination","population":"adults","setting":"lab"}'
@@ -21,31 +36,35 @@ The demo retrieves a red circle and blue triangle under bright lighting. It prin
 
 ## Contract and review notes
 
-Use the engine's describe method for exact argument names and result types. The CLI verifies the projection against a fresh build. Consumers can open knowledge.json directly with the pinned reader and a trusted document digest. Local discovery uses describe on this explicit file. Approval-based automatic selection is intentionally unavailable.
+Use the engine's describe method for exact argument names and result types. The CLI verifies the projection against a fresh build. Consumers can open research/reports.json for studies or knowledge.json for synthetic examples directly with the pinned reader and a trusted document digest. Local discovery uses describe on this explicit file. Approval-based automatic selection is intentionally unavailable.
 
 | Operation | Precondition and result | Limits and checks |
 |---|---|---|
-| find | Four exact case-sensitive strings. Filter returns matched, excluded and unresolved IDs. CLI adds inspected records in details. | No matches imply no matching fixture. Check both opposing rows even when metadata matches. |
+| find | Four case-sensitive strings. Study searches also accept `*` per field. Filter returns matched, excluded and unresolved IDs. CLI adds inspected records in details. | No matches imply no matching record in this file. Check both opposing rows even when metadata matches. |
 | inspect | Supply an id. Returns original facts, typed links, revision evidence and unknown fields. | Missing thresholds stay null. A record's unresolved status can reflect a single missing field. |
-| transfer | Supply id and proposed strings for the 19 fields in fixtures/profile.json. CLI maps omitted conditions to empty strings. Raw engine requires every input. | Any changed condition blocks. Otherwise any blank makes transfer uncertain. Exact matches only establish context equality. Literal n/a denotes an explicitly inapplicable condition. |
+| transfer | Supply id and proposed strings for the 19 fields in fixtures/profile.json. CLI maps omitted conditions to empty strings. Raw engine requires every input. | Any changed condition blocks. Otherwise any blank or study field marked unknown by the rule vocabulary makes transfer uncertain. Exact matches only establish context equality. Literal n/a denotes an explicitly inapplicable condition. |
 | distinguish | Supply id and conclusion. Reports same or different task for detection, discrimination, localization and integration. | Other questions are out of scope. Single-channel findings cannot establish a joint benefit. |
 
 For transfer and task decisions an unavailable outcome propagates as null with unresolved or conflicting status. Always inspect status, trace, unknown fields and the value together. Unknown operations, wrong types and extra fields fail. No ranking or composition basis, numerical conversion, pooling, cross-device certification, decision UI or specialized algorithm is included.
 
 ## Maintenance
 
-The source is fixtures/scenarios.json with profile.json and schemas/domain/scenario-1.json. The exporter binds their canonical digest to the common document and generates declarative rules. The reader evaluates them. The projection maps id to record identity, revision to ledger revision, opposes to reciprocal links and all other attributes to facts. The context ledger describes fixture metadata. The outcome ledger governs the outcome and threshold. Locators select the unique id in the input array. No synthetic locator is an inspection receipt.
+The scientific registry uses SCES source, claim, dependency, verification and disposition revisions. The report list pins individual claims in registry/reports.json. For each one, observations.py checks the entity and disposition, follows the exact support edge, binds two separate inspection events and projects only the reviewed report. The report contract is schemas/domain/report-1.json. The shared operation inputs are in fixtures/profile.json. The exporter imports no synthetic findings. Study ids are claim ids. Source aliases use pmid plus a revision suffix after the first. Scope values are local keys into the claim conditions. Stimulus expands to signal, alternative and baseline. Protocol includes exposure, apparatus, geometry, environment, timing, feedback, channels and response. The modality map retains the original label. A null threshold has no asserted value, even when the outcome includes a statistic. The missing list in report-1.json identifies fully unspecified values per condition in addition to the generic unknown marker. Review the list on every addition. For partial descriptions, matching means identical recorded text only. A known block location cue can match even when response feedback remains unspecified. Inspect that text before interpreting a context match.
 
-Reserve `policy` for operation evidence. Require a definition for every reported threshold. Allocate unique durable lowercase IDs per scenario, never recycle them and use new IDs for changed identity. For compatible additions bump the edition, regenerate and update reviewed cases. Preserve old bytes in Git. Correct a fixture by incrementing its revision and recording the reason. Retain a withdrawn entry with withdrawn status, trace affected outputs and rerun checks. Future scientific corrections require append-only revisions, linked advisories and fresh approval. No third-party scientific text is included. The initial repository has no license grant. Redistribution rights and evidence-specific permissions remain open.
+For synthetic testing the source is fixtures/scenarios.json with profile.json and schemas/domain/scenario-1.json. The exporter binds their canonical digest to the common document and generates declarative rules. The reader evaluates them. The projection maps id to record identity, revision to ledger revision, opposes to reciprocal links and all other attributes to facts. The context ledger describes fixture metadata. The outcome ledger governs the outcome and threshold. Locators select the unique id in the input array. No synthetic locator is an inspection receipt.
+
+Reserve `policy` for operation evidence. Require a definition for every reported threshold. Allocate unique durable lowercase IDs per scenario, never recycle them and use new IDs for changed identity. For compatible additions bump the edition, regenerate and update reviewed cases. Preserve old bytes in Git. Correct a fixture by incrementing its revision and recording the reason. Retain a withdrawn entry with withdrawn status, trace affected outputs and rerun checks. Future scientific corrections require append-only revisions, linked advisories and fresh approval. Only bibliographic metadata, analytical notes, locators and digests accompany reports. Source manuscripts stay outside the package. The initial repository has no license grant. Redistribution rights and evidence-specific permissions remain open.
 
 ## Verification
 
 ```sh
 python -I -B ../base/tools/sces/validate.py --policy-only
-python -I -B ../base/tools/sces/validate.py --repo . --repository software-commons/perception-index --base 3e7b7d9ba6f4b5398ca3ac0aa1a58c06e1c69900
+python -I -B ../base/tools/sces/validate.py --repo . --repository software-commons/perception-index
 python -B -m unittest discover -s tests
+python -B observations.py build --file ../reports.json
+python -I -B ../standard/tools/qualification/knowledge.py research/reports.json research/cases.json --fixture
 python -B perception.py build --file ../rebuilt.json
 python -I -B ../standard/tools/qualification/knowledge.py knowledge.json fixtures/cases.json --fixture
 ```
 
-Compare ../rebuilt.json byte for byte to knowledge.json. The unit suite also checks the committed projection and repeats the build. For intentional edits use `python -B perception.py build` to replace the projection after reviewing the source changes.
+For a Git checkout also run the registry command with `--base ae9786132d2fa48be0e3917e1d6c3e5adadad06b` at this checkpoint. Compare ../reports.json to research/reports.json and ../rebuilt.json byte for byte to knowledge.json. The unit suite also checks the committed projection and repeats the build. For intentional edits use `python -B perception.py build` to replace the projection after reviewing the source changes.
