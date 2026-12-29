@@ -1,6 +1,6 @@
 # Perception Index
 
-An offline **synthetic development draft** for asking how a sensory signal was tested. No scientific findings, release authorization or human performance estimates. See [handoff](HANDOFF.md), [scope](research/scope.md) and [deferred tests](research/measurement.md).
+An offline **synthetic development draft** for asking how a sensory signal was tested. No scientific findings, release authorization or human performance estimates. See [governance](GOVERNANCE.md), [handoff](HANDOFF.md), [scope](research/scope.md) and [deferred tests](research/measurement.md).
 
 ## Reproduce offline
 

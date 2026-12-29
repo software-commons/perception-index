@@ -8,6 +8,7 @@ permissions:
   contents: read
 jobs:
   draft:
+    name: Perception validation
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -34,6 +35,7 @@ jobs:
         run: |
           python -I -m pip install -r ../standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
           python -I -m pip install --no-index --no-build-isolation --no-deps ../reader
+          sha256sum -c SHA256SUMS
           python -B -m unittest discover -s tests
           python -B perception.py build --file ../rebuilt.json
           cmp knowledge.json ../rebuilt.json

@@ -133,6 +133,25 @@ class Draft(TestCase):
             self.assertEqual([(link["relation"], link["id"]) for link in record["links"]],
                              [("opposes", peer)] if peer else [])
 
+    def test_compatible_rule_addition(self):
+        doc = project()
+        doc["edition"] = doc["rules"]["edition"] = "0.1.1-synthetic"
+        doc["rules"]["operations"]["has-channel"] = dict(
+            kind="rule", explanation="Compare the exact available channel set.",
+            evidence=["policy"], inputs={"requested": "string"}, output="boolean",
+            expression={"eq": [{"field": "channels"}, {"input": "requested"}]})
+        reader = Engine(doc)
+        self.assertIn("has-channel", reader.describe()["operations"])
+        for channel in ("visual", "visual+audio"):
+            result = query(reader, "has-channel", dict(id="paired", requested=channel))
+            self.assertEqual(result["value"], channel == "visual+audio")
+            self.assertEqual(result["status"], "unqualified")
+
+    def test_no_active_selection_in_fixture_mode(self):
+        self.assertFalse((ROOT / "sces/publication.json").exists(),
+                         "Replace fixture-only CI with protected interpretation checks before selection")
+        self.assertIsNone(self.engine.identity["approval"])
+
     def test_addition(self):
         self.rows.append(self.rows[0] | dict(id="second-panel", device="panel B"))
         self.profile["edition"] = "0.1.1-synthetic"
