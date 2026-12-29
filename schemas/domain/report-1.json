@@ -60,11 +60,17 @@
     "Kinesthesia": "proprioception",
     "Visual and proprioceptive": "visual-proprioceptive",
     "audiovisual": "audiovisual",
-    "Visual temporal order with unilateral somatosensory cue": "visual-somatosensory"
+    "Visual temporal order with unilateral somatosensory cue": "visual-somatosensory",
+    "Visual orientation discrimination": "vision",
+    "Cutaneous electrical stimulation": "touch",
+    "Audiovisual simultaneity": "audiovisual",
+    "Passive proprioceptive localization": "proprioception"
   },
   "missing": {
     "adaptation": [
-      "No timed light adaptation specified."
+      "No timed light adaptation specified.",
+      "No timed adaptation specified.",
+      "No timed adaptation specified for the passive task."
     ],
     "background": [
       "Ambient noise unknown.",
@@ -72,10 +78,13 @@
     ],
     "feedback": [
       "Unknown.",
-      "adult-specific feedback unknown"
+      "adult-specific feedback unknown",
+      "No trial accuracy feedback described.",
+      "No feedback described."
     ],
     "lighting": [
-      "Unknown. Hands hidden."
+      "Unknown. Hands hidden.",
+      "Room lighting unspecified."
     ],
     "site": [
       "Ear allocation unknown."

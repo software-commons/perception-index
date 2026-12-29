@@ -1,0 +1,5 @@
+# PI-01 access follow-up · 2026-12-29
+
+After development merge 3c63b52f99ad53a987c6df1e1be239b91ba6495d, revisit all 69 unresolved identifiers under the original brief and cutoff. Preserve the original screen and historical acquisition events. Search by identifier for additional public editions, repositories, author copies, supplements and preprints. Check relevant near matches against task, population, apparatus, stimulus, context, response and criterion, including already reviewed independent studies and targeted public literature searches for missing comparisons. Record each alternative as a lead until independently verified. Do not count different versions as replication or inherit the journal edition from a preprint.
+
+Stop after registry lookups, accessible candidate routes and focused contrast checks. No purchases, login bypass or further citation recursion. Withhold unsupported conclusions. A material unresolved protocol leaves its scientific question open and access-limited even when development work ends. Reopen on lawful access or correction. No change to the Measurement boundary, release gates or scientific criteria.

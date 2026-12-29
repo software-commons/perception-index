@@ -1,0 +1,10 @@
+{
+  "id": "experiment-passive-fingertip",
+  "kind": "experiment",
+  "claim": {
+    "id": "passive-fingertip",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

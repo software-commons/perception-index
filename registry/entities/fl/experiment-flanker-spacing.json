@@ -1,0 +1,10 @@
+{
+  "id": "experiment-flanker-spacing",
+  "kind": "experiment",
+  "claim": {
+    "id": "flanker-spacing",
+    "kind": "claim",
+    "revision": 1
+  },
+  "owner": "software-commons/perception-index"
+}

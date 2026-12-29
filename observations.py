@@ -3,7 +3,7 @@
 from commons_engine import Engine, digest, encode, parse
 from perception import ROOT, operations, cli
 
-EDITION = "0.2.0-draft"
+EDITION = "0.3.0-draft"
 INDEX = "research/reports.json"
 CONTRACT = "schemas/domain/report-1.json"
 

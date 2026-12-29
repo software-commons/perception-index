@@ -1,0 +1,153 @@
+{
+  "task": "PI-01 local follow-up coverage challenge only",
+  "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+  "harness": "Codex",
+  "model": "GPT-6 (same model family as parent)",
+  "started_at": "2026-12-29T03:47:42.8932905Z",
+  "policy": "SCES-1.0 ab26f278422772f2d9e5d4dd016407d14372a710",
+  "method": "Compared accessible protocol passages with scope.md and unresolved access-needed.csv titles. Tested contrasts within study, timing of feedback, device and population substitutions, endpoint and criterion changes. XML p indices are zero-based ElementTree .//body//p in document order. PDF pages one-based via pypdfium2. Local review only, no external authenticity, correction or license check. File hashes bind inspected copies only. No candidate claim or numerical derivation for qualification. No raw outcome reproduction.",
+  "sources": [
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 29603965 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P1 suprathreshold eccentricity matching. LM reduction and S increase warrant preserving axis and size conditions. No deficiency-specific detection criterion."
+    },
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 9493939 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P2 nine selected bilateral high-frequency loss listeners tested unaided and with different earmolds. Plane matters. No matched quiet and masked tone protocol or full scoring rule established."
+    },
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 24691502 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P4 same report as PMC4654958. No independent corroboration."
+    },
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 30054512 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P5 CI and controls, flash/beep and speech timing, uni- and multisensory tasks. Preserve nonsignificant binding-window differences alongside speech PSS shift. Cannot infer unilateral loss from implant use. Exact delays and channel comparison unresolved."
+    },
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 37167041 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P3 normal-to-skin wrist vibration, 28 participants, three intervals, seven frequencies. No direct finger arm established."
+    },
+    {
+      "source": "routes/med",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-411572af-ff3a-4c14-94a0-ce2d29b235f0",
+      "retrieved_at": "2026-12-29T03:48:16.601630Z",
+      "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+      "locator": "PubmedArticle PMID 16266173 MedlineCitation/Article/Abstract/AbstractText",
+      "finding": "P3 direct right index pad and palmar wrist pulse sequence discrimination. Wrist level 10 dB higher. Similar gap and frequency performance, wrist advantage reported for amplitude. Approximate 100 ms gaps do not specify contact duration. No common-level threshold or detent comparison established."
+    },
+    {
+      "source": "routes/PMC10502940",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-ea5c51d7-5d58-42ff-9d40-00065c50df5e",
+      "retrieved_at": "2026-12-29T03:48:30.570446Z",
+      "sha256": "f3532a103607e34d8d2e76e8a544541babfca62095ce33bffba0da0aa659adc9",
+      "locator": "PMC10502940.319 p2–5,9–10",
+      "finding": "P4 young healthy adults. Dark 0.5 Hz tilt and judgment precede accuracy tone and illumination during return. Training versus untrained prior control, no isolated concurrent vision effect. Visual assignment wording varies in p4. Nonsignificant session interaction and variable changes."
+    },
+    {
+      "source": "routes/PMC4172152",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-ea5c51d7-5d58-42ff-9d40-00065c50df5e",
+      "retrieved_at": "2026-12-29T03:48:30.570446Z",
+      "sha256": "16fb2366b05c4768de43520205e13a4281ee072d53b90623d7b9c42b90644ab0",
+      "locator": "PMC4172152.1 article-meta, no body",
+      "finding": "P2 metadata only for PMID 25425879. No inspectable protocol in this XML."
+    },
+    {
+      "source": "routes/PMC4654958",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-ea5c51d7-5d58-42ff-9d40-00065c50df5e",
+      "retrieved_at": "2026-12-29T03:48:30.570446Z",
+      "sha256": "99c8e710b5b876dc3683891fc0a00a03a40b528ffddb2ad4aae2d6b724059e9c",
+      "locator": "PMC4654958.1 p4–7,10–11,17",
+      "finding": "P4 genuine within-study comparison of seated passive Moog roll in darkness, visual only, and roll with stationary scene. Left/right button response, 1–5 Hz, 84.1% Gaussian threshold. Four screened healthy humans, ages unconfirmed. Do not accept pooled significance at 0.05 despite wording for p=0.054. Combined versus visual p=0.115. No impairment or age comparison."
+    },
+    {
+      "source": "routes/PMC7157228",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-ea5c51d7-5d58-42ff-9d40-00065c50df5e",
+      "retrieved_at": "2026-12-29T03:48:30.570446Z",
+      "sha256": "5a84c06a15b815fa94d616aaeedb183f3eeabf4d3ff970c184c2361c135848f6",
+      "locator": "PMC7157228.1 p5,7–11,15",
+      "finding": "P5 calibrated joint dot display and headphone white noise. Onset staircase starts ±150 and ±300 ms, onset vs offset temporal order and visual-first proportions. Normal hearing, age unconfirmed. No speaker or unilateral-loss equivalence or complete missing-channel comparison."
+    },
+    {
+      "source": "routes/PMC9639675",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-ea5c51d7-5d58-42ff-9d40-00065c50df5e",
+      "retrieved_at": "2026-12-29T03:48:30.570446Z",
+      "sha256": "04e9eb7b04985772d7447bc0ded776e881b55721b7433df189166e991a92af0a",
+      "locator": "PMC9639675.1 p4,6,8–9,20,27",
+      "finding": "P1 direct foveal vs peripheral achromatic, RG and BY grating detection at 75% temporal 2IFC and distinct subjective contrast matching. Five observers normal/corrected acuity, age and deficiency strata unestablished. Observer variation, different reference and size protocols limit comparison to PMID 29603965. No color-deficiency inference."
+    },
+    {
+      "source": "routes/key",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-eb9540ba-eafb-468e-90c4-e98a95243683",
+      "retrieved_at": "2026-12-29T03:48:55.409604Z",
+      "sha256": "a0e5b5fbcbb0e64375182ee5c1bc6d8b103c6fd9092fe2fe37b076f7320ea533",
+      "locator": "Kim et al. PDF pp 3,5–7 (249,251–253), §§2.1–3 Table 1",
+      "finding": "P3 passive finger on zero-travel piezo key, single-cycle 500 Hz signal versus no pulse in three intervals with another finger pressing. Last 12 reversals estimate threshold. Signal duration cannot substitute for contact duration. Finger masking rather than passive detent versus smooth or wrist comparison."
+    },
+    {
+      "source": "routes/click",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-eb9540ba-eafb-468e-90c4-e98a95243683",
+      "retrieved_at": "2026-12-29T03:48:55.409604Z",
+      "sha256": "1216d78853abacf63107b3059f5ab713877a28daf9ac562e032d8027faa53371",
+      "locator": "Monnoyer et al. PDF pp 4–5 §§2.3–3.1 Fig 3",
+      "finding": "P3 yes/no simulated detent during active index press with rising/falling glass friction triggered at 0.3 N. Direction-dependent heterogeneity and selective fitting. Cannot transfer to passive mechanical contact."
+    },
+    {
+      "source": "routes/click",
+      "event": "direct-inspection",
+      "execution": "01a2bfe9-1772-7531-af14-06d775f5818d",
+      "capture": "exec-b39a5b84-f8e9-4abb-889d-e244df79fa69",
+      "retrieved_at": "2026-12-29T03:49:03.201273Z",
+      "sha256": "1216d78853abacf63107b3059f5ab713877a28daf9ac562e032d8027faa53371",
+      "locator": "PDF p3 §2.2",
+      "finding": "Reported 14 aged 21–43, listed sex counts sum to 13. Do not infer missing category."
+    }
+  ],
+  "conclusion": "Partial contrasts only. No verified matched replacement for unresolved protocols. P6 retain device, age, loss, exposure and feedback gaps across rows. Do not pool or infer absence. Reopen on complete applicable evidence.",
+  "completed_at": "2026-12-29T03:49:41.854921+00:00"
+}

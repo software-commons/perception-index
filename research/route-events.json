@@ -1,0 +1,706 @@
+{
+  "alt139-0": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2025/06/03/2025.06.01.657322.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:15Z"
+  },
+  "alt159-1": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2021/11/02/2021.03.22.436396.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:17Z"
+  },
+  "alt18-1": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2025/03/05/2025.02.28.640610.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:09Z"
+  },
+  "alt199-0": {
+    "url": "https://www.researchsquare.com/article/rs-9612312/latest.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:45:19Z"
+  },
+  "alt241-0": {
+    "url": "https://www.researchsquare.com/article/rs-2968170/latest.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:45:21Z"
+  },
+  "alt241-1": {
+    "url": "https://www.researchsquare.com/article/rs-2170257/latest.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:45:23Z"
+  },
+  "alt330-0": {
+    "url": "https://cris.unibo.it/bitstream/11585/1086430/6/1-s2.0-S0010945226002546-mmc1.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:45:27Z"
+  },
+  "alt346-1": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2021/03/15/2021.03.14.435290.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:25Z"
+  },
+  "alt71-0": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2025/09/06/2025.09.02.673743.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:11Z"
+  },
+  "alt76-0": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2024/10/07/2024.10.07.616799.full.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 429,
+    "retrieved_at": "2026-12-29T03:45:13Z"
+  },
+  "click": {
+    "url": "https://mwiertlewski.github.io/pdf/pub/2016-JM-ED-CB-MW.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "mwiertlewski.github.io",
+    "sha256": "1216d78853abacf63107b3059f5ab713877a28daf9ac562e032d8027faa53371",
+    "size": 1023899,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:46:58Z"
+  },
+  "ep0": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A43126094+OR+EXT_ID%3A42879233+OR+EXT_ID%3A43045940+OR+EXT_ID%3A41931914+OR+EXT_ID%3A42963675+OR+EXT_ID%3A42541986+OR+EXT_ID%3A42235309+OR+EXT_ID%3A42998570+OR+EXT_ID%3A42828781+OR+EXT_ID%3A42308563+OR+EXT_ID%3A42019045+OR+EXT_ID%3A42043424+OR+EXT_ID%3A40705987+OR+EXT_ID%3A43064597+OR+EXT_ID%3A43138646%29&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "97f4179262a37305f73236f557a6d48ac2e89b47c2887fd614590582a15a7e1a",
+    "size": 93075,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:44:57Z"
+  },
+  "ep15": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42864146+OR+EXT_ID%3A42664865+OR+EXT_ID%3A42703750+OR+EXT_ID%3A42593072+OR+EXT_ID%3A41579455+OR+EXT_ID%3A42951287+OR+EXT_ID%3A43084343+OR+EXT_ID%3A43002808+OR+EXT_ID%3A42598984+OR+EXT_ID%3A42867351+OR+EXT_ID%3A42715005+OR+EXT_ID%3A41512818+OR+EXT_ID%3A41015122+OR+EXT_ID%3A41418395+OR+EXT_ID%3A34853084%29&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "f57e697e22e9b4dc141ecc186fe89005a0bcefc16d8fa0bfd80c19ddc943e14b",
+    "size": 101822,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:44:59Z"
+  },
+  "ep30": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32171114+OR+EXT_ID%3A43020288+OR+EXT_ID%3A42704801+OR+EXT_ID%3A42635646+OR+EXT_ID%3A30625005+OR+EXT_ID%3A43200333+OR+EXT_ID%3A38805369+OR+EXT_ID%3A39356275+OR+EXT_ID%3A38844198+OR+EXT_ID%3A37308757+OR+EXT_ID%3A26358128+OR+EXT_ID%3A8561904+OR+EXT_ID%3A26153659+OR+EXT_ID%3A24770709+OR+EXT_ID%3A22416589%29&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "560bcca2c8d40133d2ab51b5332e4032eaf80ea451c8a263493f84754754c3d4",
+    "size": 97769,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:45:01Z"
+  },
+  "ep45": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A43155267+OR+EXT_ID%3A42804263+OR+EXT_ID%3A42537482+OR+EXT_ID%3A42149725+OR+EXT_ID%3A41701990+OR+EXT_ID%3A41167248+OR+EXT_ID%3A38850854+OR+EXT_ID%3A35195723+OR+EXT_ID%3A33314710+OR+EXT_ID%3A32388209+OR+EXT_ID%3A28056152+OR+EXT_ID%3A27131076+OR+EXT_ID%3A42844429+OR+EXT_ID%3A42843156+OR+EXT_ID%3A40063463%29&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "f9c2cccf926017bc89503b1f400a952b623974e24f636e4e24f6fc1f3653d712",
+    "size": 98464,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:45:03Z"
+  },
+  "ep60": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A34333199+OR+EXT_ID%3A39041970+OR+EXT_ID%3A29465322+OR+EXT_ID%3A19126411+OR+EXT_ID%3A3700859+OR+EXT_ID%3A39668755+OR+EXT_ID%3A41479189+OR+EXT_ID%3A37803218+OR+EXT_ID%3A21864470%29&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "b9d827b2094597070a0a7885176f039deefb773d07b66354b532f77f1373a2df",
+    "size": 53209,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:45:05Z"
+  },
+  "fig36": {
+    "url": "https://api.figshare.com/v2/collections/8589260/articles",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "api.figshare.com",
+    "sha256": "3e976f16ca4afb0381b4988a1451b95a8043c9118f6ffe28ba6d0af03b590bfe",
+    "size": 852,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:45:30Z"
+  },
+  "imperial235": {
+    "url": "https://hdl.handle.net/10044/1/112371",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-f1b3adc0-afed-4dc1-9647-5d8ddf95b69a",
+    "status": 200,
+    "host": "spiral.imperial.ac.uk",
+    "sha256": "4585e7c4c90cdca61998805f6c5ee0d7ce89f3aa62291c39c2789b50577d7c89",
+    "size": 662670,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:50:56Z"
+  },
+  "inst22416589-0": {
+    "url": "https://dgozli.com/publications/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "dgozli.com",
+    "sha256": "166e9cd6f0a5f54df7082c2345fc29fd6dd12239a69cf14766d6b45847b26cdf",
+    "size": 57930,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:24Z"
+  },
+  "inst26358128-0": {
+    "url": "https://www.uni-ulm.de/en/in/dept-experimental-psychology/publications/publications/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "www.uni-ulm.de",
+    "sha256": "33457105a13db507d2e1139d69bc26711055474c9057454c795bc3280115f1c7",
+    "size": 67162,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:23Z"
+  },
+  "inst27131076-0": {
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1493875/7/mmc1-2.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:42Z"
+  },
+  "inst28056152-0": {
+    "url": "https://pure.mpg.de/pubman/item/item_2304796_5/component/file_2385509/Francisco_etal_2017.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:40Z"
+  },
+  "inst28056152-1": {
+    "url": "https://www.mpi.nl/publications/item2304796/general-audiovisual-temporal-processing-deficit-adult-readers-dyslexia",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "www.mpi.nl",
+    "sha256": "20b0b517bc5e1198372f07a13fab17a534794c99b95dac570952b6d9516e404c",
+    "size": 963,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:41Z"
+  },
+  "inst29465322-0": {
+    "url": "https://lauramikula.github.io/documents/Mikula2018JNeurophysiol.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "lauramikula.github.io",
+    "sha256": "552f1a20e848146e2628bc0a3d7cae878bc52fc5a1877e228344c8aa72abbc39",
+    "size": 423418,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:45Z"
+  },
+  "inst32171114-0": {
+    "url": "https://iris.unito.it/handle/2318/1730915",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:15Z"
+  },
+  "inst32388209-0": {
+    "url": "https://ibs.med.nagoya-cu.ac.jp/wpsite/wp-content/uploads/2023/04/75442f61e24f3967fb936a90bfb4fd76.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "ibs.med.nagoya-cu.ac.jp",
+    "sha256": "5e803fea849c2349bfaaaafee8a772f8507e5f70a54881bcb15680124dc2c1b9",
+    "size": 4207497,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:39Z"
+  },
+  "inst33314710-0": {
+    "url": "https://ir.psych.ac.cn/bitstream/311026/38201/1/Neural%20Correlates%20of%20Audiovisual%20Temporal%20Binding%20Window%20in%20Individuals%20With%20Schizotypal%20and%20Autistic%20Traits_%20Evidence%20From%20Resting-State%20Functional%20Connectivity.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "ir.psych.ac.cn",
+    "sha256": "23e848dd283c3ebd165278e346a99d76b4139325bf35d790d7d46dec3aa1f499",
+    "size": 571359,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:32Z"
+  },
+  "inst34333199-0": {
+    "url": "https://webhome.weizmann.ac.il/home/masagi/PinchukSagi_VR2021inPress.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "webhome.weizmann.ac.il",
+    "sha256": "65026cd1feed5a6c496aaefcc756fa275480539f8e6045ed8e2e6d293896b6ab",
+    "size": 109899,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:44Z"
+  },
+  "inst34853084-0": {
+    "url": "https://pure.mpg.de/rest/items/item_3355913_15/component/file_3456697/content",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "pure.mpg.de",
+    "sha256": "edc431588978fb2d37854f5a8af9d3b9e0c43f1815276bf35887cdd52972c001",
+    "size": 3187081,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:49:14Z"
+  },
+  "inst38805369-0": {
+    "url": "https://iris.hunimed.eu/handle/11699/92009",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:17Z"
+  },
+  "inst38844198-0": {
+    "url": "https://edoc.unibas.ch/entities/publication/5de23656-4b26-48b5-81d4-c5459da0c594",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "ub.unibas.ch",
+    "sha256": "0d6a9835303056f32c260ffdee2f9c71b6e879a60732bdb7467a748ed1031bdd",
+    "size": 57187,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:19Z"
+  },
+  "inst38844198-1": {
+    "url": "https://profiles.imperial.ac.uk/yuscah.pondeca16/publications",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "profiles.imperial.ac.uk",
+    "sha256": "6e1381d874c5c103bf6a79f78c9122bf07fd6f446f4c69e64a9e9e5708712f8a",
+    "size": 143144,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:21Z"
+  },
+  "inst38844198-2": {
+    "url": "https://spiral.imperial.ac.uk/bitstreams/f3183190-a137-4507-88ea-c6fc3d831f3e/download",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-c96c4dce-8238-4ef9-8d3b-eaed86c1c0b2",
+    "status": 405,
+    "retrieved_at": "2026-12-29T03:51:16Z"
+  },
+  "inst39356275-0": {
+    "url": "https://art.torvergata.it/handle/2108/395486",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:18Z"
+  },
+  "inst39668755-0": {
+    "url": "https://www.acousticsguo.com/wp-content/uploads/2025/03/2024_Zhou-%E7%AD%89_Automated-pure-tone-audiometry-using-true-wireless-stereo-earbuds-with-active-noise-control.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 404,
+    "retrieved_at": "2026-12-29T03:49:47Z"
+  },
+  "inst40705987-0": {
+    "url": "https://portal.findresearcher.sdu.dk/en/publications/suppressive-interactions-between-nearby-stimuli-in-visual-cortex-/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:11Z"
+  },
+  "inst41701990-0": {
+    "url": "https://www.mhh.de/kliniken-und-spezialzentren/klinik-fuer-psychiatrie-sozialpsychiatrie-und-psychotherapie/forschung-und-wissenschaft/fg-kognitiv",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 200,
+    "host": "www.mhh.de",
+    "sha256": "d59b45c2ca1de1a5a770df9ee9cfb821b3fc4e1b804a136726c76258a7d86e75",
+    "size": 113008,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:49:27Z"
+  },
+  "inst41931914-0": {
+    "url": "https://pure.hud.ac.uk/en/publications/development-of-visual-acuity-and-spatial-interactions-for-luminan/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:07Z"
+  },
+  "inst42019045-0": {
+    "url": "https://iris.unitn.it/handle/11572/487291",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:08Z"
+  },
+  "inst42043424-0": {
+    "url": "https://abdn.elsevierpure.com/en/publications/distinct-spatial-patterns-of-flanker-interference-differentiate-v/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:09Z"
+  },
+  "inst42043424-1": {
+    "url": "https://portal.findresearcher.sdu.dk/en/publications/distinct-spatial-patterns-of-flanker-interference-differentiate-v/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:10Z"
+  },
+  "inst42598984-0": {
+    "url": "https://orbit.dtu.dk/en/publications/a-nordic-cohort-study-on-cochlear-implants-and-binaural-hearing-i/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:12Z"
+  },
+  "inst42879233-0": {
+    "url": "https://www.research.ed.ac.uk/en/publications/color-desaturation-in-the-periphery-is-explained-by-general-mecha/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:07Z"
+  },
+  "inst43002808-0": {
+    "url": "https://data.mendeley.com/datasets/zxwyn8phk3/1",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:12Z"
+  },
+  "inst43155267-0": {
+    "url": "https://boa.unimib.it/handle/10281/632942",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-5466292d-f49e-46a4-a333-62637ef7f178",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:49:25Z"
+  },
+  "key": {
+    "url": "https://engineering.purdue.edu/~hongtan/pubs/PDFfiles/C58_JRKim_etal_EH2012.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "engineering.purdue.edu",
+    "sha256": "a0e5b5fbcbb0e64375182ee5c1bc6d8b103c6fd9092fe2fe37b076f7320ea533",
+    "size": 1771709,
+    "format": "application/pdf",
+    "retrieved_at": "2026-12-29T03:46:57Z"
+  },
+  "med": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29603965,9493939,24691502,30054512,37167041,16266173&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "5532c9149bd31f79dfdf2ddddc910689f043524bff233de867a783b1de4ce6fc",
+    "size": 63606,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:47:05Z"
+  },
+  "mirror159": {
+    "url": "https://europepmc.org/articles/PMC8805629?pdf=render",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:46:09Z"
+  },
+  "mirror351": {
+    "url": "https://europepmc.org/articles/PMC6008093?pdf=render",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:46:11Z"
+  },
+  "mirror76": {
+    "url": "https://europepmc.org/articles/PMC12711304?pdf=render",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:46:07Z"
+  },
+  "osf73": {
+    "url": "https://osf.io/h8dsg/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "osf.io",
+    "sha256": "09a7c09951a1fb7a87bb4d8a19551b3fcab89374f490da3834960f7796193528",
+    "size": 4207,
+    "format": "text/html",
+    "retrieved_at": "2026-12-29T03:45:29Z"
+  },
+  "osffile73": {
+    "url": "https://api.osf.io/v2/files/66ffe63e1288c5b1079fcb7e/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "api.osf.io",
+    "sha256": "c781212d9a94044dbd77e8b6f09b13750cccf11cc439fba4b0f3b77c60ba437a",
+    "size": 1953,
+    "format": "application/vnd.api+json",
+    "retrieved_at": "2026-12-29T03:46:53Z"
+  },
+  "osfinfo73": {
+    "url": "https://api.osf.io/v2/preprints/h8dsg/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 200,
+    "host": "api.osf.io",
+    "sha256": "250f143a2ee2f135aadbd7442736a4e2ebe5fc2c4d3764a7b0195c37a056b3ad",
+    "size": 5480,
+    "format": "application/vnd.api+json",
+    "retrieved_at": "2026-12-29T03:46:14Z"
+  },
+  "oup271": {
+    "url": "https://academic.oup.com/cercor/article-pdf/25/9/2828/14109312/bhu078.pdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:46:12Z"
+  },
+  "PMC10502940": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10502940&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "f3532a103607e34d8d2e76e8a544541babfca62095ce33bffba0da0aa659adc9",
+    "size": 72967,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:47:04Z"
+  },
+  "PMC4172152": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4172152&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "16fb2366b05c4768de43520205e13a4281ee072d53b90623d7b9c42b90644ab0",
+    "size": 5053,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:47:00Z"
+  },
+  "PMC4654958": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4654958&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "99c8e710b5b876dc3683891fc0a00a03a40b528ffddb2ad4aae2d6b724059e9c",
+    "size": 31654,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:47:02Z"
+  },
+  "PMC7157228": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7157228&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "5a84c06a15b815fa94d616aaeedb183f3eeabf4d3ff970c184c2361c135848f6",
+    "size": 165528,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:47:03Z"
+  },
+  "PMC9639675": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639675&retmode=xml",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "eutils.ncbi.nlm.nih.gov",
+    "sha256": "04e9eb7b04985772d7447bc0ded776e881b55721b7433df189166e991a92af0a",
+    "size": 86552,
+    "format": "text/xml",
+    "retrieved_at": "2026-12-29T03:46:59Z"
+  },
+  "pre73": {
+    "url": "https://osf.io/download/vg2e6/",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-a7652156-8578-4f5c-afa2-998ef364b721",
+    "status": 200,
+    "host": "idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com",
+    "sha256": "bced7e7e84fba03fc186ee80e4fed7b6e3c02a19cb23a89d8d848c8ab604659a",
+    "size": 587089,
+    "format": "application/octet-stream",
+    "retrieved_at": "2026-12-29T03:46:55Z"
+  },
+  "preprints": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.02.28.640610%22+OR+DOI%3A%2210.1101%2F2024.07.08.602575%22+OR+DOI%3A%2210.1101%2F2025.09.02.673743%22+OR+DOI%3A%2210.1101%2F2024.10.07.616799%22+OR+DOI%3A%2210.1101%2F2025.11.25.690447%22+OR+DOI%3A%2210.1101%2F2025.06.01.657322%22+OR+DOI%3A%2210.1101%2F2021.03.22.436396%22+OR+DOI%3A%2210.21203%2Frs.3.rs-9612312%2Fv1%22+OR+DOI%3A%2210.21203%2Frs.3.rs-2968170%2Fv1%22+OR+DOI%3A%2210.21203%2Frs.3.rs-2170257%2Fv1%22+OR+DOI%3A%2210.1101%2F2021.03.14.435290%22&format=json&resultType=core&pageSize=20",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 200,
+    "host": "www.ebi.ac.uk",
+    "sha256": "7b3fad82ad393f8983cecd07a235e5086462580da90a94545f6db08ef04d6912",
+    "size": 42097,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:46:18Z"
+  },
+  "s2": {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/batch?fields=externalIds,openAccessPdf",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 200,
+    "host": "api.semanticscholar.org",
+    "sha256": "111388e4c61714836e3d7d1f4472e91064492dfee6f5c0d71f94513678bd1aa0",
+    "size": 18617,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:45:06Z",
+    "request_body": {
+      "ids": [
+        "PMID:43126094",
+        "PMID:42879233",
+        "PMID:43045940",
+        "PMID:41931914",
+        "PMID:42963675",
+        "PMID:42541986",
+        "PMID:42235309",
+        "PMID:42998570",
+        "PMID:42828781",
+        "PMID:42308563",
+        "PMID:42019045",
+        "PMID:42043424",
+        "PMID:40705987",
+        "PMID:43064597",
+        "PMID:43138646",
+        "PMID:42864146",
+        "PMID:42664865",
+        "PMID:42703750",
+        "PMID:42593072",
+        "PMID:41579455",
+        "PMID:42951287",
+        "PMID:43084343",
+        "PMID:43002808",
+        "PMID:42598984",
+        "PMID:42867351",
+        "PMID:42715005",
+        "PMID:41512818",
+        "PMID:41015122",
+        "PMID:41418395",
+        "PMID:34853084",
+        "PMID:32171114",
+        "PMID:43020288",
+        "PMID:42704801",
+        "PMID:42635646",
+        "PMID:30625005",
+        "PMID:43200333",
+        "PMID:38805369",
+        "PMID:39356275",
+        "PMID:38844198",
+        "PMID:37308757",
+        "PMID:26358128",
+        "PMID:8561904",
+        "PMID:26153659",
+        "PMID:24770709",
+        "PMID:22416589",
+        "PMID:43155267",
+        "PMID:42804263",
+        "PMID:42537482",
+        "PMID:42149725",
+        "PMID:41701990",
+        "PMID:41167248",
+        "PMID:38850854",
+        "PMID:35195723",
+        "PMID:33314710",
+        "PMID:32388209",
+        "PMID:28056152",
+        "PMID:27131076",
+        "PMID:42844429",
+        "PMID:42843156",
+        "PMID:40063463",
+        "PMID:34333199",
+        "PMID:39041970",
+        "PMID:29465322",
+        "PMID:19126411",
+        "PMID:3700859",
+        "PMID:39668755",
+        "PMID:41479189",
+        "PMID:37803218",
+        "PMID:21864470"
+      ]
+    }
+  },
+  "ssrn65": {
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5936085",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-4af6d0d5-149f-499e-99bb-b9ed7219d6fc",
+    "status": 403,
+    "retrieved_at": "2026-12-29T03:45:31Z"
+  },
+  "supp36": {
+    "url": "https://api.figshare.com/v2/articles/32989946",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-55e33824-bd0e-4767-83f7-f17eab14405e",
+    "status": 200,
+    "host": "api.figshare.com",
+    "sha256": "48c2892fc9d1a6614006ee232f21c4640ccb53c87fd687245b6e9f3d3690c4f1",
+    "size": 3115,
+    "format": "application/json",
+    "retrieved_at": "2026-12-29T03:46:15Z"
+  },
+  "bioc-113.receipt": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC13735384/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-185f2ccb-eb19-4fc1-9526-87b8cf59cb9d",
+    "pmid": "42864146",
+    "sha256": "478f38e0765ee9c406831bb2fc27e8019ac5227c20c6b28ca0de582d8449354a",
+    "length": 6140,
+    "retrieved_at": "2026-12-29T03:36:22Z"
+  },
+  "bioc-159.receipt": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC8805629/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-185f2ccb-eb19-4fc1-9526-87b8cf59cb9d",
+    "pmid": "34853084",
+    "error": "HTTP Error 429: Too Many Requests",
+    "retrieved_at": "2026-12-29T03:36:23Z"
+  },
+  "bioc-159.retry": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC8805629/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-1fa1521f-8eb6-4624-b208-fca980ab9cd3",
+    "pmid": "34853084",
+    "error": "HTTP Error 429: Too Many Requests",
+    "retrieved_at": "2026-12-29T03:38:13Z"
+  },
+  "bioc-351.receipt": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6008093/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-185f2ccb-eb19-4fc1-9526-87b8cf59cb9d",
+    "pmid": "29465322",
+    "error": "HTTP Error 429: Too Many Requests",
+    "retrieved_at": "2026-12-29T03:36:24Z"
+  },
+  "bioc-351.retry": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6008093/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-1fa1521f-8eb6-4624-b208-fca980ab9cd3",
+    "pmid": "29465322",
+    "sha256": "478f38e0765ee9c406831bb2fc27e8019ac5227c20c6b28ca0de582d8449354a",
+    "length": 6140,
+    "retrieved_at": "2026-12-29T03:38:20Z"
+  },
+  "bioc-76.receipt": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12711304/unicode",
+    "execution": "01a2bf81-6b48-7393-9722-56b0bb40bfb4",
+    "capture": "exec-185f2ccb-eb19-4fc1-9526-87b8cf59cb9d",
+    "pmid": "40705987",
+    "sha256": "478f38e0765ee9c406831bb2fc27e8019ac5227c20c6b28ca0de582d8449354a",
+    "length": 6140,
+    "retrieved_at": "2026-12-29T03:36:21Z"
+  }
+}
