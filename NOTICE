@@ -1,0 +1,28 @@
+Software Commons Perception Index contributors
+https://github.com/software-commons/perception-index
+
+Where the rights holders authorize licensing under this convention,
+original code and tests are licensed under the Apache License, Version
+2.0 (Apache-2.0, see LICENSE). Original data and documentation are
+licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0, see LICENSE-DATA and https://creativecommons.org/licenses/by/4.0/).
+For mixed files apply the appropriate terms to each part.
+
+For CC BY attribution use the project credit above, identify the edition
+or revision, link the repository and license, and indicate changes.
+Retain individual credits, attribution notices and applicable terms.
+
+Existing grants and more specific notices remain in effect. These terms
+do not cover third-party material, source captures, private evidence,
+trademarks or content for which permission is unresolved. Upstream
+documents, dependencies and shared policy templates retain their own
+terms. A reference or digest conveys no rights in the referenced work.
+No endorsement, scientific qualification or release approval is implied.
+
+The licensing statements in README.md and HANDOFF.md describe the
+checksum-bound development checkpoint preserved at
+65657693d807b80d417facb91e467bf3246970f9.
+These terms apply to authorized original work in revisions carrying
+this notice. Manuscripts remain excluded. The conflicting PDF and
+repository reuse notices recorded in research/README.md remain
+unresolved. Exclude the affected material from redistribution.
