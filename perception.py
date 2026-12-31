@@ -167,6 +167,8 @@ def project():
 
 
 def query(engine, operation, inputs):
+    if not isinstance(inputs, dict) or not all(isinstance(key, str) for key in inputs):
+        raise DataError("expected an argument object")
     if operation == "transfer":
         conditions = engine.describe()["operations"]["transfer"]["inputs"].keys() - {"id"}
         for name in sorted(conditions.intersection(inputs)):
@@ -180,22 +182,33 @@ def query(engine, operation, inputs):
 
 
 def cli(builder, default_path):
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("operation")
     parser.add_argument("inputs", nargs="?")
-    parser.add_argument("--jsonl", action="store_true", help="read one transfer proposal per stdin line")
-    parser.add_argument("--file", type=Path, default=default_path)
+    parser.add_argument("--jsonl", action="count", default=0, help="read one transfer proposal per stdin line")
+    parser.add_argument("--file", type=Path, action="append")
     args = parser.parse_args()
+    if args.jsonl > 1 or (args.file and len(args.file) > 1):
+        parser.error("supply each option only once")
+    path = args.file[0] if args.file else default_path
     if args.jsonl and (args.operation != "transfer" or args.inputs is not None):
         parser.error("--jsonl requires transfer without positional inputs")
+    if args.operation == "build" and args.inputs is not None:
+        parser.error("build takes no positional input")
+    if args.operation == "describe" and args.inputs is not None:
+        try:
+            if parse(args.inputs.encode()) != {}:
+                parser.error("describe accepts only an empty object")
+        except DataError as exc:
+            parser.error(f"input 1: {exc}")
     if VERSION != "1.1.1":
         parser.error("requires pinned Commons Engine 1.1.1")
     raw = encode(builder())
     if args.operation == "build":
-        args.file.write_bytes(raw)
+        path.write_bytes(raw)
         print(digest(raw))
         return
-    engine = Engine.open(args.file, sha256=digest(raw))
+    engine = Engine.open(path, sha256=digest(raw))
     if args.operation == "describe":
         print(encode(engine.describe()).decode(), end="")
         return
@@ -203,8 +216,6 @@ def cli(builder, default_path):
     for number, raw_input in enumerate(proposals, 1):
         try:
             inputs = parse(raw_input)
-            if not isinstance(inputs, dict):
-                parser.error(f"input {number}: expected an argument object")
             result = query(engine, args.operation, inputs)
         except DataError as exc:
             parser.error(f"input {number}: {exc}")

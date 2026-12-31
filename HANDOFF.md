@@ -2,7 +2,11 @@
 
 Unqualified, no active publication. [Offline instructions](README.md) and [research decisions](research/README.md) accompany this checkpoint in software-commons/perception-index.
 
-Snapshot SHA-256 `2f47dcd7fe29472a33eafe68a3ae88e747ee014efaeafda56962f4f038ac0d93`. Compute it over the LF bytes of SHA256SUMS with the HANDOFF.md line removed. The complete manifest also covers this handoff. Run `sha256sum -c SHA256SUMS` at the checkpoint. Use `git rev-parse HEAD` for the containing revision in a checkout.
+Snapshot SHA-256 `d3985de9696dfef7333f64be5bdd3815d0bae2df61a80ce456d52b8634defc92`. Compute it over the LF bytes of SHA256SUMS with the HANDOFF.md line removed. The complete manifest also covers this handoff. Run `sha256sum -c SHA256SUMS` at the checkpoint. Use `git rev-parse HEAD` for the containing revision in a checkout.
+
+## CLI maintenance
+
+The [original checkpoint](https://github.com/software-commons/perception-index/tree/7cb936a1b8dc8c2511812733606803650e62ee63) preserves the previous snapshot `2f47dcd7fe29472a33eafe68a3ae88e747ee014efaeafda56962f4f038ac0d93`. Both clients now reject extra build inputs before writing and reject malformed or nonempty discovery inputs. Four additional tests exercise CLI and wrapper boundaries. The 34 checks below describe the original run. Neither projection, their case files nor the eight deferred tests changed. Licensing statements from the checkpoint are historical. See [NOTICE](NOTICE).
 
 ## Adoption record
 
