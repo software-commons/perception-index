@@ -38,6 +38,8 @@ The demo retrieves a red circle and blue triangle under bright lighting. It prin
 
 ## Contract and review notes
 
+Both clients accept `describe` with no input or an empty JSON object. Use `build` without positional input. An optional `--file PATH` selects the output file for a build or the checked projection for a query. Spell out each option and supply it only once. Invalid build arguments stop the command before it writes a file.
+
 Use the engine's describe method for exact argument names and result types. The CLI verifies the projection against a fresh build. Consumers can open research/reports.json for studies or knowledge.json for synthetic examples directly with the pinned reader and a trusted document digest. Local discovery uses describe on this explicit file. Approval-based automatic selection is intentionally unavailable.
 
 | Operation | Precondition and result | Limits and checks |
